@@ -37,6 +37,11 @@ Directions can be useful, learn how to read a compass and how to navigate using 
 
 In a situation where currency or banks are no longer a viable option, it may be best to have a [cryptocurrency wallet like WallETH](https://bit.ly/3iI0lpK) or [Electrum](https://electrum.org/) already set up. Transfer a small amount onto it now and learn how to use it for later. For even better security, utilize a hardware wallet like the [TREZOR](https://shop.trezor.io?a=walleth.org). You can also use the TREZOR (including the new model T) together with WallETH on your phone. If you are concerned about the volatility of cryptocurrencies, you may want to research stable coins like [DAI](https://dai.makerdao.com).
 
+### Encryption Software
+
+It is always a good idea to keep some information private. 
+[DroidFS](https://f-droid.org/packages/sushi.hardcore.droidfs) can be used on Android. The volumes created by it are compatible with [Gocryptfs](https://github.com/rfjakob/gocryptfs).
+
 ### Games
 Carry a couple of mini card decks. They work when your phone finally dies. Until then, consider loading some games on your phone to fight boredom and keep the mind stimulated.
 
