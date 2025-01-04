@@ -258,7 +258,7 @@ At night, secure the tarpaulin like a sunshade, and turn up its edges to collect
 
 **Manual Reverse Osmosis Desalinator**
 
-Most rafts today are equipped with a manual reverse osmosis desalinator (MROD). The MROD is a very highly efficient water purifier designed to remove salt particles from seawater, thereby making seawater potable. The two most common models are the Survivor 35 and the Survivor 06, which make 35 and 6 gallons of potable water in a 24-hour period if used continuously. Water procurement at sea is a 24-hour-a-day job. The MROD's life cycle is up to 50,000 gallons of water. The MROD has a 10-year shelf life before it must be repacked by the manufacturer.
+Most rafts today are equipped with a manual reverse osmosis desalinator (MROD). The MROD is a very highly efficient water purifier designed to remove salt particles from seawater, thereby making seawater potable. The two most common models are the Survivor 35 and the Survivor 06, which make approximately 132 and 22 liters (35 and 6 gallons) of potable water in a 24-hour period if used continuously. Water procurement at sea is a 24-hour-a-day job. The MROD's life cycle is up to 189270 liters (50,000 gallons) of water. The MROD has a 10-year shelf life before it must be repacked by the manufacturer.
 
 To operate the MROD, place both the intake (larger dual hose) and the potable water supply hose into the water. Begin a 2-second cycle of pumping the handle—one second up, one second down. A pressure indicator will protrude from the pump housing to show that the proper flow is being maintained. An orange band will be visible when the correct rhythm is maintained. Purge the antimicrobial packing agent from the filter medium for 2 minutes. Then begin to collect potable water.
 
