@@ -199,6 +199,12 @@ If polluted water is your only moisture source, dig a small trough outside the h
 
 You will need at least three stills to meet your individual daily water intake needs. In comparison to the belowground still and the water transpiration bag still, the vegetation bag produces the best yield of water.
 
+### RAINWATER HARVESTING
+
+Rainwater in areas without significant air pollution is typically safe to drink.
+
+If you are stuck in a single location for an extended period of time, you may want to build a rainwater harvesting system. See [Appropedia](https://www.appropedia.org/Rainwater_harvesting) for details.
+
 ### WATER PURIFICATION
 
 Rainwater collected in clean containers or in plants is usually safe for drinking. However, purify water from lakes, ponds, swamps, springs, or streams, especially the water near human settlements or in the tropics.
