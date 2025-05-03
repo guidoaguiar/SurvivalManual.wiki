@@ -126,7 +126,7 @@ See the **Offline wiki** section for how to access Wikipedia offline.
 
 ### Offline wiki
 
-[Kiwix](https://wiki.kiwix.org/wiki/Main_Page) allows you to download copies of Wikipedia, other wikis, and other kinds of content and read them offline. However, it uses up more space than Aard 2.
+[Kiwix](https://wiki.kiwix.org/wiki/Main_Page) allows you to download copies of Wikipedia, other wikis, and other kinds of content and read them offline. It uses up more disk space than Aard 2 and is slower, but has [more features and a larger community](https://wiki.kiwix.org/wiki/Kiwix-serve) - for example, you can set up a server and a router to serve Kiwix files to everyone in Wi-Fi range.
 
 [Aard 2](https://aarddict.org) (Android only) also allows you to download copies of Wikipedia, other wikis, and other kinds of content and read them offline. It has a smaller library of downloadable things, but they take up less space than Kiwix. You can find files to download [here](https://github.com/itkach/slob/wiki/Dictionaries).
 
