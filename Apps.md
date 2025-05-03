@@ -102,6 +102,10 @@ Have a Music app that is not a streaming solution, as well as some uplifting mus
 
 [Dogmazic](http://www.dogmazic.net/?lang=en) (website, mobile app) provides archives of freely downloadable music.
 
+### Messaging
+
+[Briar](https://briarproject.org/) allows you to message anyone you're in Bluetooth range of, or have Internet connection to, without needing a server. This can be useful if you find others and need to contact them while searching nearby areas, send files to, or get files from.
+
 ### Pass app
 
 I recommend [PassAndroid](https://github.com/ligi/PassAndroid) for your Pass app. Imagine how frustrating it would be if you get a ticket to a rescue ship in [esPass](https://espass.it) format and are unable to display it. (Full disclosure: I am the developer of PassAndroid.)
@@ -112,11 +116,21 @@ Install an offline working dictionary, along with the languages that you are mos
 
 [QuickDic](https://github.com/rdoeffinger/Dictionary) is a libre offline translation dictionary available on F-Droid.org fitted with a wide variety of languages.
 
+Wiktionary is a very high quality dictionary, and you can download it with one of the apps in the **Offline wiki** section below.
+
 ### Offline encyclopedia
 
 Smartphones allow you to carry not just one book, but your entire library. So why not bring a full encyclopedia, just in case.
 
-This is what [Aard 2](https://aarddict.org) allows you to do. It's a libre app available on F-Droid.org. You'll have to separately download the Wikipedia copies you want. They are available in many languages.
+See the **Offline wiki** section for how to access Wikipedia offline.
+
+### Offline wiki
+
+[Kiwix](https://wiki.kiwix.org/wiki/Main_Page) allows you to download copies of Wikipedia, other wikis, and other kinds of content and read them offline. However, it uses up more space than Aard 2.
+
+[Aard 2](https://aarddict.org) (Android only) also allows you to download copies of Wikipedia, other wikis, and other kinds of content and read them offline. It has a smaller library of downloadable things, but they take up less space than Kiwix. You can find files to download [here](https://github.com/itkach/slob/wiki/Dictionaries).
+
+If your Android phone is newer, you can use [OSS-Dict](https://github.com/farfromrefug/OSS-Dict), which is Aard 2 with a few new features and a modern-looking user interface.
 
 ### Radio
 
@@ -144,6 +158,8 @@ There is also [Standard Ebooks](https://standardebooks.org/) which is an ambitio
 ### Recorder
 
 In survival situations, as stated in the [Psychology](Psychology) chapter, you will get yourself in a stable situation more easily by keeping the willpower to fight on. To keep going, many people in a survival situation write diaries to combat loneliness and keep track of their life and its unexpected events. If you have a power source, your smartphone can be a reliable Dictaphone if you lack paper to write on. Be aware, however, that you should remove any password or lock codes from your phone if you want others to access it later.
+
+[Fossify Voice Recorder](https://f-droid.org/en/packages/org.fossify.voicerecorder/) is a good app to use.
 
 ### Tea app
 
