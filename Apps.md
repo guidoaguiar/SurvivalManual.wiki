@@ -17,7 +17,7 @@ In a more day-to-day approach, one can stumble upon a fragment of barcode withou
 
 Barcodes are also used in their two-dimensional form (like QR codes) to easily import cryptographic public keys or URLs into smartphones using the camera.
 
-[Barcode scanner](https://bit.ly/3JKIRoR) or [Binary Eye](https://bit.ly/3JKIRoR) are libre apps available on F-Droid.org that will read barcodes.
+[Barcode scanner](https://f-droid.org/en/packages/com.atharok.barcodescanner/) or [Binary Eye](https://f-droid.org/en/packages/de.markusfisch.android.binaryeye/) are libre apps available on F-Droid.org that will read barcodes.
 
 ### Calculators
 
