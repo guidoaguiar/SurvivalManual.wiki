@@ -1,4 +1,4 @@
-> Foremost among the many problems that can compromise your survival ability are medical problems resulting from unplanned events, such as a accidental injuries or extreme climates.
+> Foremost among the many problems that can compromise your survival ability are medical problems resulting from unplanned events, such as accidental injuries or extreme climates.
 > 
 > Many evaders and survivors have reported difficulty in treating injuries and illness due to lack of training and medical supplies.
 > 
@@ -18,7 +18,7 @@ Dehydration results from inadequate replacement of lost body fluids. It decrease
 
 * A 5-percent loss results in thirst, irritability, nausea, and weakness.
 * A 10-percent loss results in dizziness, headache, inability to walk, and a tingling sensation in the limbs.
-* A 15-percent loss results in dim vision, painful urination, swollen tongue, deafness, and a numb feeling in the skin.
+* A 15-percent loss results in dim vision, painful urination, a swollen tongue, deafness, and a numb feeling in the skin.
 * A loss greater than 15 percent may result in death.
 
 The most common signs and symptoms of dehydration are:
@@ -30,7 +30,7 @@ The most common signs and symptoms of dehydration are:
 * Emotional instability.
 * Loss of skin elasticity.
 * Delayed capillary refill in fingernail beds.
-* Trench line down center of tongue.
+* Trench line down the center of the tongue.
 * Thirst (Last on the list because you are already 2-percent dehydrated by the time you crave fluids).
 
 You should replace water as you lose it. Trying to make up a deficit is difficult in a survival situation, and thirst is not a sign of how much water you need.
@@ -64,7 +64,7 @@ You can also use the pulse and breathing rate to estimate fluid loss. Use the fo
 * With a 0.75 to 1.5-liter loss the pulse rate will be 100 to 120 beats per minute and 20 to 30 breaths per minute.
 * With a 1.5 to 2-liter loss the pulse rate will be 120 to 140 beats per minute and 30 to 40 breaths per minute. Vital signs above these rates require advanced care.
 
-Make sure the water you drink does not contain harmful contaminants. Ideally carry [a LifeStraw](LifeStraw) as part of [your kit](Kits) to filter the water. Read more about it in the [water chapter](Water)
+Make sure the water you drink does not contain harmful contaminants. Ideally carry [a LifeStraw](LifeStraw) as part of [your kit](Kits) to filter the water. Read more about it in the [water chapter](Water).
 
 **FOOD**
 
