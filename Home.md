@@ -69,6 +69,8 @@
 Appendix
 ========
 
+### [Self-defense](Self-defense)
+
 ### [FAQ](FAQ)
 
 ### [Credits](Credits)
