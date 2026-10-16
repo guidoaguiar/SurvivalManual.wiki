@@ -65,7 +65,7 @@ Se fizer a barba, tente fazê-lo antes de ir dormir. Isso dará à sua pele a ch
 
 ### ASPECTOS MÉDICOS
 
-Quando você está saudável, a temperatura central (temperatura do tronco) permanece quase constante em 37 graus C (98,6 graus F). Como os membros e a cabeça têm menos tecido protetor que o tronco, a temperatura deles varia e pode não chegar à temperatura do núcleo.
+Quando você está saudável, a temperatura central (temperatura do tronco) permanece quase constante em 37 graus C (98,6 graus F). Como os membros e a cabeça têm menos tecido protetor que o tronco, a temperatura deles varia e pode não chegar à temperatura central.
 
 O seu corpo tem um sistema de controle que lhe permite reagir a temperaturas extremas para manter o equilíbrio da temperatura. Há três fatores principais que afetam esse equilíbrio de temperatura: a produção de calor, a perda de calor e a evaporação. A diferença entre a temperatura central do corpo e a temperatura do ambiente governa a taxa de produção de calor. O seu corpo consegue eliminar calor melhor do que consegue produzi-lo. O suor ajuda a controlar o equilíbrio térmico. O suor máximo eliminará calor quase tão rápido quanto o esforço máximo o produz.
 
