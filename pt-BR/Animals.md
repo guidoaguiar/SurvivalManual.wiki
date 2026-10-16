@@ -14,11 +14,11 @@ Embora seu veneno possa ser bastante doloroso, as picadas de abelhas, vespas e v
 
 **ESCORPIÕES**
 
-Os escorpiões (espécies de _Buthotus_) são encontrados em desertos, selvas e florestas de regiões tropicais, subtropicais e temperadas quentes do mundo. Em sua maioria, têm hábitos noturnos. Os escorpiões do deserto ocorrem desde abaixo do nível do mar, no Vale da Morte, até altitudes de 3.600 metros (12.000 pés) nos Andes. Em geral são marrons ou pretos em áreas úmidas, mas podem ser amarelos ou verde-claros no deserto. Seu tamanho médio é de cerca de 2,5 centímetros (1 polegada). No entanto, há gigantes de 20 centímetros (8 polegadas) nas selvas da América Central, da Nova Guiné e do sul da África. As mortes por picada de escorpião são raras, mas ocorrem com crianças, idosos e pessoas doentes. Os escorpiões parecem pequenas lagostas, com uma cauda articulada e erguida que traz um ferrão na ponta. A natureza imita os escorpiões com os escorpiões-chicote (whip scorpions) ou vinagrões (vinegarroons). Estes são inofensivos e têm uma cauda como um fio ou chicote, em vez da cauda articulada e do ferrão dos verdadeiros escorpiões.
+Os escorpiões (espécies de _Buthotus_) são encontrados em desertos, selvas e florestas de regiões tropicais, subtropicais e temperadas quentes do mundo. Em sua maioria, têm hábitos noturnos. Os escorpiões do deserto ocorrem desde abaixo do nível do mar, no Vale da Morte, até altitudes de 3.600 metros (12.000 pés) nos Andes. Em geral são marrons ou pretos em áreas úmidas, mas podem ser amarelos ou verde-claros no deserto. Seu tamanho médio é de cerca de 2,5 centímetros (1 polegada). No entanto, há gigantes de 20 centímetros (8 polegadas) nas selvas da América Central, da Nova Guiné e do sul da África. As mortes por picada de escorpião são raras, mas ocorrem com crianças, idosos e pessoas doentes. Os escorpiões parecem pequenas lagostas, com uma cauda articulada e erguida que traz um ferrão na ponta. A natureza imita os escorpiões com os escorpiões-chicote (whip scorpions) ou escorpiões-vinagre (vinegarroons). Estes são inofensivos e têm uma cauda como um fio ou chicote, em vez da cauda articulada e do ferrão dos verdadeiros escorpiões.
 
 **ARANHAS**
 
-A aranha-marrom (brown recluse), ou aranha-violino (fiddleback), da América do Norte (_Loxosceles reclusa_) é reconhecida por uma mancha clara proeminente, em forma de violino, nas costas do corpo. Como o nome sugere, essa aranha gosta de se esconder em lugares escuros. Embora sua picada raramente seja fatal, ela pode causar degeneração excessiva do tecido ao redor da ferida, levando à amputação dos dedos se não for tratada.
+A aranha-marrom (brown recluse), ou aranha-violino (fiddleback), da América do Norte (_Loxosceles reclusa_) é reconhecida por uma mancha clara proeminente, em forma de violino, no dorso (cefalotórax). Como o nome sugere, essa aranha gosta de se esconder em lugares escuros. Embora sua picada raramente seja fatal, ela pode causar degeneração excessiva do tecido ao redor da ferida, levando à amputação dos dedos se não for tratada.
 
 Os membros da família das viúvas (espécies de _Latrodectus_) podem ser encontrados no mundo todo, embora a viúva-negra da América do Norte seja talvez a mais conhecida. Encontradas nas áreas mais quentes do mundo, as viúvas são aranhas pequenas e escuras, muitas vezes com manchas brancas, vermelhas ou laranja em forma de ampulheta no abdômen.
 
@@ -32,7 +32,7 @@ As centopeias e os piolhos-de-cobra (embuás) são, em sua maioria, pequenos e i
 
 **ABELHAS, VESPAS E VESPÕES**
 
-Abelhas, vespas e vespões existem em muitas variedades e têm grande diversidade de hábitos e habitats. As abelhas são reconhecidas pelo corpo peludo e geralmente grosso, enquanto as vespas, os vespões e as vespas-amarelas (yellow jackets) têm corpos mais esbeltos e quase sem pelos. Algumas abelhas, como as abelhas-melíferas, vivem em colônias. Podem ser domesticadas ou viver silvestres em cavernas ou troncos ocos. Você pode encontrar outras abelhas, como as abelhas-carpinteiras, em buracos de ninho individuais na madeira ou no solo, como as mamangavas. O principal perigo das abelhas é o ferrão farpado localizado no abdômen. Quando uma abelha pica você, ela arranca o ferrão do abdômen junto com a bolsa de veneno e morre. Exceto as abelhas assassinas (killer bees), a maioria das abelhas tende a ser mais dócil do que as vespas, os vespões e as vespas-amarelas, que têm ferrões lisos e são capazes de ataques repetidos.
+Abelhas, vespas e vespões existem em muitas variedades e têm grande diversidade de hábitos e habitats. As abelhas são reconhecidas pelo corpo peludo e geralmente grosso, enquanto as vespas, os vespões e as vespas-amarelas (yellow jackets) têm corpos mais esbeltos e quase sem pelos. Algumas abelhas, como as abelhas-melíferas, vivem em colônias. Podem ser domesticadas ou viver silvestres em cavernas ou troncos ocos. Você pode encontrar outras abelhas, como as abelhas-carpinteiras, em buracos de ninho individuais na madeira ou no solo, como as mamangavas (bumblebees, _Bombus_). O principal perigo das abelhas é o ferrão farpado localizado no abdômen. Quando uma abelha pica você, ela arranca o ferrão do abdômen junto com a bolsa de veneno e morre. Exceto as abelhas assassinas (killer bees), a maioria das abelhas tende a ser mais dócil do que as vespas, os vespões e as vespas-amarelas, que têm ferrões lisos e são capazes de ataques repetidos.
 
 Evitar é a melhor tática de autoproteção. Cuidado com flores ou frutas onde as abelhas possam estar se alimentando. Cuidado com as vespas-amarelas carnívoras ao limpar peixes ou caça. A pessoa comum tem uma reação relativamente leve e temporária às picadas de abelha e se recupera em algumas horas, quando a dor e a dor de cabeça passam. Quem é alérgico ao veneno de abelha tem reações graves, incluindo choque anafilático, coma e morte. Se não houver anti-histamínico disponível e você não encontrar um substituto, uma pessoa alérgica em uma situação de sobrevivência corre grave perigo.
 
@@ -55,7 +55,7 @@ Não existem regras infalíveis para identificar rapidamente serpentes peçonhen
 * Ande com cuidado e observe onde pisa. Suba nos troncos em vez de passar por cima deles, numa situação de sobrevivência. Durante a evasão, passe sempre por cima ou contorne os troncos, para deixar menos sinais para os rastreadores.
 * Olhe com atenção ao colher frutas ou ao se movimentar perto da água.
 * Não provoque, moleste nem importune as serpentes. As serpentes não conseguem fechar os olhos. Por isso, você não consegue saber se estão dormindo. Algumas serpentes, como as mambas, as najas e as surucucus (bushmasters), atacam agressivamente quando acuadas ou quando protegem um ninho.
-* Use gravetos para virar troncos e pedras.
+* Use varas para virar troncos e pedras.
 * Use calçado adequado, principalmente à noite.
 * Verifique com cuidado a roupa de cama, o abrigo e as roupas.
 * Mantenha a calma ao encontrar serpentes. As serpentes não ouvem e, de vez em quando, você pode surpreendê-las dormindo ou tomando sol. Normalmente, elas fogem se tiverem oportunidade.
@@ -80,11 +80,11 @@ Não existem regras infalíveis para identificar rapidamente serpentes peçonhen
 <tr>
 
 <td valign="top">
-*  Copperhead americana (American Copperhead) (_Agkistrodon contortrix_)
+*  Copperhead (American copperhead) (_Agkistrodon contortrix_)
 *  Surucucu-pico-de-jaca (bushmaster) (_Lachesis muta_)
 *  Cobra-coral (_Micrurus fulvius_)
 *  Cottonmouth (_Agkistrodon piscivorus_)
-*  Fer-de-lance (_Bothrops atrox_)
+*  Fer-de-lance (jararaca-do-norte) (_Bothrops atrox_)
 *  Cascavel (espécies de _Crotalus_)
 
 </td>
@@ -105,7 +105,7 @@ Não existem regras infalíveis para identificar rapidamente serpentes peçonhen
 
 <td valign="top">
 *  Víbora-comum (common adder) _(Vipers berus)_
-*  Víbora de Pallas (Pallas' viper) _(Agkistrodon halys)_
+*  Víbora-de-pallas (Pallas' viper) _(Agkistrodon halys)_
 
 </td>
 
@@ -137,7 +137,7 @@ Não existem regras infalíveis para identificar rapidamente serpentes peçonhen
 *  Víbora-de-russell (Russell's viper) (_Vipera russellii_)
 *  Víbora-da-areia (sand viper) (_Cerastes vipera_)
 *  Víbora-de-escamas-serrilhadas (saw-scaled viper) (_Echis carinatus_)
-*  Víbora de Wagler (Wagler's pit viper) (_Trimeresurus wagleri_)
+*  Víbora-de-wagler (Wagler's pit viper) (_Trimeresurus wagleri_)
 
 </td>
 
@@ -193,7 +193,7 @@ Os poraquês, ou enguias-elétricas (_Electrophorus electricus_), podem chegar a
 
 As piranhas (espécies de _Serrasalmo_) são outro perigo das bacias do Orinoco e do Amazonas, bem como da bacia do rio Paraguai, onde são nativas. Esses peixes variam muito em tamanho e coloração, mas geralmente combinam a parte de baixo alaranjada com a de cima escura. Têm dentes brancos, afiados como navalha, claramente visíveis. Podem chegar a 50 centímetros (20 polegadas) de comprimento. Tenha muito cuidado ao atravessar águas onde elas vivem. O sangue as atrai. São mais perigosas em águas rasas durante a estação seca.
 
-Tenha cuidado ao manusear e capturar grandes tartarugas de água doce, como as tartarugas-mordedoras (snapping turtles) e as tartarugas-de-casco-mole (soft-shelled turtles) da América do Norte, e a matamatá e outros quelônios da América do Sul. Todas essas tartarugas mordem em autodefesa e podem amputar dedos das mãos e dos pés.
+Tenha cuidado ao manusear e capturar grandes tartarugas de água doce, como as tartarugas-mordedoras (snapping turtles) e as tartarugas-de-casco-mole (soft-shelled turtles) da América do Norte, e o matamatá e outros quelônios da América do Sul. Todas essas tartarugas mordem em autodefesa e podem amputar dedos das mãos e dos pés.
 
 O ornitorrinco (platypus ou duckbill; _Ornithorhyncus anatinus_) é o único membro de sua família e é facilmente reconhecível. Tem um corpo comprido coberto de pelo curto acinzentado, uma cauda como a de um castor e um bico como o de um pato. Chegando a 60 centímetros (24 polegadas) de comprimento, pode parecer uma boa fonte de alimento, mas esse mamífero que põe ovos, o único do mundo, é muito perigoso. O macho tem um esporão peçonhento em cada pata traseira, que pode causar ferimentos de dor intensa. O ornitorrinco só é encontrado na Austrália, principalmente nos barrancos lodosos dos cursos de água.
 
@@ -209,7 +209,7 @@ Há vários peixes que você não deve manusear, tocar nem contatar. Há também
 
 Os tubarões são o animal mais temido do mar. Em geral, os ataques de tubarão não podem ser evitados e são considerados acidentes. Você deve tomar todas as precauções para evitar qualquer contato com tubarões. Existem muitas espécies de tubarão, mas, em geral, os tubarões perigosos têm bocas largas e dentes visíveis, enquanto os relativamente inofensivos têm bocas pequenas na parte de baixo da cabeça. No entanto, qualquer tubarão pode causar ferimentos dolorosos e, muitas vezes, fatais, seja por mordidas, seja por abrasões causadas por sua pele áspera.
 
-O peixe-coelho (rabbitfish) ou spinefoot (espécies de _Siganidae_) vive principalmente em recifes de coral dos oceanos Índico e Pacífico. Tem espinhos muito afiados, possivelmente peçonhentos, nas nadadeiras. Manuseie-o com cuidado, se for o caso. Esse peixe, como muitos outros dos peixes perigosos desta seção, é considerado comestível pelos povos nativos onde ele é encontrado, mas ocorrem mortes por manuseio descuidado. Procure outros peixes não venenosos para comer, se possível.
+O peixe-coelho (rabbitfish) ou spinefoot (espécies de _Siganidae_) vive principalmente em recifes de coral dos oceanos Índico e Pacífico. Tem espinhos muito afiados, possivelmente peçonhentos, nas nadadeiras. Se precisar manuseá-lo, faça-o com cuidado; de preferência, não o manuseie. Esse peixe, como muitos outros dos peixes perigosos desta seção, é considerado comestível pelos povos nativos onde ele é encontrado, mas ocorrem mortes por manuseio descuidado. Procure outros peixes não venenosos para comer, se possível.
 
 O cirurgião (peixe-cirurgião; tang ou surgeonfish; espécies de _Acanthuridae_) tem em média de 20 a 25 centímetros (8 a 10 polegadas) de comprimento e muitas vezes tem cores lindas. É chamado de peixe-cirurgião por causa dos espinhos em forma de bisturi localizados na cauda. Os ferimentos causados por esses espinhos podem levar à morte por infecção, envenenamento pela peçonha (envenomation) e perda de sangue, que pode, incidentalmente, atrair tubarões.
 
@@ -225,13 +225,13 @@ O peixe-aranha (weever fish; espécies de _Trachinidae_) mede em média 30 cent�
 
 Considera-se que o fígado do urso-polar é tóxico, por causa das altas concentrações de vitamina A. Há risco de morte após comer esse órgão. Outra carne tóxica é a da tartaruga-de-pente (hawksbill). Esses animais se distinguem por um bico curvado para baixo e por pintas amarelas no pescoço e nas nadadeiras dianteiras. Pesam mais de 275 quilos (605 libras) e é improvável que sejam capturados.
 
-Muitos peixes que vivem em lagoas, estuários ou recifes próximos à costa são venenosos para comer, embora alguns sejam perigosos apenas em certas épocas do ano. Embora a maioria seja de peixes tropicais, desconfie de comer qualquer peixe não identificável, onde quer que você esteja. Alguns peixes predadores, como a barracuda e o snapper, podem se tornar tóxicos se os peixes de que se alimentam em águas rasas forem venenosos. Os tipos mais venenosos parecem ter bicos de papagaio e peles duras como casca, com espinhos, e muitas vezes conseguem inflar o corpo como balões. No entanto, em certas épocas do ano, as populações indígenas consideram o baiacu uma iguaria.
+Muitos peixes que vivem em lagoas, estuários ou recifes próximos à costa são venenosos para comer, embora alguns sejam perigosos apenas em certas épocas do ano. Embora a maioria seja de peixes tropicais, desconfie de comer qualquer peixe não identificável, onde quer que você esteja. Alguns peixes predadores, como a barracuda e o snapper, podem se tornar tóxicos se os peixes de que se alimentam em águas rasas forem venenosos. Os tipos mais venenosos parecem ter bicos de papagaio e pele dura como carapaça, com espinhos, e muitas vezes conseguem inflar o corpo como balões. No entanto, em certas épocas do ano, as populações indígenas consideram o baiacu uma iguaria.
 
-Os baiacus (blowfish ou puffer; espécies de _Tetraodontidae_) toleram melhor a água fria. Vivem ao longo de costas tropicais e temperadas do mundo todo, até mesmo em alguns rios do Sudeste Asiático e da África. De corpo robusto e redondo, muitos desses peixes têm espinhos curtos e podem se inflar como uma bola quando alarmados ou agitados. O sangue, o fígado e as gônadas deles são tão tóxicos que até 28 miligramas (0,001 onça) podem ser fatais. Esses peixes variam em cor e tamanho, chegando a 75 centímetros (29 polegadas) de comprimento.
+Os baiacus (blowfish ou puffer; espécies de _Tetraodontidae_) toleram melhor a água fria. Vivem ao longo de costas tropicais e temperadas do mundo todo, até mesmo em alguns rios do Sudeste Asiático e da África. De corpo robusto e redondo, muitos desses peixes têm espinhos curtos e podem se inflar como uma bola quando alarmados ou agitados. O sangue, o fígado e as gônadas deles são tão tóxicos que apenas 28 miligramas (0,001 onça) podem ser fatais. Esses peixes variam em cor e tamanho, chegando a 75 centímetros (29 polegadas) de comprimento.
 
 O peixe-balestra (triggerfish; espécies de _Balistidae_) ocorre em grande variedade, principalmente em mares tropicais. Tem o corpo alto e comprimido, lembrando uma panqueca marinha de até 60 centímetros (24 polegadas) de comprimento, com espinhos dorsais grandes e afiados. Evite todos eles, pois muitos têm carne venenosa.
 
-Embora a maioria das pessoas os evite por causa de sua ferocidade, às vezes comem barracuda (_Sphyraena barracuda_). Esses predadores de mares principalmente tropicais podem chegar a quase 1,5 metro (5 pés) de comprimento e já atacaram seres humanos sem provocação. Às vezes carregam na carne o veneno da ciguatera, o que os torna mortais se consumidos.
+Embora a maioria das pessoas evite as barracudas (_Sphyraena barracuda_) por causa de sua ferocidade, às vezes elas são consumidas. Esses predadores de mares principalmente tropicais podem chegar a quase 1,5 metro (5 pés) de comprimento e já atacaram seres humanos sem provocação. Às vezes carregam na carne a toxina da ciguatera (ciguatoxina), o que os torna mortais se consumidos.
 
 ### OUTRAS CRIATURAS MARINHAS PERIGOSAS
 
@@ -239,8 +239,8 @@ O polvo-de-anéis-azuis, a água-viva e as conchas-cone e terebra são outras cr
 
 A maioria dos polvos é excelente quando bem preparada. No entanto, o polvo-de-anéis-azuis (blue-ringed octopus; _Hapalochlaena lunulata_) pode infligir uma mordida mortal com seu bico de papagaio. Felizmente, ele se restringe à Grande Barreira de Corais da Austrália e é muito pequeno. É facilmente reconhecido pela cor geral branco-acinzentada e pelos anéis azuis iridescentes. As autoridades alertam que todas as espécies de polvo tropical devem ser tratadas com cautela por causa de suas mordidas peçonhentas, embora a carne seja comestível.
 
-As mortes relacionadas a águas-vivas são raras, mas a ferroada que elas causam é extremamente dolorosa. A caravela-portuguesa parece um grande balão rosa ou roxo flutuando no mar. Tem tentáculos peçonhentos que pendem até 12 metros (40 pés) abaixo do corpo. Os enormes tentáculos são, na verdade, colônias de células urticantes. A maioria das mortes conhecidas por águas-vivas é atribuída à caravela-portuguesa. Outras águas-vivas também podem causar ferroadas muito dolorosas. Evite os tentáculos longos de qualquer água-viva, mesmo as que foram arrastadas para a praia e aparentemente mortas.
+As mortes relacionadas a águas-vivas são raras, mas a ferroada que elas causam é extremamente dolorosa. A caravela-portuguesa parece um grande balão rosa ou roxo flutuando no mar. Tem tentáculos peçonhentos que pendem até 12 metros (40 pés) abaixo do corpo. Os enormes tentáculos são, na verdade, colônias de células urticantes. A maioria das mortes conhecidas por águas-vivas é atribuída à caravela-portuguesa. Outras águas-vivas também podem causar ferroadas muito dolorosas. Evite os tentáculos longos de qualquer água-viva, mesmo as que foram parar na praia e parecem mortas.
 
 As conchas-cone (cone shells; espécies de _Conidae_) subtropicais e tropicais têm um arpão farpado e peçonhento. Todas têm um fino padrão em forma de rede na concha. Uma membrana pode, eventualmente, ocultar essa coloração. Há conchas-cone muito peçonhentas, e algumas até letais, nos oceanos Índico e Pacífico. Evite qualquer concha em forma de casquinha de sorvete.
 
-As terebras (auger shells; espécies de _Terebridae_) são muito mais longas e finas do que as conchas-cone, mas podem ser quase tão mortais. São encontradas em mares temperados e tropicais. As dos oceanos Índico e Pacífico têm um veneno mais tóxico em seu arpão urticante. Não coma esses caracóis, pois a carne deles pode ser venenosa.
+As terebras (auger shells; espécies de _Terebridae_) são muito mais longas e finas do que as conchas-cone, mas podem ser quase tão mortais. São encontradas em mares temperados e tropicais. As dos oceanos Índico e Pacífico têm um veneno mais tóxico em seu arpão inoculador. Não coma esses caracóis, pois a carne deles pode ser venenosa.
