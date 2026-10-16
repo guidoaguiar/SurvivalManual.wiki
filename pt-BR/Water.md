@@ -2,7 +2,7 @@
 
 > A água é uma das suas necessidades mais urgentes em uma situação de sobrevivência. Você não vive muito tempo sem ela, especialmente em áreas quentes, onde perde água rapidamente pelo suor. Mesmo em áreas frias, você precisa de no mínimo 2 litros de água por dia para manter o rendimento.
 > 
-> Mais de três quartos do seu corpo é composto de líquidos. Seu corpo perde líquido por causa do calor, do frio, do estresse e do esforço. Para funcionar com eficiência, você precisa repor o líquido que o corpo perde. Portanto, um dos seus primeiros objetivos é conseguir um suprimento adequado de água.
+> Mais de três quartos do seu corpo são compostos de líquidos. Seu corpo perde líquido por causa do calor, do frio, do estresse e do esforço. Para funcionar com eficiência, você precisa repor o líquido que o corpo perde. Portanto, um dos seus primeiros objetivos é conseguir um suprimento adequado de água.
 
 ### FONTES DE ÁGUA
 
@@ -56,7 +56,7 @@ O gelo marinho de cor cinza ou opaco é salgado. Não o use sem dessalinizá-lo.
     * **Meios de obter e/ou tornar potável:** Use um pano para absorver a água e depois torça a água do pano.
     * **Observações:** Variações extremas de temperatura entre a noite e o dia podem causar condensação em superfícies metálicas. A seguir estão sinais a observar no deserto para ajudar a encontrar água:
       * Todas as trilhas levam à água. Você deve seguir na direção em que as trilhas convergem. Sinais de acampamentos, cinzas de fogueiras, fezes de animais e terreno pisoteado podem marcar trilhas.
-      * Bandos de aves circulam sobre pontos de água. Algumas aves voam para os pontos de água ao amanhecer e ao pôr do sol. Nesses horários, o voo costuma ser rápido e rente ao chão. Pegadas de aves ou o som de gorjeios à noite ou de manhã cedo às vezes indicam que há água por perto.
+      * Bandos de aves circulam sobre pontos de água. Algumas aves voam para os pontos de água ao amanhecer e ao pôr do sol. Nesses horários, o voo costuma ser rápido e rente ao chão. Pegadas de aves ou o som de gorjeios ao anoitecer ou de manhã cedo às vezes indicam que há água por perto.
 
 Se você não tem uma fonte confiável para repor o seu suprimento de água, fique atento às formas pelas quais o ambiente pode ajudar.
 
@@ -71,7 +71,7 @@ Urina | Contém resíduos corporais nocivos. Tem cerca de 2 por cento de sal.
 Sangue | É salgado e considerado um alimento; portanto, exige líquidos corporais adicionais para ser digerido. Pode transmitir doenças.
 Água do mar | Tem cerca de 4 por cento de sal. São necessários cerca de 2 litros de líquidos do corpo para eliminar os resíduos de 1 litro de água do mar. Portanto, ao beber água do mar, você esgota o suprimento de água do seu corpo, o que pode causar a morte.
 
-O orvalho abundante pode fornecer água. Amarre trapos ou tufos de capim fino em volta dos tornozelos e ande pela grama coberta de orvalho antes do nascer do sol. À medida que os trapos ou tufos de capim absorverem o orvalho, torça a água para dentro de um recipiente. Repita o processo até ter um suprimento de água ou até o orvalho acabar. Nativos da Austrália às vezes recolhem assim até 1 litro por hora.
+O orvalho abundante pode fornecer água. Amarre trapos ou tufos de capim fino em volta dos tornozelos e ande pela grama coberta de orvalho antes do nascer do sol. À medida que os trapos ou tufos de capim absorverem o orvalho, torça a água para dentro de um recipiente. Repita o processo até ter um suprimento de água ou até o orvalho acabar. Aborígenes australianos às vezes recolhem assim até 1 litro por hora.
 
 Abelhas ou formigas entrando em um buraco em uma árvore podem indicar um buraco cheio de água. Sifone a água com um tubo de plástico ou retire-a com uma concha improvisada. Você também pode enfiar um pano no buraco para absorver a água e depois torcê-la do pano.
 
@@ -87,7 +87,7 @@ Os bambuzais verdes são uma excelente fonte de água doce. A água do bambu ver
 > 
 > Purifique a água antes de bebê-la.
 
-Onde quer que você encontre bananeiras, bananeiras-da-terra (plantain) ou cana-de-açúcar, você consegue água. Corte a árvore, deixando um toco de cerca de 30 centímetros (12 polegadas), e escave o centro do toco de modo que a cavidade fique em formato de tigela. A água das raízes começará imediatamente a encher a cavidade. As três primeiras vezes que ela encher, a água será amarga, mas as seguintes serão agradáveis ao paladar. O toco ([Figura 6-4](#fig6-4)) fornecerá água por até 4 dias. Cubra-o para impedir a entrada de insetos.
+Onde quer que você encontre bananeiras, bananeiras-da-terra (plantain) ou cana-de-açúcar, você consegue água. Corte a árvore, deixando um toco de cerca de 30 centímetros (12 polegadas), e escave o centro do toco de modo que a cavidade fique em formato de tigela. A água das raízes começará imediatamente a encher a cavidade. A água das três primeiras enchidas será amarga, mas a das seguintes será agradável ao paladar. O toco ([Figura 6-4](#fig6-4)) fornecerá água por até 4 dias. Cubra-o para impedir a entrada de insetos.
 
 <a name="fig6-4"></a>![Figura 6-4\. Água do toco de bananeira-da-terra ou de bananeira](fig06-04.png)
 
@@ -97,7 +97,7 @@ Alguns cipós tropicais podem fornecer água. Faça um entalhe no cipó o mais a
 
 > **CUIDADO**
 > 
-> Certifique-se de que o cipó não é venenoso.
+> Certifique-se de que o cipó não seja venenoso.
 
 <a name="fig6-5"></a>![Figura 6-5\. Água de um cipó](fig06-05.png)
 
@@ -119,7 +119,7 @@ Folhas, caules ou hastes carnudos, como o bambu, contêm água. Corte ou entalhe
 
 As árvores a seguir também podem fornecer água:
 
-* _Palmeiras._ O buri (palmeira asiática, *Corypha*), o coqueiro, a palmeira-de-açúcar (sugar palm), o rotim (rattan) e a nipa (nips) contêm líquido. Machuque uma fronde inferior e puxe-a para baixo para que a árvore "sangre" no ferimento.
+* _Palmeiras._ O buri (palmeira asiática, *Corypha*), o coqueiro, a palmeira-de-açúcar (sugar palm), o rotim (rattan) e a nipa (nips) contêm líquido. Amasse uma folha inferior e puxe-a para baixo para que a árvore "sangre" no ferimento.
 * _Árvore-do-viajante._ Encontrada em Madagascar, essa árvore tem uma bainha em forma de taça na base das folhas, onde a água se acumula.
 * _Umbrella tree (árvore-guarda-chuva)._ As bases das folhas e as raízes dessa árvore do oeste da África tropical podem fornecer água.
 * _Baobá._ Essa árvore das planícies arenosas do norte da Austrália e da África acumula água em seu tronco em forma de garrafa durante a estação chuvosa. Com frequência, é possível encontrar água clara e doce nessas árvores depois de semanas de tempo seco.
@@ -142,17 +142,17 @@ Você pode construir dois tipos de destiladores acima do solo. Para fazer o **de
 
 Para fazer o destilador, você deve:
 
-* Encher o saco de ar, virando a abertura para a brisa ou "recolhendo" ar para dentro do saco.
-* Encher o saco plástico de metade a três quartos com vegetação verde e folhosa. Remova todos os gravetos duros ou espinhos afiados que possam furar o saco.
-* Colocar uma pedra pequena ou item semelhante dentro do saco.
-* Fechar o saco e amarrar a boca com firmeza o mais perto possível da ponta do saco, para manter o máximo de espaço de ar. Se você tiver um pedaço de tubo, um canudo pequeno ou um caniço oco, insira uma das pontas na boca do saco antes de amarrá-la com firmeza. Depois, amarre ou tampe o tubo para que o ar não escape. Esse tubo permitirá escoar a água condensada sem desamarrar o saco.
+* Encha o saco de ar, virando a abertura para a brisa ou "recolhendo" ar para dentro do saco.
+* Encha o saco plástico de metade a três quartos com vegetação verde e folhosa. Remova todos os gravetos duros ou espinhos afiados que possam furar o saco.
+* Coloque uma pedra pequena ou item semelhante dentro do saco.
+* Feche o saco e amarrar a boca com firmeza o mais perto possível da ponta do saco, para manter o máximo de espaço de ar. Se você tiver um pedaço de tubo, um canudo pequeno ou um caniço oco, insira uma das pontas na boca do saco antes de amarrá-la com firmeza. Depois, amarre ou tampe o tubo para que o ar não escape. Esse tubo permitirá escoar a água condensada sem desamarrar o saco.
 
 > **CUIDADO**
 > 
 > Não use vegetação venenosa. Ela fornecerá líquido venenoso.
 
-* Colocar o saco, com a boca voltada para baixo, em uma encosta sob sol pleno. Posicionar a boca do saco um pouco mais alta do que o ponto mais baixo do saco.
-* Acomodar o saco no lugar de modo que a pedra vá parar no ponto mais baixo do saco.
+* Coloque o saco em uma encosta sob sol pleno, com a boca voltada para a parte de baixo da encosta. Posicione a boca do saco um pouco mais alta do que o ponto mais baixo do saco.
+* Acomode o saco no lugar de modo que a pedra vá parar no ponto mais baixo do saco.
 
 Para retirar a água condensada do destilador, afrouxe a amarra da boca do saco e incline o saco para que a água acumulada em volta da pedra escorra. Depois, amarre a boca novamente com firmeza e reposicione o destilador para permitir mais condensação.
 
@@ -178,16 +178,16 @@ Escolha um local onde você acredite que o solo contenha umidade (como o leito s
 
 Para construir o destilador, você deve:
 
-* Cavar um buraco em forma de tigela com cerca de 1 metro (3 pés) de largura e 60 centímetros (24 polegadas) de profundidade.
-* Cavar um poço coletor no centro do buraco. A profundidade e o perímetro do poço dependerão do tamanho do recipiente que você tiver para colocar nele. O fundo do poço deve permitir que o recipiente fique de pé.
-* Prender o tubo ao fundo do recipiente, formando um nó simples frouxo no tubo.
-* Colocar o recipiente de pé no poço.
-* Estender a ponta solta do tubo para cima, por cima e para além da borda do buraco.
-* Colocar a lâmina de plástico sobre o buraco, cobrindo as bordas com terra para mantê-la no lugar.
-* Colocar uma pedra no centro da lâmina de plástico.
-* Baixar a lâmina de plástico para dentro do buraco até ficar cerca de 40 centímetros (16 polegadas) abaixo do nível do solo. Agora ela forma um cone invertido com a pedra no vértice. Certifique-se de que o vértice do cone fique exatamente sobre o seu recipiente. Certifique-se também de que o cone de plástico não encoste nas laterais do buraco, porque a terra absorverá a água condensada.
-* Pôr mais terra nas bordas do plástico para mantê-lo firme no lugar e evitar a perda de umidade.
-* Tampar o tubo quando não estiver em uso, para impedir que a umidade evapore e para manter os insetos fora.
+* Cave um buraco em forma de tigela com cerca de 1 metro (3 pés) de largura e 60 centímetros (24 polegadas) de profundidade.
+* Cave um poço coletor no centro do buraco. A profundidade e o perímetro do poço dependerão do tamanho do recipiente que você tiver para colocar nele. O fundo do poço deve permitir que o recipiente fique de pé.
+* Prenda o tubo ao fundo do recipiente, formando um nó simples frouxo no tubo.
+* Coloque o recipiente de pé no poço.
+* Estenda a ponta solta do tubo para cima, por cima e para além da borda do buraco.
+* Coloque a lâmina de plástico sobre o buraco, cobrindo as bordas com terra para mantê-la no lugar.
+* Coloque uma pedra no centro da lâmina de plástico.
+* Baixe a lâmina de plástico para dentro do buraco até ficar cerca de 40 centímetros (16 polegadas) abaixo do nível do solo. Agora ela forma um cone invertido com a pedra no vértice. Certifique-se de que o vértice do cone fique exatamente sobre o seu recipiente. Certifique-se também de que o cone de plástico não encoste nas laterais do buraco, porque a terra absorverá a água condensada.
+* Ponha mais terra nas bordas do plástico para mantê-lo firme no lugar e evitar a perda de umidade.
+* Tampe o tubo quando não estiver em uso, para impedir que a umidade evapore e para manter os insetos fora.
 
 Você pode beber a água sem perturbar o destilador usando o tubo como canudo. Ao abrir o destilador, você libera o ar úmido e quente que se acumulou.
 
@@ -215,13 +215,13 @@ Quando possível, purifique toda a água obtida de vegetação ou do solo ferven
 
 Purifique a água pelos seguintes métodos:
 
-* Se você teve sorte, colocou um filtro como [o LifeStraw](LifeStraw) em [seu kit](Kits)
+* Com sorte, você levou um filtro como [o LifeStraw](LifeStraw) no [seu kit](Kits)
 * Use pastilhas de purificação de água. (Siga as instruções fornecidas.)
-* Coloque 5 gotas de tintura de iodo a 2 por cento em um cantil cheio de água limpa. Se o cantil estiver cheio de água turva ou fria, use 10 gotas. (Deixe o cantil com a água em repouso por 30 minutos antes de beber.)
-* Use 2 gotas de polvidona-iodo (povidone-iodine) a 10 por cento (concentração militar) ou polvidona-iodo titulada a 1 por cento. O equivalente civil costuma ter concentração de 2 por cento, então serão necessárias 10 gotas. Deixe em repouso por 30 minutos. Se a água estiver fria e limpa, espere 60 minutos. Se estiver muito fria ou turva, acrescente 4 gotas e espere 60 minutos.
+* Coloque 5 gotas de tintura de iodo a 2 por cento em um cantil cheio de água límpida. Se o cantil estiver cheio de água turva ou fria, use 10 gotas. (Deixe o cantil com a água em repouso por 30 minutos antes de beber.)
+* Use 2 gotas de iodopovidona (PVP-I; povidone-iodine) a 10 por cento (concentração militar) ou iodopovidona titulada a 1 por cento. O equivalente civil costuma ter concentração de 2 por cento, então serão necessárias 10 gotas. Deixe em repouso por 30 minutos. Se a água estiver fria e límpida, espere 60 minutos. Se estiver muito fria ou turva, acrescente 4 gotas e espere 60 minutos.
 * Coloque 2 gotas de água sanitária (hipoclorito de sódio a 5,25 por cento) em um cantil de água. Deixe em repouso por 30 minutos. Se a água estiver fria ou turva, espere 60 minutos. Lembre-se de que nem toda água sanitária é igual em todo o mundo; verifique a concentração de hipoclorito de sódio disponível.
 * Use permanganato de potássio, comercializado comumente como Cristais de Condy (Condy's Crystals), para várias aplicações, incluindo a desinfecção de emergência da água. Os cristais têm tamanho irregular, então você deve avaliar a dosagem real pela cor da água depois de acrescentar os cristais. Acrescente três cristais pequenos a 1 litro (1 quarto de galão) de água. Se a água ficar rosa-vivo depois de esperar 30 minutos, considera-se que a água está purificada. Se a água ficar rosa-escuro, há permanganato de potássio demais para beber com segurança. Acrescente mais água para diluir a mistura ou guarde-a para usar como solução antisséptica. Se a água ficar totalmente vermelha, como a cor do suco de cranberry, a solução pode ser usada como antifúngico.
-* Ferva a água de beber. Este é o método mais seguro de purificar a água de beber. Ao atingir uma fervura plena, você pode ter certeza de que está destruindo todos os patógenos vivos transmitidos pela água.
+* Ferva a água de beber. Este é o método mais seguro de purificar a água de beber. Ao atingir uma fervura vigorosa (borbulhando forte), você pode ter certeza de que está destruindo todos os patógenos vivos transmitidos pela água.
 
 Ao beber água não potável, você pode contrair doenças ou engolir organismos que podem prejudicá-lo e facilmente levar a doenças transmitidas pela água potencialmente fatais.
 
@@ -237,7 +237,7 @@ Exemplos de outras doenças ou organismos são:
 * _Disenteria._ Você pode ter diarreia intensa e prolongada com fezes sanguinolentas, febre e fraqueza.
 * _Cólera e febre tifoide._ Você pode ser suscetível a essas doenças independentemente de vacinas. A cólera pode causar diarreia aquosa profusa, vômitos e cãibras nas pernas. Os sintomas da febre tifoide incluem febre, dor de cabeça, perda de apetite, prisão de ventre e sangramento no intestino.
 * _Hepatite A._ Os sintomas incluem diarreia, dor abdominal, icterícia e urina escura. Essa infecção pode se espalhar pelo contato próximo entre pessoas ou pela ingestão de água ou alimentos contaminados.
-* _Trematódeos (flukes)._ A água parada e poluída, especialmente em áreas tropicais, costuma conter trematódeos do sangue. Se você engolir trematódeos, eles penetram na corrente sanguínea, vivem como parasitas e causam doença.
+* _Trematódeos (flukes)._ A água parada e poluída, especialmente em áreas tropicais, costuma conter trematódeos do sangue (esquistossomos). Se você engolir trematódeos, eles penetram na corrente sanguínea, vivem como parasitas e causam doença.
 * _Sanguessugas._ Se você engolir uma sanguessuga, ela pode se fixar na passagem da garganta ou dentro do nariz. Ela suga sangue, cria uma ferida e se move para outra área. Cada ferida sangrando pode infeccionar.
 
 ### DISPOSITIVOS DE FILTRAÇÃO DE ÁGUA

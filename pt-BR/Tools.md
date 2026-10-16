@@ -6,11 +6,11 @@
 
 ### BASTÕES
 
-Um bastão deve ser uma das primeiras ferramentas que você consegue. Para caminhar, ele oferece apoio e ajuda a subir e descer encostas íngremes. Se usado corretamente, tem alguma capacidade de arma, especialmente contra cobras e cães. Ele deve ter aproximadamente a sua altura ou, pelo menos, a altura das sobrancelhas. O bastão não deve ser maior do que você consegue manejar com eficácia quando estiver cansado e desnutrido. Ele oferece uma proteção inestimável para os olhos quando você se desloca no escuro por mato fechado e espinhos.
+Um bastão deve ser uma das primeiras ferramentas que você deve obter. Para caminhar, ele oferece apoio e ajuda a subir e descer encostas íngremes. Se usado corretamente, tem alguma capacidade de arma, especialmente contra cobras e cães. Ele deve ter aproximadamente a sua altura ou, pelo menos, a altura das sobrancelhas. O bastão não deve ser maior do que você consegue manejar com eficácia quando estiver cansado e desnutrido. Ele oferece uma proteção inestimável para os olhos quando você se desloca no escuro por mato fechado e espinhos.
 
 ### PORRETES
 
-Você segura os porretes; não os arremessa. Mesmo assim, o porrete pode estender a sua área de defesa além das pontas dos dedos. Ele também serve para aumentar a força de um golpe sem machucar você. Os três tipos básicos de porrete são explicados a seguir.
+Você segura os porretes; não os arremessa. Mesmo assim, o porrete pode estender a sua área de defesa além das pontas dos dedos. Ele também serve para aumentar a força de um golpe sem se machucar. Os três tipos básicos de porrete são explicados a seguir.
 
 **PORRETE SIMPLES**
 
@@ -42,7 +42,7 @@ Facas, lâminas de lança e pontas de flecha se enquadram na categoria de armas 
 
 **FACAS**
 
-Uma faca tem três funções básicas. Ela pode perfurar, golpear ou cortar com força (talhar), e cortar. A faca também é uma ferramenta inestimável para construir outros itens de sobrevivência. Você pode se ver sem faca, ou precisar de outro tipo de faca ou de uma lança. Para improvisar, você pode usar pedra, osso, madeira ou metal para fazer uma lâmina de faca ou de lança.
+Uma faca tem três funções básicas. Ela pode perfurar, talhar ou golpear, e cortar. A faca também é uma ferramenta inestimável para construir outros itens de sobrevivência. Você pode se ver sem faca, ou precisar de outro tipo de faca ou de uma lança. Para improvisar, você pode usar pedra, osso, madeira ou metal para fazer uma lâmina de faca ou de lança.
 
 **Pedra**
 
@@ -52,7 +52,7 @@ Para fazer uma faca de pedra, você precisará de um pedaço de pedra de borda a
 
 **Figura 12-3\. Fabricação de uma faca de pedra**
 
-Comece a fazer a faca desbastando o formato desejado no seu pedaço de pedra afiada, com a ferramenta de lascar. Procure deixar a faca bem fina. Depois, pressione a ferramenta de retocar contra as bordas. Isso fará lascas se soltarem do lado oposto da borda, deixando um fio afiado como navalha. Use a ferramenta de retocar ao longo de todo o comprimento da borda que você precisa afiar. Com o tempo, você terá um fio de corte muito afiado, que poderá usar como faca.
+Comece a fazer a faca desbastando o formato desejado no seu pedaço de pedra afiada, com a ferramenta de lascar. Procure deixar a faca razoavelmente fina. Depois, pressione a ferramenta de retocar contra as bordas. Isso fará lascas se soltarem do lado oposto da borda, deixando um fio afiado como navalha. Use a ferramenta de retocar ao longo de todo o comprimento da borda que você precisa afiar. Com o tempo, você terá um fio de corte muito afiado, que poderá usar como faca.
 
 Amarre a lâmina a algum tipo de cabo ([Figura 12-3](#fig12-3)).
 
@@ -66,13 +66,13 @@ Você também pode usar osso como arma de lâmina improvisada eficaz. Primeiro, 
 
 **Madeira**
 
-Você pode fazer armas de lâmina improvisadas com madeira. Use-as apenas para perfurar. O bambu é a única madeira que mantém um fio adequado. Para fazer uma faca de madeira, primeiro escolha um pedaço de madeira dura de fibra reta com cerca de 30 centímetros (12 polegadas) de comprimento e 2,5 centímetros (1 polegada) de diâmetro. Faça a lâmina com cerca de 15 centímetros (6 polegadas) de comprimento. Desbaste-a até formar uma ponta. Use apenas as partes da madeira com fibra reta. Não use o cerne nem a medula, pois eles dariam um ponto fraco.
+Você pode fazer armas de lâmina improvisadas com madeira. Use-as apenas para perfurar. O bambu é a única madeira que mantém um fio adequado. Para fazer uma faca de madeira, primeiro escolha um pedaço de madeira dura de fibra reta com cerca de 30 centímetros (12 polegadas) de comprimento e 2,5 centímetros (1 polegada) de diâmetro. Faça a lâmina com cerca de 15 centímetros (6 polegadas) de comprimento. Desbaste-a até formar uma ponta. Use apenas as partes da madeira com fibra reta. Não use o cerne nem a medula, pois eles dariam uma ponta fraca.
 
-Endureça a ponta por um processo conhecido como endurecimento ao fogo. Se for possível fazer fogo, seque a parte da lâmina lentamente sobre o fogo até que fique levemente carbonizada. Quanto mais seca a madeira, mais dura a ponta. Depois de carbonizar levemente a parte da lâmina, afie-a em uma pedra grossa. Se usar bambu, depois de moldar a lâmina, retire o restante da madeira da parte interna do bambu para deixar a lâmina mais fina. A remoção é feita assim porque a parte mais dura do bambu é a camada externa. Mantenha o máximo possível dessa camada, para obter a lâmina mais dura possível. Ao carbonizar o bambu sobre o fogo, carbonize apenas a madeira interna; não carbonize a parte externa.
+Endureça a ponta por um processo conhecido como endurecimento ao fogo. Se for possível fazer fogo, seque a parte da lâmina lentamente sobre o fogo até que fique levemente carbonizada. Quanto mais seca a madeira, mais dura a ponta. Depois de carbonizar levemente a parte da lâmina, afie-a em uma pedra áspera. Se usar bambu, depois de moldar a lâmina, retire o restante da madeira da parte interna do bambu para deixar a lâmina mais fina. A remoção é feita assim porque a parte mais dura do bambu é a camada externa. Mantenha o máximo possível dessa camada, para obter a lâmina mais dura possível. Ao carbonizar o bambu sobre o fogo, carbonize apenas a madeira interna; não carbonize a parte externa.
 
 **Metal**
 
-O metal é o melhor material para fazer armas de lâmina improvisadas. Quando bem projetado, o metal pode cumprir os três usos de uma faca: perfurar, fatiar ou talhar, e cortar. Primeiro, escolha um pedaço de metal adequado, o que mais se pareça com o produto final desejado. Dependendo do tamanho e do formato original, você pode obter uma ponta e um fio de corte esfregando o metal em uma pedra de superfície áspera. Se o metal for macio o bastante, você pode malhar uma das bordas a frio. Use uma superfície plana e dura adequada como bigorna e um objeto menor e mais duro, de pedra ou metal, como martelo para malhar a borda. Faça o cabo da faca com madeira, osso ou outro material que proteja a sua mão.
+O metal é o melhor material para fazer armas de lâmina improvisadas. Quando bem projetado, o metal pode cumprir os três usos de uma faca: perfurar, talhar ou golpear, e cortar. Primeiro, escolha um pedaço de metal adequado, o que mais se pareça com o produto final desejado. Dependendo do tamanho e do formato original, você pode obter uma ponta e um fio de corte esfregando o metal em uma pedra de superfície áspera. Se o metal for macio o bastante, você pode malhar uma das bordas a frio. Use uma superfície plana e dura adequada como bigorna e um objeto menor e mais duro, de pedra ou metal, como martelo para malhar a borda. Faça o cabo da faca com madeira, osso ou outro material que proteja a sua mão.
 
 **Outros materiais**
 
@@ -80,7 +80,7 @@ Você pode usar outros materiais para produzir armas de lâmina. O vidro é uma 
 
 **LÂMINAS DE LANÇA**
 
-Para fazer lanças, use os mesmos procedimentos usados para fazer a lâmina de uma faca. Depois, escolha uma haste (um tronco jovem e reto) de 1,2 a 1,5 metro (4 a 5 pés) de comprimento. O comprimento deve permitir que você manobre a lança com facilidade e eficácia. Fixe a lâmina da lança à haste com amarração. O método preferido é rachar a ponta do cabo, inserir a lâmina e depois enrolar ou amarrar bem firme. Você pode usar outros materiais sem acrescentar uma lâmina. Escolha uma haste reta de madeira dura de 1,2 a 1,5 metro (4 a 5 pés) de comprimento e desbaste uma das pontas até formar uma ponta aguda. Se possível, endureça a ponta ao fogo. O bambu também dá uma excelente lança. Escolha um pedaço de 1,2 a 1,5 metro (4 a 5 pés) de comprimento. A partir de 8 a 10 centímetros (3 a 4 polegadas) da extremidade que será a ponta, desbaste a extremidade em um ângulo de 45 graus ([Figura 12-4](#fig12-4)). Lembre-se: para afiar as bordas, desbaste apenas a parte interna.
+Para fazer lanças, use os mesmos procedimentos usados para fazer a lâmina de uma faca. Depois, escolha uma haste (uma arvoreta reta) de 1,2 a 1,5 metro (4 a 5 pés) de comprimento. O comprimento deve permitir que você manobre a lança com facilidade e eficácia. Fixe a lâmina da lança à haste com amarração. O método preferido é rachar a ponta do cabo, inserir a lâmina e depois enrolar ou amarrar bem firme. Você pode usar outros materiais sem acrescentar uma lâmina. Escolha uma haste reta de madeira dura de 1,2 a 1,5 metro (4 a 5 pés) de comprimento e desbaste uma das pontas até formar uma ponta aguda. Se possível, endureça a ponta ao fogo. O bambu também dá uma excelente lança. Escolha um pedaço de 1,2 a 1,5 metro (4 a 5 pés) de comprimento. A partir de 8 a 10 centímetros (3 a 4 polegadas) da extremidade que será a ponta, desbaste a extremidade em um ângulo de 45 graus ([Figura 12-4](#fig12-4)). Lembre-se: para afiar as bordas, desbaste apenas a parte interna.
 
 <a name="fig12-4"></a>![Figura 12-4\. Lança de bambu](fig12-04.png)
 
@@ -122,7 +122,7 @@ A boleadeira é outra arma improvisada fácil de fazer ([Figura 12-7](#fig12-7))
 
 ### CORDAME E AMARRAÇÃO
 
-<a name="para12-25"></a>12-25\. Muitos materiais são fortes o bastante para servir de cordame e amarração. Vários materiais naturais e artificiais estão disponíveis em uma situação de sobrevivência. Por exemplo, você pode tornar um cinto de algodão trançado muito mais útil desfiando-o. Depois, pode usar o fio para outras finalidades (linha de pesca, linha para costura e amarração).
+<a name="para12-25"></a>12-25\. Muitos materiais são fortes o bastante para servir de cordame e amarração. Vários materiais naturais e artificiais estão disponíveis em uma situação de sobrevivência. Por exemplo, você pode tornar um cinto de fita (cadarço) de algodão muito mais útil desfiando-o. Depois, pode usar o fio para outras finalidades (linha de pesca, linha para costura e amarração).
 
 **SELEÇÃO DE CORDAME NATURAL**
 
@@ -136,7 +136,7 @@ A boleadeira é outra arma improvisada fácil de fazer ([Figura 12-7](#fig12-7))
 
 O melhor material natural para amarrar objetos pequenos é o tendão (sinew). Você pode obter tendão dos tendões de animais de caça grandes, como o veado. Retire os tendões do animal e seque-os completamente. Esmague os tendões secos para que se separem em fibras. Umedeça as fibras e torça-as em um fio contínuo. Se precisar de um material de amarração mais forte, você pode trançar os fios. Ao usar tendão em amarrações pequenas, você não precisa de nós, pois o tendão umedecido é pegajoso e endurece ao secar.
 
-Você pode desfiar e trançar fibras vegetais da casca interna de algumas árvores para fazer corda. Podem ser usadas a tília (linden), o olmo (elm), a nogueira-pecã ou hickory (*Carya*), o carvalho-branco, a amoreira, o castanheiro (chestnut) e o cedro (cedar) vermelho e o branco. Depois de fazer a corda, teste-a para ter certeza de que é forte o bastante para o seu propósito. Você pode tornar esses materiais mais fortes trançando vários fios juntos.
+Você pode desfiar e trançar fibras vegetais da casca interna de algumas árvores para fazer corda. Podem ser usadas a tília (linden), o olmo (elm), a hickory (*Carya*, gênero da nogueira-pecã), o carvalho-branco, a amoreira, o castanheiro (chestnut) e o cedro (cedar) vermelho e o branco. Depois de fazer a corda, teste-a para ter certeza de que é forte o bastante para o seu propósito. Você pode tornar esses materiais mais fortes trançando vários fios juntos.
 
 Você pode usar couro cru para trabalhos de amarração maiores. Faça o couro cru com a pele de animais de caça de porte médio ou grande. Depois de esfolar o animal, retire o excesso de gordura e quaisquer pedaços de carne da pele. Seque a pele completamente. Não é preciso esticá-la, desde que não haja dobras que retenham umidade. Você não precisa tirar o pelo da pele. Corte a pele enquanto estiver seca. Faça cortes com cerca de 6 milímetros (1/4 de polegada) de largura. Comece pelo centro do couro e faça um único corte circular contínuo, trabalhando no sentido horário até a borda externa do couro. Deixe o couro cru de molho por 2 a 4 horas ou até ficar macio. Use-o molhado, esticando-o o máximo possível ao aplicá-lo. Ele ficará forte e durável quando secar.
 
@@ -168,11 +168,11 @@ Você pode usar muitos materiais para roupas e isolamento. Estão disponíveis t
 
 **CONJUNTO DO PARAQUEDAS**
 
-Considere todo o conjunto do paraquedas como um recurso. Aproveite cada pedaço de tecido e de ferragem, incluindo a calota, as linhas de suspensão, os mosquetões de conexão e o arnês do paraquedas. Antes de desmontar o paraquedas, considere todas as suas necessidades de sobrevivência e planeje usar as diferentes partes do paraquedas de acordo. Por exemplo, considere as necessidades de abrigo, de uma mochila e de roupas ou isolamento adicionais.
+Considere todo o conjunto do paraquedas como um recurso. Aproveite cada pedaço de tecido e de ferragem, incluindo o velame, as linhas de suspensão, os mosquetões de conexão e o arnês do paraquedas. Antes de desmontar o paraquedas, considere todas as suas necessidades de sobrevivência e planeje usar as diferentes partes do paraquedas de acordo. Por exemplo, considere as necessidades de abrigo, de uma mochila e de roupas ou isolamento adicionais.
 
 **PELES DE ANIMAIS**
 
-A escolha de peles de animais em uma situação de sobrevivência será, na maioria das vezes, limitada ao que você conseguir capturar ou caçar. No entanto, se houver abundância de animais selvagens, escolha os couros de animais maiores, com pelagem mais densa e muita gordura. Se possível, não use peles de animais infectados ou doentes. Como vivem na natureza, os animais são portadores de pragas como carrapatos, piolhos e pulgas. Por causa dessas pragas, use água para limpar bem qualquer pele obtida de qualquer animal. Se não houver água, pelo menos sacuda bem a pele. Como no couro cru, estenda a pele e retire toda a gordura e a carne. Seque a pele completamente. Use as áreas das articulações dos quartos traseiros para fazer sapatos, luvas ou meias. Use o couro com o pelo para dentro, pelo seu efeito isolante.
+A escolha de peles de animais em uma situação de sobrevivência será, na maioria das vezes, limitada ao que você conseguir capturar ou caçar. No entanto, se houver abundância de animais selvagens, escolha os couros de animais maiores, com pelagem mais densa e muita gordura. Se possível, não use peles de animais infectados ou doentes. Como vivem na natureza, os animais são portadores de pragas como carrapatos, piolhos e pulgas. Por causa dessas pragas, use água para limpar bem qualquer pele obtida de qualquer animal. Se não houver água, pelo menos sacuda bem a pele. Como no couro cru, estenda a pele e retire toda a gordura e a carne. Seque a pele completamente. Use as áreas das articulações dos quartos traseiros para fazer sapatos, luvas sem dedos (mitenes) ou meias. Use o couro com o pelo para dentro, pelo seu efeito isolante.
 
 **FIBRAS VEGETAIS**
 
