@@ -108,7 +108,7 @@ A presença de material de precipitação radioativa na sua área exige pequenas
 
 Como dito anteriormente, a eficácia do material de blindagem depende de sua espessura e densidade. Uma espessura ampla de material de blindagem reduzirá o nível de radiação a quantidades desprezíveis.
 
-O principal motivo para encontrar e construir um abrigo é obter proteção, o mais rápido possível, contra os altos níveis de radiação da precipitação gama inicial. Cinco minutos para localizar o abrigo é um bom parâmetro. A rapidez em encontrar abrigo é absolutamente essencial. Sem abrigo, a dose recebida nas primeiras horas excederá a recebida durante o resto de uma semana em uma área contaminada. A dose recebida nessa primeira semana excederá a dose acumulada durante o resto de uma vida passada na mesma área contaminada.
+O principal motivo para encontrar e construir um abrigo é obter proteção, o mais rápido possível, contra os altos níveis de radiação da precipitação gama dos primeiros momentos. Cinco minutos para localizar o abrigo é um bom parâmetro. A rapidez em encontrar abrigo é absolutamente essencial. Sem abrigo, a dose recebida nas primeiras horas excederá a recebida durante o resto de uma semana em uma área contaminada. A dose recebida nessa primeira semana excederá a dose acumulada durante o resto de uma vida passada na mesma área contaminada.
 
 **Materiais de blindagem**
 
@@ -130,10 +130,10 @@ Ao cavar uma trincheira, trabalhe de dentro dela assim que ela for grande o sufi
 
 **Outros abrigos**
 
-Embora um abrigo subterrâneo coberto por 1 metro (3 pés) ou mais de terra ofereça a melhor proteção contra a radiação da precipitação, as seguintes estruturas desocupadas (na ordem listada) oferecem a melhor proteção a seguir:
+Embora um abrigo subterrâneo coberto por 1 metro (3 pés) ou mais de terra ofereça a melhor proteção contra a radiação da precipitação, as seguintes estruturas desocupadas (na ordem listada) oferecem a melhor proteção depois dessa:
 
 * Cavernas e túneis cobertos por mais de 1 metro (3 pés) de terra.
-* Porões de tempestade ou de armazenamento.
+* Abrigos subterrâneos contra tempestades ou depósitos subterrâneos.
 * Bueiros.
 * Porões ou adegas de edifícios abandonados.
 * Edifícios abandonados feitos de pedra ou de barro.
@@ -187,7 +187,7 @@ A neve retirada de 15 centímetros (6 polegadas) ou mais abaixo da superfície d
 
 **Córregos e rios**
 
-A água de córregos e rios estará relativamente livre de precipitação radioativa em poucos dias após a última explosão nuclear, por causa da diluição. Se possível, filtre essa água antes de beber para eliminar as partículas radioativas. O melhor método de filtração é cavar buracos de sedimentação ou bacias de infiltração ao lado da fonte de água. A água se infiltrará lateralmente no buraco, através do solo intermediário, que atua como agente filtrante e remove as partículas de precipitação contaminadas que se depositaram no corpo d'água original. Esse método pode remover até 99 por cento da radioatividade da água. Você deve cobrir o buraco de alguma forma para evitar nova contaminação. Veja a [Figura 6-9](Water) para um exemplo de filtro de água.
+A água de córregos e rios estará relativamente livre de precipitação radioativa dentro de alguns dias após a última explosão nuclear, por causa da diluição. Se possível, filtre essa água antes de beber para eliminar as partículas radioativas. O melhor método de filtração é cavar buracos de sedimentação ou bacias de infiltração ao lado da fonte de água. A água se infiltrará lateralmente no buraco, através do solo intermediário, que atua como agente filtrante e remove as partículas de precipitação contaminadas que se depositaram no corpo d'água original. Esse método pode remover até 99 por cento da radioatividade da água. Você deve cobrir o buraco de alguma forma para evitar nova contaminação. Veja a [Figura 6-9](Water) para um exemplo de filtro de água.
 
 **Água parada**
 
@@ -213,7 +213,7 @@ Primeiro, não coma um animal que pareça doente. Ele pode ter desenvolvido uma 
 
 Esfole todos os animais com cuidado, para impedir que partículas radioativas presentes na pele ou no pelo entrem no corpo. Não coma a carne próxima aos ossos e às articulações, pois o esqueleto de um animal contém mais de 90 por cento da radioatividade. No entanto, o restante do tecido muscular do animal será seguro para comer. Antes de cozinhá-la, corte a carne separando-a do osso, deixando pelo menos 3 milímetros (1/8 de polegada) de espessura de carne no osso. Descarte todos os órgãos internos (coração, fígado e rins), pois eles tendem a concentrar a radioatividade beta e gama.
 
-Cozinhe toda a carne até que fique bem passada. Para ter certeza de que a carne está bem passada, corte-a em pedaços com menos de 13 milímetros de espessura (4 1/2 polegadas de espessura) antes de cozinhar. Esses cortes também reduzirão o tempo de cozimento e economizarão combustível.
+Cozinhe toda a carne até que fique bem passada. Para ter certeza de que a carne está bem passada, corte-a em pedaços com menos de 13 milímetros de espessura (1/2 polegada de espessura) antes de cozinhar. Esses cortes também reduzirão o tempo de cozimento e economizarão combustível.
 
 A extensão da contaminação em peixes e animais aquáticos será muito maior que a dos animais terrestres. Isso vale também para as plantas aquáticas, especialmente em áreas costeiras. Use fontes de alimento aquáticas somente em condições de extrema emergência.
 
@@ -249,7 +249,7 @@ Alguns germes podem formar cascas protetoras, ou esporos, que lhes permitem sobr
 
 **Toxinas**
 
-Toxinas são substâncias que plantas, animais ou germes produzem naturalmente. São essas toxinas que realmente prejudicam o homem, não as bactérias. Um exemplo é a botulina, que produz o botulismo. A ciência moderna permitiu a produção dessas toxinas em larga escala sem o uso do germe que as produz. As toxinas podem produzir efeitos semelhantes aos dos agentes químicos. No entanto, as vítimas de toxinas podem não responder às medidas de primeiros socorros usadas contra agentes químicos. As toxinas entram no corpo da mesma maneira que os germes. No entanto, algumas toxinas, ao contrário dos germes, podem penetrar na pele íntegra. Os sintomas aparecem quase imediatamente, já que não há período de incubação. Muitas toxinas são extremamente letais, mesmo em doses muito pequenas. Os sintomas podem incluir qualquer um dos seguintes:
+Toxinas são substâncias que plantas, animais ou germes produzem naturalmente. São essas toxinas que realmente prejudicam o homem, não as bactérias. Um exemplo é a toxina botulínica, que produz o botulismo. A ciência moderna permitiu a produção dessas toxinas em larga escala sem o uso do germe que as produz. As toxinas podem produzir efeitos semelhantes aos dos agentes químicos. No entanto, as vítimas de toxinas podem não responder às medidas de primeiros socorros usadas contra agentes químicos. As toxinas entram no corpo da mesma maneira que os germes. No entanto, algumas toxinas, ao contrário dos germes, podem penetrar na pele íntegra. Os sintomas aparecem quase imediatamente, já que não há período de incubação. Muitas toxinas são extremamente letais, mesmo em doses muito pequenas. Os sintomas podem incluir qualquer um dos seguintes:
 
 * Tontura
 * Confusão mental
@@ -318,9 +318,9 @@ Se precisar usar alimento local, escolha apenas plantas e animais de aparência 
 
 ### AMBIENTES QUÍMICOS
 
-A guerra com agentes químicos é real. Ela pode criar problemas extremos em uma situação de sobrevivência, mas você pode superá-los com o equipamento, o conhecimento e o treinamento adequados. Em uma situação de sobrevivência, a sua primeira linha de defesa contra agentes químicos é a sua proficiência no treinamento NBQ individual, incluindo colocar e usar a máscara de proteção e a sobrerroupa, a descontaminação pessoal, o reconhecimento dos sintomas dos agentes químicos e os primeiros socorros individuais para contaminação por agentes químicos. As SMCTs tratam desses assuntos. Se você não for proficiente nessas habilidades, terá poucas chances de sobreviver em um ambiente químico.
+A guerra com agentes químicos é real. Ela pode criar problemas extremos em uma situação de sobrevivência, mas você pode superá-los com o equipamento, o conhecimento e o treinamento adequados. Em uma situação de sobrevivência, a sua primeira linha de defesa contra agentes químicos é a sua proficiência no treinamento NBQ individual, incluindo colocar e usar a máscara de proteção e a sobrerroupa, a descontaminação pessoal, o reconhecimento dos sintomas dos agentes químicos e os primeiros socorros individuais para contaminação por agentes químicos. Os SMCTs (manuais de tarefas comuns do soldado) tratam desses assuntos. Se você não for proficiente nessas habilidades, terá poucas chances de sobreviver em um ambiente químico.
 
-O assunto abordado abaixo não substitui nenhuma das tarefas individuais nas quais você deve ser proficiente. As SMCTs tratam dos vários agentes químicos, de seus efeitos e dos primeiros socorros para esses agentes. As informações a seguir são fornecidas supondo que você seja proficiente no uso de equipamento de proteção química e conheça os sintomas dos vários agentes químicos.
+O assunto abordado abaixo não substitui nenhuma das tarefas individuais nas quais você deve ser proficiente. Os SMCTs tratam dos vários agentes químicos, de seus efeitos e dos primeiros socorros para esses agentes. As informações a seguir são fornecidas supondo que você seja proficiente no uso de equipamento de proteção química e conheça os sintomas dos vários agentes químicos.
 
 **DETECÇÃO DE AGENTES QUÍMICOS**
 
@@ -339,11 +339,11 @@ Irritação no nariz, nos olhos ou na pele é um aviso urgente para proteger o c
 Em uma situação de sobrevivência, execute sempre as seguintes etapas, na ordem listada, para se proteger de um ataque químico:
 
 * Use o equipamento de proteção.
-* Aplique autoajuda rápida e correta quando contaminado.
+* Aplique autossocorro rápido e correto quando contaminado.
 * Evite áreas onde existam agentes químicos.
 * Descontamine o seu equipamento e o seu corpo o mais rápido possível.
 
-Sua máscara de proteção e sua sobrerroupa são a chave da sua sobrevivência. Sem elas, você tem pouquíssima chance de sobreviver. Você deve cuidar desses itens e protegê-los contra danos. Você deve praticar e conhecer os procedimentos corretos de autoajuda antes da exposição a agentes químicos. A detecção de agentes químicos e a prevenção de áreas contaminadas são extremamente importantes para a sua sobrevivência. Use quaisquer kits de detecção que estejam disponíveis para ajudar na detecção. Como você está em uma situação de sobrevivência, evite áreas contaminadas a todo custo. Você não pode esperar ajuda se for contaminado. Se for contaminado, descontamine-se o mais rápido possível usando os procedimentos adequados.
+Sua máscara de proteção e sua sobrerroupa são a chave da sua sobrevivência. Sem elas, você tem pouquíssima chance de sobreviver. Você deve cuidar desses itens e protegê-los contra danos. Você deve praticar e conhecer os procedimentos corretos de autossocorro antes da exposição a agentes químicos. A detecção de agentes químicos e o ato de evitar áreas contaminadas são extremamente importantes para a sua sobrevivência. Use quaisquer kits de detecção que estejam disponíveis para ajudar na detecção. Como você está em uma situação de sobrevivência, evite áreas contaminadas a todo custo. Você não pode esperar ajuda se for contaminado. Se for contaminado, descontamine-se o mais rápido possível usando os procedimentos adequados.
 
 **ABRIGO**
 
