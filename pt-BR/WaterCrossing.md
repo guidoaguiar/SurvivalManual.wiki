@@ -29,12 +29,12 @@ Se necessário, você pode atravessar com segurança um rio fundo e rápido ou c
 
 Em corredeiras rápidas e rasas, deite-se de costas, com os pés apontando rio abaixo, movendo as mãos ao lado dos quadris como nadadeiras. Essa ação aumentará a flutuação e ajudará você a se desviar de obstáculos. Mantenha os pés elevados para evitar machucá-los ou prendê-los nas pedras.
 
-Em corredeiras fundas, deite-se de bruços, com a cabeça rio abaixo, inclinando-se em direção à margem sempre que puder. Fique atento a obstáculos e tome cuidado com redemoinhos de remanso e correntezas convergentes, pois muitas vezes contêm turbilhões perigosos. As correntezas convergentes ocorrem onde novos cursos de água entram no rio ou onde a água foi desviada em torno de grandes obstáculos, como pequenas ilhas.
+Em corredeiras fundas, deite-se de bruços, com a cabeça rio abaixo, seguindo em diagonal rumo à margem sempre que puder. Fique atento a obstáculos e tome cuidado com redemoinhos de remanso e correntezas convergentes, pois muitas vezes contêm turbilhões perigosos. As correntezas convergentes ocorrem onde novos cursos de água entram no rio ou onde a água foi desviada em torno de grandes obstáculos, como pequenas ilhas.
 
 Para vadear um riacho rápido e traiçoeiro, siga os passos abaixo:
 *  Tire a calça e a camisa para diminuir a força com que a água puxa você. Mantenha o calçado para proteger seus pés e tornozelos das pedras. Ele também lhe dará apoio mais firme.
 *  Amarre a calça e outros artigos em cima da sua mochila ou em um embrulho, se você não tiver mochila. Assim, se tiver de largar o equipamento, todos os seus artigos estarão juntos. É mais fácil encontrar uma mochila grande do que vários itens pequenos.
-*  Carregue a mochila bem no alto dos ombros e certifique-se de que consegue tirá-la facilmente, se necessário. Não conseguir tirar a mochila com rapidez suficiente pode arrastar para baixo até os melhores nadadores.
+*  Carregue a mochila bem no alto dos ombros e certifique-se de que consegue tirá-la facilmente, se necessário. Não conseguir tirar a mochila com rapidez suficiente pode arrastar para baixo até os nadadores mais fortes.
 *  Encontre uma vara forte com cerca de 5 a 10 centímetros (3 polegadas) de diâmetro e 2 a 2,5 metros (7 a 8 pés) de comprimento para ajudá-lo a vadear o riacho. Segure a vara e finque-a firmemente do lado de montante, para quebrar a correnteza. Plante bem os pés a cada passo e mova a vara para a frente, um pouco a jusante da posição anterior, mas ainda a montante de você. No passo seguinte, coloque o pé abaixo da vara. Mantenha a vara bem inclinada, de modo que a força da correnteza a mantenha contra o seu ombro ([Figura 17-1](#fig17-1)).
 *  Atravesse o riacho de modo a cruzar a correnteza em direção a jusante em um ângulo de 45 graus.
 
@@ -44,7 +44,7 @@ Para vadear um riacho rápido e traiçoeiro, siga os passos abaixo:
 
 Com esse método, você pode atravessar com segurança correntezas normalmente fortes demais para uma pessoa se manter em pé contra elas. Não se preocupe com o peso da mochila, pois o peso ajudará você a vadear o riacho, em vez de atrapalhar.
 
-Se houver outras pessoas com você, atravessem o riacho juntas. Certifiquem-se de que todos prepararam a mochila e as roupas como descrito acima. Posicione a pessoa mais pesada na ponta da vara a jusante e a mais leve na ponta a montante. Com esse método, a pessoa de montante quebra a correnteza, e as que estão abaixo podem se mover com relativa facilidade no redemoinho formado pela pessoa de montante. Se a pessoa de montante for temporariamente arrastada e perder o apoio dos pés, as outras podem se manter firmes enquanto ela recupera o equilíbrio ([Figura 17-2](#fig17-2)).
+Se houver outras pessoas com você, atravessem o riacho juntas. Certifiquem-se de que todos prepararam a mochila e as roupas como descrito acima. Posicionem a pessoa mais pesada na ponta da vara a jusante e a mais leve na ponta a montante. Com esse método, a pessoa de montante quebra a correnteza, e as que estão abaixo podem se mover com relativa facilidade no remanso formado pela pessoa a montante. Se a pessoa de montante for temporariamente arrastada e perder o apoio dos pés, as outras podem se manter firmes enquanto ela recupera o equilíbrio ([Figura 17-2](#fig17-2)).
 
 <a name="fig17-2"></a>![Figura 17-2\. Vários homens atravessando um riacho rápido](fig17-02.png)
 
@@ -62,11 +62,11 @@ Se você tiver dois ponchos, pode construir uma balsa de ramos ou uma balsa de p
 
 **BALSA DE RAMOS**
 
-A balsa de ramos, se for construída corretamente, suportará cerca de 115 quilogramas (253 libras). Para construí-la, use ponchos, ramos verdes frescos, duas árvores jovens finas e corda ou cipó, da seguinte forma ([Figura 17-4](#fig17-4)):
-*  Empurre o capuz de cada poncho para o lado de dentro e amarre bem o pescoço usando os cordões.
+A balsa de ramos, se for construída corretamente, suportará cerca de 115 quilogramas (253 libras). Para construí-la, use ponchos, ramos verdes frescos, duas arvoretas e corda ou cipó, da seguinte forma ([Figura 17-4](#fig17-4)):
+*  Empurre o capuz de cada poncho para o lado de dentro e amarre bem a gola (abertura do capuz) usando os cordões.
 *  Prenda as cordas ou cipós nos ilhoses dos cantos e das laterais de cada poncho. Certifique-se de que sejam compridos o bastante para chegar até os que estão presos no canto ou na lateral oposta e amarrar com eles.
 *  Estenda um poncho no chão com o lado de dentro para cima. Empilhe ramos verdes frescos (sem galhos grossos) sobre o poncho até a pilha de ramos ter cerca de meio metro (18 polegadas) de altura. Puxe o cordão para cima, passando pelo centro da pilha de ramos.
-*  Faça uma estrutura em X com duas árvores jovens finas e coloque-a em cima da pilha de ramos. Amarre bem a estrutura em X no lugar com o cordão do poncho.
+*  Faça uma estrutura em X com duas arvoretas e coloque-a em cima da pilha de ramos. Amarre bem a estrutura em X no lugar com o cordão do poncho.
 *  Empilhe mais meio metro (18 polegadas) de ramos em cima da estrutura em X e, em seguida, comprima um pouco os ramos.
 *  Puxe as laterais do poncho para cima, em volta dos ramos, e, usando as cordas ou cipós presos aos ilhoses dos cantos ou das laterais, amarre-os na diagonal, de canto a canto, e de lado a lado.
 *  Estenda o segundo poncho, com o lado de dentro para cima, ao lado do fardo de ramos.
@@ -80,7 +80,7 @@ A balsa de ramos, se for construída corretamente, suportará cerca de 115 quilo
 **BALSA DE PONCHO AUSTRALIANA**
 
 Se você não tiver tempo de juntar ramos para uma balsa de ramos, pode fazer uma balsa de poncho australiana. Essa balsa, embora seja mais impermeável que a balsa de poncho com ramos, só fará flutuar cerca de 35 quilogramas (77 libras) de equipamento. Para construí-la, use dois ponchos, duas mochilas, dois paus ou galhos de 1,5 metro (4 pés) e cordas, cipós, cadarços de bota ou material equivalente, da seguinte forma ([Figura 17-5](#fig17-5)):
-*  Empurre o capuz de cada poncho para o lado de dentro e amarre bem o pescoço usando os cordões.
+*  Empurre o capuz de cada poncho para o lado de dentro e amarre bem a gola (abertura do capuz) usando os cordões.
 *  Estenda um poncho no chão com o lado de dentro para cima. Coloque os dois paus de 1,5 metro (4 pés) no poncho, centralizados e a cerca de meio metro (18 polegadas) um do outro.
 *  Coloque suas mochilas, bolsas ou outro equipamento entre os paus. Coloque também entre os paus outros itens que você queira manter secos. Una as laterais do poncho com os botões de pressão.
 *  Peça ajuda ao seu companheiro para concluir a balsa. Segure no ar a parte do poncho que foi presa com os botões e enrole-a com firmeza até chegar ao equipamento. Certifique-se de enrolar toda a largura do poncho.
@@ -96,11 +96,11 @@ Se você não tiver tempo de juntar ramos para uma balsa de ramos, pode fazer um
 
 **BALSA DE PONCHO EM ROSCA**
 
-Outro tipo de balsa é a balsa de poncho em rosca. Ela leva mais tempo para ser construída do que a balsa de ramos ou a balsa de poncho australiana, mas é eficaz. Para construí-la, use um poncho, árvores jovens finas, salgueiro ou cipós e corda, cadarços de bota ou outro material de amarração ([Figura 17-6](#fig17-6)), da seguinte forma:
+Outro tipo de balsa é a balsa de poncho em rosca. Ela leva mais tempo para ser construída do que a balsa de ramos ou a balsa de poncho australiana, mas é eficaz. Para construí-la, use um poncho, arvoretas, salgueiro ou cipós e corda, cadarços de bota ou outro material de amarração ([Figura 17-6](#fig17-6)), da seguinte forma:
 *  Faça uma estrutura em círculo fincando no chão várias estacas que delineiem, aproximadamente, um círculo interno e um externo.
-*  Usando árvores jovens finas, salgueiro ou cipós, construa um anel em forma de rosca dentro dos círculos de estacas.
+*  Usando arvoretas, salgueiro ou cipós, construa um anel em forma de rosca dentro dos círculos de estacas.
 *  Enrole várias peças de cordame em volta do anel, a intervalos de cerca de 30 a 60 centímetros (12 a 24 polegadas), e amarre-as com firmeza.
-*  Empurre o capuz do poncho para o lado de dentro e amarre bem o pescoço usando o cordão.
+*  Empurre o capuz do poncho para o lado de dentro e amarre bem a gola (abertura do capuz) usando o cordão.
 *  Coloque o poncho no chão, com o lado de dentro para cima. Coloque o anel no centro do poncho. Envolva o anel com o poncho, por cima, e amarre cada ilhós do poncho ao anel.
 *  Amarre uma ponta de uma corda a um cantil vazio e a outra ponta à balsa. Essa corda ajudará você a rebocar a balsa.
 
@@ -130,7 +130,7 @@ Se a água estiver quente o bastante para nadar e você não tiver tempo ou mate
 **NOTA:** Molhe a calça antes de enchê-la, para prender melhor o ar. Pode ser necessário reencher a calça várias vezes ao atravessar um corpo de água grande.
 *  _Recipientes vazios._ Amarre juntos galões de combustível vazios, garrafões de água, caixas de munição, caixas ou outros itens que retenham ou contenham ar. Use-os como boias de braço. Use esse tipo de dispositivo de flutuação somente em rio ou riacho de correnteza lenta.
 *  _Sacos plásticos e ponchos._ Encha de ar dois ou mais sacos plásticos e prenda-os juntos pela abertura. Use seu poncho e enrole firmemente vegetação verde dentro dele, de modo a formar um rolo com pelo menos 20 centímetros (8 polegadas) de diâmetro. Amarre as pontas do rolo com firmeza. Você pode usá-lo em volta da cintura ou atravessado sobre um ombro e debaixo do braço oposto.
-*  _Troncos._ Use um tronco de deriva encalhado, se houver, ou procure um tronco perto da água para usar como boia. Teste o tronco antes de começar a atravessar. Alguns troncos de árvore, como os de palmeira, afundam mesmo quando a madeira está morta. Outro método é amarrar dois troncos a cerca de 60 centímetros (24 polegadas) um do outro. Sente-se entre os troncos, com as costas apoiadas em um e as pernas sobre o outro ([Figura 17-8](#fig17-8)).
+*  _Troncos._ Use um tronco trazido pela correnteza e encalhado, se houver, ou procure um tronco perto da água para usar como boia. Teste o tronco antes de começar a atravessar. Alguns troncos de árvore, como os de palmeira, afundam mesmo quando a madeira está morta. Outro método é amarrar dois troncos a cerca de 60 centímetros (24 polegadas) um do outro. Sente-se entre os troncos, com as costas apoiadas em um e as pernas sobre o outro ([Figura 17-8](#fig17-8)).
 *  _Taboas (cattails)._ Junte hastes de taboa e amarre-as em um feixe com 25 centímetros (10 polegadas) ou mais de diâmetro. As muitas células de ar de cada haste fazem a haste flutuar até apodrecer. Teste o feixe de taboa para ter certeza de que ele aguenta o seu peso antes de tentar atravessar um corpo de água.
 
 <a name="fig17-8"></a>![Figura 17-8\. Flutuação com troncos](fig17-08.png)
@@ -147,12 +147,12 @@ Uma forma de atravessar um brejo é deitar-se de bruços, com os braços e as pe
 
 Em pântanos, as áreas com vegetação costumam ser firmes o bastante para suportar seu peso. No entanto, normalmente não há vegetação em áreas de lama ou água abertas. Se você é um nadador mediano, não deve ter problemas para nadar, rastejar ou se arrastar por quilômetros de brejo ou pântano.
 
-A areia movediça é uma mistura de areia e água que forma uma massa instável. Ela cede com facilidade à pressão e suga e engole os objetos que repousam na sua superfície. Varia em profundidade e geralmente é localizada. A areia movediça costuma ocorrer em margens planas, em rios assoreados de cursos de água instáveis e perto das fozes de grandes rios. Se você não tiver certeza de que uma área arenosa é areia movediça, jogue nela uma pedra pequena. A pedra afundará na areia movediça. Embora a areia movediça tenha mais sucção que a lama ou o lodo, você pode atravessá-la do mesmo modo que atravessaria um brejo. Deite-se de bruços, abra os braços e as pernas e avance devagar.
+A areia movediça é uma mistura de areia e água que forma uma massa instável. Ela cede com facilidade à pressão e suga e engole os objetos que repousam na sua superfície. Varia em profundidade e geralmente é localizada. A areia movediça costuma ocorrer em margens planas, em rios assoreados de leito instável e perto das fozes de grandes rios. Se você não tiver certeza de que uma área arenosa é areia movediça, jogue nela uma pedra pequena. A pedra afundará na areia movediça. Embora a areia movediça tenha mais sucção que a lama ou o lodo, você pode atravessá-la do mesmo modo que atravessaria um brejo. Deite-se de bruços, abra os braços e as pernas e avance devagar.
 
 ### OBSTÁCULOS DE VEGETAÇÃO
 
 Algumas áreas de água que você terá de atravessar podem ter plantas submersas e flutuantes que dificultarão a natação. No entanto, você pode nadar por uma vegetação relativamente densa se mantiver a calma e não se debater. Fique o mais perto possível da superfície e use o nado peito, com movimentos curtos de pernas e braços. Retire as plantas ao seu redor como se fossem roupas. Quando se cansar, boie ou nade de costas até descansar o suficiente para continuar com o nado peito.
 
-O manguezal é outro tipo de obstáculo que ocorre ao longo de litorais tropicais. As árvores ou arbustos de mangue lançam muitas raízes-escora que formam massas densas. Para atravessar um manguezal, espere a maré baixa. Se você estiver do lado de terra, procure um bosque estreito de árvores e avance por ele em direção ao mar. Você também pode tentar encontrar o leito de um curso de água ou riacho entre as árvores e segui-lo até o mar. Se estiver do lado do mar, avance para o interior ao longo de riachos ou canais. Fique atento a crocodilos ao longo dos canais e em águas rasas. Se houver algum perto de você, saia da água e suba, por cima das raízes do mangue. Ao atravessar um manguezal, é possível coletar alimento em poças de maré ou nas raízes das árvores.
+O manguezal é outro tipo de obstáculo que ocorre ao longo de litorais tropicais. As árvores ou arbustos de mangue lançam muitas raízes-escora que formam massas densas. Para atravessar um manguezal, espere a maré baixa. Se você estiver do lado de terra, procure um bosque estreito de árvores e avance por ele em direção ao mar. Você também pode tentar encontrar o leito de um curso de água ou riacho entre as árvores e segui-lo até o mar. Se estiver do lado do mar, avance para o interior ao longo de riachos ou canais. Fique atento a crocodilos ao longo dos canais e em águas rasas. Se houver algum perto de você, saia da água e avance por cima das raízes do mangue. Ao atravessar um manguezal, é possível coletar alimento em poças de maré ou nas raízes das árvores.
 
 Uma grande área de pântano exige mais tempo e esforço. Portanto, se você **tiver** de atravessar uma grande área de pântano, construa algum tipo de balsa.

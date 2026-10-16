@@ -25,7 +25,7 @@ Quanto mais rápido o motor girar, maior será a tensão produzida. A corrente p
 
 **Os motores que não servem para isso são a maioria dos motores de ventilador e os motores que não têm ímãs. Se o motor for magnético mesmo desligado da tomada, é provável que funcione.**
 
-Os motores do prato giratório de forno de micro-ondas (o que gira o prato de vidro no fundo) podem facilmente produzir 300-400 volts quando girados à mão. **Tenha cuidado para não mexer no magnétron (o componente que produz a radiação que cozinha os alimentos), pois isso pode causar sérios problemas de saúde. Embora você esteja protegido da radiação quando o aparelho não está ligado, os isoladores de cerâmica podem conter óxido de berílio, que pode ser fatal se inalado.**
+Os motores do prato giratório de forno de micro-ondas (o que gira o prato de vidro no fundo) podem facilmente produzir 300-400 volts quando girados à mão. **Tenha cuidado para não mexer no magnetron (o componente que produz a radiação que cozinha os alimentos), pois isso pode causar sérios problemas de saúde. Embora você esteja protegido da radiação quando o aparelho não está ligado, os isoladores de cerâmica podem conter óxido de berílio, que pode ser fatal se inalado.**
 
 ### Vento
 
@@ -57,7 +57,7 @@ Esta deve ser a última opção, pois um carro transforma 80% da energia em calo
 
 Alessandro Volta foi um físico e químico italiano e pioneiro da eletricidade e da energia. Ele é o inventor reconhecido da primeira bateria elétrica e inventou a pilha voltaica em 1799. Os primeiros experimentos eram feitos de um modo fácil de reproduzir: enfiar duas peças de metal em um limão.
 
-Se uma das peças de metal for de cobre (como fios elétricos ou moedas de centavo, as de brilho marrom/alaranjado) e a outra de zinco (como um clipe de papel de aço galvanizado - revestido de zinco - ou antigas chapas metálicas, calhas e coberturas de telhados de Paris), ambas com cerca de 3 cm², enfiadas a outros 3 cm de distância uma da outra, será gerada entre elas uma tensão de cerca de 1V. A parte de cobre será o polo positivo desse gerador de energia, e a de zinco, o polo negativo.
+Se uma das peças de metal for de cobre (como fios elétricos ou moedas de centavo, as de brilho marrom/alaranjado) e a outra de zinco (como um clipe de papel de aço galvanizado - revestido de zinco - ou antigas chapas metálicas, calhas e coberturas de telhados de Paris), ambas com cerca de 3 cm², enfiadas a cerca de 3 cm uma da outra, será gerada entre elas uma tensão de cerca de 1V. A parte de cobre será o polo positivo desse gerador de energia, e a de zinco, o polo negativo.
 
 Para recarregar um dispositivo alimentado por USB, você precisará de uma pilha de 5 células de limão ligadas em série (polo negativo da 1ª ao polo positivo da 2ª, etc).
 
@@ -67,7 +67,7 @@ Uma pilha de 5 células de limão fornecerá 5V e cerca de 1mA. Quanto maiores o
 
 500mA é o que fornece uma porta USB 1.0 padrão. Seria necessária uma bateria de 500 pilhas em paralelo, de 5 células de limão cada, para produzir a mesma energia (ou uma pilha de cinco células de calha de um metro). Felizmente, o seu smartphone deve conseguir recarregar mesmo com uma corrente menor; só vai demorar mais. Alguns conseguem aproveitar o primeiro 1mA, mas não chegam a recarregar se receberem menos do que o seu próprio consumo em repouso (~20mA, tela apagada, modo avião). Outros exigirão pelo menos a corrente padrão para considerar que estão conectados. Além disso, a maioria dos smartphones aceita uma potência de carga maior (um valor comum é 1A), o que leva de novo a células maiores. Mas quanto mais rápido você recarrega a bateria, mais ela é danificada pelo processo. Você não consegue impedir que a recarga desgaste a bateria, mas uma recarga mais lenta a desgasta menos.
 
-Usar um eletrodo de magnésio no lugar do de zinco forma uma célula de tensão maior (1,6V) e poderia permitir construir pilhas de apenas 3 células. O magnésio é o componente de metal macio dos isqueiros de fricção que soltam faíscas e que costumam vir em kits de sobrevivência. Outros metais também podem ser usados, como chumbo, ferro, alumínio...
+Usar um eletrodo de magnésio no lugar do de zinco forma uma célula de tensão maior (1,6V) e poderia permitir construir pilhas de apenas 3 células. O magnésio é o componente de metal macio dos acendedores de magnésio (pederneiras) que soltam faíscas e que costumam vir em kits de sobrevivência. Outros metais também podem ser usados, como chumbo, ferro, alumínio...
 
 Como diz a [Wikipedia](https://en.wikipedia.org/wiki/Lemon_battery), a energia vem da mudança química do zinco quando ele se dissolve no ácido. A energia não vem do limão nem da batata. Assim, as células funcionarão enquanto você tiver zinco e suco de limão. É preciso ter cuidado para evitar a evaporação do suco de limão ou da água salgada.
 
@@ -107,38 +107,38 @@ Você não precisa gerar a energia que economiza. Uma grande ajuda para economiz
 
 Você gastará cerca de 1% da bateria a cada minuto com a luz de fundo da tela no máximo, com a câmera em uso ou com um download por WiFi. E em áreas sem cobertura, o celular continuará tentando alcançar uma antena de celular por perto, o que consome muita energia.
 
-**Para economizar bateria, configure o aparelho com a luz de fundo da tela em nível baixo, o tempo de proteção de tela curto e o modo avião ativado.**
+**Para economizar bateria, configure o aparelho com a luz de fundo da tela em nível baixo, o tempo curto para a tela apagar e o modo avião ativado.**
 
 ### Baterias
 
-Há 6 tipos de baterias que você provavelmente encontrará na natureza:
+Há 6 tipos de pilhas e baterias que você provavelmente encontrará por aí:
 
 #### Alcalinas [não recarregáveis] (típicas de 1,5V: AA, AAA, C, D, 9V etc.)
-* São as baterias típicas usadas em controles remotos de TV ou em aparelhos eletrônicos portáteis mais antigos.
+* São as pilhas típicas usadas em controles remotos de TV ou em aparelhos eletrônicos portáteis mais antigos.
 * Têm de 1,5V a 1,7V com carga total e podem fornecer uma quantidade de corrente de moderada a baixa.
 * As substâncias químicas internas são, em sua maioria, não perigosas. Não contêm "ácido".
 * As baterias de 9V de marcas conhecidas costumam conter 6 células AAAA em série, que podem ser usadas individualmente, se necessário.
 
 #### Zinco-carbono [não recarregáveis] (tipicamente de 1,5V: AA, AAA, 9V)
-* As baterias mais baratas, particularmente as de 9V, usam células à base de zinco-carbono.
+* As pilhas e baterias mais baratas, particularmente as de 9V, usam células à base de zinco-carbono.
 * Têm 1,5V com carga total, mas têm energia total muito baixa e fornecem corrente baixa.
-* Também se degradam rápido quando não são usadas, de modo que as baterias de zinco-carbono mais antigas e sem uso costumam estar quase descarregadas.
+* Também se degradam rápido quando não são usadas, de modo que as pilhas de zinco-carbono mais antigas e sem uso costumam estar quase descarregadas.
 * São levemente irritantes se o conteúdo cair na pele nua, mas nada que cause alarme.
 
 #### Células de lítio [não recarregáveis] (3V, tipo moeda e cilíndricas em vários tamanhos)
-* As células tipo moeda são as típicas baterias de relógio, de aparelho auditivo e de pequenos apontadores laser.
+* As células tipo moeda são as típicas pilhas de relógio, de aparelho auditivo e de pequenos apontadores laser.
 * O uso mais comum das células cilíndricas de lítio de 3V é em sistemas de segurança residencial.
 * Têm energia total moderada e podem fornecer corrente moderada.
-* Degradam-se muito lentamente, de modo que baterias sem uso, mesmo com 10 anos, ainda estão boas.
-* O conteúdo dessas baterias não é tóxico, mas apresenta risco de incêndio quando exposto ao ar.
-* Não recarregue essas baterias: elas pegam fogo. Elas não vazam ao fim da vida útil. A maioria das fontes diz que duram 15 anos. Existem carregadores de celular que aceitam baterias descartáveis, que funcionariam bem com esses carregadores em emergências.
+* Degradam-se muito lentamente, de modo que pilhas sem uso, mesmo com 10 anos, ainda estão boas.
+* O conteúdo dessas pilhas não é tóxico, mas apresenta risco de incêndio quando exposto ao ar.
+* Não recarregue essas pilhas: elas pegam fogo. Elas não vazam ao fim da vida útil. A maioria das fontes diz que duram 15 anos. Existem carregadores de celular que aceitam pilhas descartáveis, que funcionariam bem com esses carregadores em emergências.
     
 
 #### À base de níquel [recarregáveis] (1,2V; as mais comuns são AA e AAA)
-* São as baterias recarregáveis típicas que se encontram. Têm o mesmo formato das baterias alcalinas, mas são recarregáveis.
+* São as pilhas recarregáveis típicas que se encontram. Têm o mesmo formato das pilhas alcalinas, mas são recarregáveis.
 * Fornecem energia total moderada-baixa, com corrente moderada-alta.
-* Descarregam-se extremamente rápido: baterias de níquel totalmente carregadas e sem uso estarão descarregadas em um mês.
-* O conteúdo das baterias NiCd é muito tóxico e perigoso. Tenha cuidado.
+* Descarregam-se extremamente rápido: pilhas de níquel totalmente carregadas e sem uso estarão descarregadas em um mês.
+* O conteúdo das pilhas NiCd é muito tóxico e perigoso. Tenha cuidado.
 * O conteúdo das NiMH é muito mais seguro e apresenta pouco ou nenhum risco de toxicidade.
 
 #### Íon de lítio [recarregáveis] (3V-4,2V; as células comuns são 18650, com variações ilimitadas de formato e tamanho)

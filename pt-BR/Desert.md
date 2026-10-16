@@ -70,7 +70,7 @@ Rádios e itens sensíveis de equipamento expostos à luz solar direta e intensa
 
 **GRANDE AMPLITUDE TÉRMICA**
 
-As temperaturas em áreas áridas podem chegar a 55 graus C (130 graus F) durante o dia e cair a 10 graus C (50 graus F) durante a noite. A queda de temperatura à noite ocorre rapidamente e vai gelar a pessoa que não tiver roupas quentes e não puder se movimentar. As noites e o início da noite, mais frescos, são os melhores momentos para trabalhar ou se deslocar. Se o seu plano é descansar à noite, você achará extremamente úteis um suéter de lã, uma roupa de baixo comprida e um gorro de lã.
+As temperaturas em áreas áridas podem chegar a 55 graus C (130 graus F) durante o dia e cair a 10 graus C (50 graus F) durante a noite. A queda de temperatura à noite ocorre rapidamente e vai gelar a pessoa que não tiver roupas quentes e não puder se movimentar. O fim de tarde e a noite, mais frescos, são os melhores momentos para trabalhar ou se deslocar. Se o seu plano é descansar à noite, você achará extremamente úteis um suéter de lã, ceroulas (roupa térmica) e um gorro de lã.
 
 **VEGETAÇÃO ESCASSA**
 
@@ -82,7 +82,7 @@ Se estiver se deslocando em território hostil, siga os princípios de camuflage
 *  Use as sombras projetadas por arbustos, rochas ou afloramentos. A temperatura em áreas sombreadas será de 11 a 17 graus C (52 a 63 graus F) mais fresca que a temperatura do ar.
 *  Cubra objetos que refletiriam a luz do sol.
 
-Antes de se mover, observe a área em busca de locais que ofereçam cobertura e ocultação. Você terá dificuldade para estimar distâncias. O vazio do terreno desértico leva a maioria das pessoas a subestimar a distância por um fator de três: o que parece estar a 1 quilômetro (1/2 milha) de distância na verdade está a 3 quilômetros (1 3/4 milha).
+Antes de se mover, observe a área em busca de locais que ofereçam cobertura e ocultação. Você terá dificuldade para estimar distâncias. O vazio do terreno desértico leva a maioria das pessoas a subestimar a distância por um fator de três: o que parece estar a 1 quilômetro (1/2 milha) de distância na verdade está a 3 quilômetros (1 3/4 milhas).
 
 **ALTO TEOR DE MINERAIS**
 
@@ -104,7 +104,7 @@ Esse efeito de miragem dificulta a identificação de um objeto à distância. T
 
 O efeito de miragem torna difícil para uma pessoa identificar alvos, estimar distâncias e enxergar objetos com clareza. No entanto, se você conseguir chegar a um terreno elevado (3 metros [10 pés] ou mais acima do solo do deserto), poderá se colocar acima do ar superaquecido junto ao solo e superar o efeito de miragem. As miragens dificultam a navegação terrestre porque ocultam as características naturais. Você pode observar a área ao amanhecer, ao entardecer ou ao luar, quando há pouca probabilidade de miragem.
 
-Os níveis de luz nas áreas desérticas são mais intensos que em outras regiões geográficas. As noites de luar costumam ser cristalinas, o vento cessa, a névoa e o brilho desaparecem e a visibilidade é excelente. Você consegue ver luzes, lanternas vermelhas e luzes de camuflagem (blackout) a grandes distâncias. O som se propaga muito longe.
+Os níveis de luz nas áreas desérticas são mais intensos que em outras regiões geográficas. As noites de luar costumam ser cristalinas, o vento cessa, a névoa e o brilho desaparecem e a visibilidade é excelente. Você consegue ver luzes, lanternas vermelhas e luzes de blecaute a grandes distâncias. O som se propaga muito longe.
 
 Por outro lado, nas noites com pouco luar a visibilidade é extremamente ruim. Deslocar-se é extremamente arriscado. Você deve evitar se perder, cair em ravinas ou tropeçar em posições inimigas. Deslocar-se durante uma noite assim só é viável se você tiver uma bússola e tiver passado o dia descansando, observando e memorizando o terreno e escolhendo sua rota.
 
@@ -153,7 +153,7 @@ Uma perda extrema de água e de sal e a incapacidade do corpo de se resfriar pod
 
 ### PRECAUÇÕES
 
-Em uma situação de sobrevivência e evasão no deserto, é improvável que você tenha consigo um socorrista ou suprimentos médicos para tratar lesões causadas pelo calor. Portanto, tome cuidado redobrado para evitar essas lesões. Descanse durante o dia. Trabalhe nas noites e no início da noite, mais frescos. Use o sistema de duplas para vigiar as lesões por calor. Observe as seguintes orientações:
+Em uma situação de sobrevivência e evasão no deserto, é improvável que você tenha consigo um socorrista ou suprimentos médicos para tratar lesões causadas pelo calor. Portanto, tome cuidado redobrado para evitar essas lesões. Descanse durante o dia. Trabalhe no fim de tarde e à noite, mais frescos. Use o sistema de duplas para vigiar as lesões por calor. Observe as seguintes orientações:
 
 *  Certifique-se de dizer a alguém para onde você vai e quando voltará.
 *  Fique atento a sinais de lesão por calor. Se alguém reclama de cansaço ou se afasta do grupo, pode ser uma baixa por calor.
