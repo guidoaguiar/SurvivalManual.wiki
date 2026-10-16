@@ -1,12 +1,12 @@
 <!-- translated-from: e90ac4a · status: machine -->
 
-> Uma das suas primeiras preocupações ao se ver em uma situação de sobrevivência é se comunicar com seus amigos ou aliados. Em geral, comunicação é dar e receber informação. Em uma situação de sobrevivência, você precisa primeiro chamar a atenção de quem vai resgatá-lo e, em segundo lugar, enviar uma mensagem que essa pessoa entenda. Alguns chamativos de atenção são padrões geométricos feitos pelo homem, como linhas retas, círculos, triângulos ou X exibidos em áreas desabitadas; um fogo grande ou um clarão de luz; um objeto grande e brilhante movendo-se lentamente; ou o contraste, seja de cor ou de sombras. O tipo de sinal usado dependerá do seu ambiente e da situação com o inimigo.
+> Uma das suas primeiras preocupações ao se ver em uma situação de sobrevivência é se comunicar com seus amigos ou aliados. Em geral, comunicação é dar e receber informação. Em uma situação de sobrevivência, você precisa primeiro chamar a atenção de quem vai resgatá-lo e, em segundo lugar, enviar uma mensagem que essa pessoa entenda. Algumas formas de chamar a atenção são padrões geométricos feitos pelo homem, como linhas retas, círculos, triângulos ou X exibidos em áreas desabitadas; um fogo grande ou um clarão de luz; um objeto grande e brilhante movendo-se lentamente; ou o contraste, seja de cor ou de sombras. O tipo de sinal usado dependerá do seu ambiente e da situação com o inimigo.
 
 ### APLICAÇÃO
 
 19-1\. Se estiver em uma situação sem combate, você precisa encontrar a maior área livre e plana disponível _no terreno mais alto possível._ Use o sinal mais óbvio que conseguir criar. Por outro lado, em situações de combate você terá de ser mais discreto. Você não quer sinalizar e atrair o inimigo. Escolha uma área visível do ar, mas garanta que haja esconderijos por perto. Tente ter uma colina ou outro objeto entre o local do sinal e o inimigo, para ocultar seu sinal do inimigo. Faça um reconhecimento minucioso da área para garantir que não haja forças inimigas por perto.
 
-19-2\. Seja qual for a técnica ou o dispositivo de sinalização que você pretenda usar, saiba como usá-lo e esteja pronto para pô-lo em operação em curto prazo. Se possível, evite usar sinais ou técnicas de sinalização que possam colocá-lo fisicamente em perigo. Lembre-se de que sinais para seus _amigos_ podem alertar o inimigo sobre sua presença e localização. Antes de sinalizar, pese com cuidado suas chances de ser resgatado por _amigos_ contra o perigo de ser capturado pelo inimigo.
+19-2\. Seja qual for a técnica ou o dispositivo de sinalização que você pretenda usar, saiba como usá-lo e esteja pronto para pô-lo em operação a qualquer momento. Se possível, evite usar sinais ou técnicas de sinalização que possam colocá-lo fisicamente em perigo. Lembre-se de que sinais para seus _amigos_ podem alertar o inimigo sobre sua presença e localização. Antes de sinalizar, pese com cuidado suas chances de ser resgatado por _amigos_ contra o perigo de ser capturado pelo inimigo.
 
 19-3\. Um rádio é provavelmente a maneira mais segura e rápida de informar aos outros onde você está e de receber as mensagens deles. Familiarize-se com os rádios da sua unidade. Aprenda a operá-los e a enviar e receber mensagens.
 
@@ -52,7 +52,7 @@
 
 19-14\. O dispositivo de sinalização M185 faz parte do colete de sobrevivência do aviador. Ele consiste em uma pistola em forma de caneta com um sinalizador preso por um cordão de náilon. Quando disparado, o sinalizador em forma de caneta soa como um tiro de pistola e lança o sinalizador a cerca de 150 metros (495 pés) de altura. Ele tem cerca de 3 centímetros (1 polegada) de diâmetro.
 
-19-15\. Para deixar o sinalizador em forma de caneta pronto para uso imediato, tire-o da embalagem, rosqueie parcialmente o sinalizador, deixe a pistola sem armar e passe o cordão em volta do pescoço. Esteja pronto para disparar bem à frente da aeronave de busca, em uma direção que não seja ameaçadora, e tenha um sinal secundário preparado. Esteja também pronto para se proteger, caso o piloto confunda o sinalizador com fogo inimigo. É importante observar que os sinalizadores em forma de caneta podem ricochetear em galhos e no dossel das árvores. Isso pode fazer o sinalizador desviar ou voltar em direção ao solo, criando risco de incêndio florestal. Garanta que você tenha espaço livre acima de si e uma trajetória sem obstáculos para o disparo.
+19-15\. Para deixar o sinalizador em forma de caneta pronto para uso imediato, tire-o da embalagem, rosqueie parcialmente o sinalizador, deixe a pistola desengatilhada e passe o cordão em volta do pescoço. Esteja pronto para disparar bem à frente da aeronave de busca, em uma direção que não seja ameaçadora, e tenha um sinal secundário preparado. Esteja também pronto para se proteger, caso o piloto confunda o sinalizador com fogo inimigo. É importante observar que os sinalizadores em forma de caneta podem ricochetear em galhos e no dossel das árvores. Isso pode fazer o sinalizador desviar ou voltar em direção ao solo, criando risco de incêndio florestal. Garanta que você tenha espaço livre acima de si e uma trajetória sem obstáculos para o disparo.
 
 **Gyro-Jets**
 
@@ -62,9 +62,9 @@
 
 19-17\. Você pode usar munição traçante de fuzil ou pistola para sinalizar a aeronaves de busca. **Não** dispare a munição à frente da aeronave. Como no caso dos sinalizadores em forma de caneta, esteja pronto para se proteger, caso o piloto confunda seus projéteis traçantes com fogo inimigo. Novamente, grupos de três são símbolos de socorro reconhecidos internacionalmente.
 
-**Granadas de estrelas (star clusters)**
+**Sinalizadores de estrelas (star clusters)**
 
-19-18\. O vermelho é a cor internacional de socorro; portanto, use um star cluster vermelho sempre que possível. No entanto, qualquer cor informará aos seus resgatistas onde você está. Os star clusters alcançam uma altura de 200 a 215 metros (660 a 710 pés), queimam em média de 6 a 10 segundos e descem a uma velocidade de 14 metros (46 pés) por segundo.
+19-18\. O vermelho é a cor internacional de socorro; portanto, use um sinalizador de estrelas (star cluster) vermelho sempre que possível. No entanto, qualquer cor informará aos seus resgatistas onde você está. Os star clusters alcançam uma altura de 200 a 215 metros (660 a 710 pés), queimam em média de 6 a 10 segundos e descem a uma velocidade de 14 metros (46 pés) por segundo.
 
 **Sinalizadores de estrela com paraquedas**
 
@@ -127,7 +127,7 @@
 
 19-29\. Se lhe faltarem outros meios, você pode usar materiais naturais para formar um símbolo ou mensagem que possa ser visto do ar. Faça montes que projetem sombras; você pode usar ramos, folhagem de qualquer tipo, pedras ou blocos de neve.
 
-19-30\. Em áreas cobertas de neve, pise a neve para formar letras ou símbolos e preencha a depressão com material contrastante (gravetos ou galhos). Na areia, use pedregulhos, vegetação ou algas para formar um símbolo ou mensagem. Em áreas cobertas de mato, corte padrões na vegetação ou queime o solo. Na tundra, cave valas ou vire a terra com a grama para baixo.
+19-30\. Em áreas cobertas de neve, pise a neve para formar letras ou símbolos e preencha a depressão com material contrastante (gravetos ou galhos). Na areia, use pedras grandes (matacões), vegetação ou algas para formar um símbolo ou mensagem. Em áreas cobertas de mato, corte padrões na vegetação ou queime o solo. Na tundra, cave valas ou vire a terra com a grama para baixo.
 
 19-31\. Em qualquer terreno, use materiais contrastantes que tornem os símbolos visíveis para as tripulações das aeronaves. Oriente o sinal no sentido norte-sul para obter o máximo proveito da sombra do sol, para contraste e reconhecimento.
 
@@ -224,7 +224,7 @@ Para enviar outras mensagens em código Morse, lembre-se destas regras:
 
 **CÓDIGO DE EMERGÊNCIA SOLO-AR**
 
-19-39\. Este código ([Figura 19-6](#fig19-6)) é, na verdade, composto de cinco símbolos definidos e com significado. Faça esses símbolos com no mínimo 4 metros (13 pés) de largura e 6 metros (20 pés) de comprimento. Se fizer maiores, mantenha a mesma proporção de 2:3. Os braços ou pernas do sinal devem ter 1 metro (3 pés) de largura e 1 metro (3 pés) de altura, para garantir a máxima visibilidade de grandes altitudes. Garanta que o sinal contraste bastante com o solo em que está. O sinal pode ser construído com quaisquer materiais disponíveis; por exemplo, partes de aeronave, troncos ou folhas. Lembre-se de que tamanho, proporção, angulosidade, linhas retas e cantos em ângulo reto não são encontrados na natureza. Você deve considerar como o sinal contrastará com o fundo natural. O sinal pode ser feito quebrando e dobrando plantações ou capim alto em um campo, ou pisoteado na neve ou em solo arenoso. Coloque-o em uma área aberta, facilmente avistada do ar. Se estiver em fuga, o sinal também pode ser cavado no chão, para reduzir sua assinatura para forças terrestres.
+19-39\. Este código ([Figura 19-6](#fig19-6)) é, na verdade, composto de cinco símbolos definidos e com significado. Faça esses símbolos com no mínimo 4 metros (13 pés) de largura e 6 metros (20 pés) de comprimento. Se fizer maiores, mantenha a mesma proporção de 2:3. Os braços ou pernas do sinal devem ter 1 metro (3 pés) de largura e 1 metro (3 pés) de altura, para garantir a máxima visibilidade de grandes altitudes. Garanta que o sinal contraste bastante com o solo em que está. O sinal pode ser construído com quaisquer materiais disponíveis; por exemplo, partes de aeronave, troncos ou folhas. Lembre-se de que tamanho, proporção, angulosidade, linhas retas e cantos em ângulo reto não são encontrados na natureza. Você deve considerar como o sinal contrastará com o fundo natural. O sinal pode ser feito quebrando e dobrando plantações ou capim alto em um campo, ou pisoteado na neve ou em solo arenoso. Coloque-o em uma área aberta, facilmente avistada do ar. Se estiver em evasão, o sinal também pode ser cavado no chão, para torná-lo menos visível para forças terrestres.
 
 <a name="fig19-6"></a>![Figura 19-6\. Código de emergência solo-ar (sinais em padrão)](fig19-06.png)
 
@@ -246,17 +246,17 @@ Para enviar outras mensagens em código Morse, lembre-se destas regras:
 
 **Figura 19-8\. Sinais com painéis**
 
-**RECONHECIMENTOS DA AERONAVE**
+**CONFIRMAÇÕES DA AERONAVE**
 
-19-42\. Quando o piloto de uma aeronave de asa fixa o avistar, ele normalmente indicará que o viu voando baixo, movendo o avião e piscando as luzes, como mostra a [Figura 19-9](#fig19-9). Esteja pronto para transmitir outras mensagens ao piloto assim que ele confirmar que recebeu e entendeu sua primeira mensagem. Use um rádio, se possível, para transmitir mais mensagens. Se não houver rádio disponível, use os códigos abordados nos parágrafos anteriores.
+19-42\. Quando o piloto de uma aeronave de asa fixa o avistar, ele normalmente indicará que o viu fazendo um voo baixo, movimentando o avião e piscando as luzes, como mostra a [Figura 19-9](#fig19-9). Esteja pronto para transmitir outras mensagens ao piloto assim que ele confirmar que recebeu e entendeu sua primeira mensagem. Use um rádio, se possível, para transmitir mais mensagens. Se não houver rádio disponível, use os códigos abordados nos parágrafos anteriores.
 
-<a name="fig19-9"></a>![Figura 19-9\. Reconhecimentos da aeronave](fig19-09.png)
+<a name="fig19-9"></a>![Figura 19-9\. Confirmações da aeronave](fig19-09.png)
 
-**Figura 19-9\. Reconhecimentos da aeronave**
+**Figura 19-9\. Confirmações da aeronave**
 
 ### PROCEDIMENTOS DE VETORAÇÃO DE AERONAVES
 
-19-43\. Para estabelecer o contato inicial, use o radiofarol por 15 segundos, use a voz por 15 segundos (Mayday, Mayday, Mayday, aqui é o indicativo de chamada) e depois escute por 15 segundos. Quando você contatar uma aeronave amiga por rádio, guie o piloto até a sua localização. Use o seguinte formato geral para guiar o piloto:
+19-43\. Para estabelecer o contato inicial, use o modo beacon (sinal de emergência) do rádio por 15 segundos, use a voz por 15 segundos (Mayday, Mayday, Mayday, aqui é [seu indicativo de chamada]) e depois escute por 15 segundos. Quando você contatar uma aeronave amiga por rádio, guie o piloto até a sua localização. Use o seguinte formato geral para guiar o piloto:
 
 *  Indicativo de chamada (se houver).
 *  Nome.
@@ -265,6 +265,6 @@ Para enviar outras mensagens em código Morse, lembre-se destas regras:
 *  Número de pessoas que precisam ser resgatadas.
 *  Locais de pouso disponíveis.
 *  Quaisquer observações, como auxílio médico ou outro tipo específico de ajuda necessária imediatamente.
-*  Dê ao piloto qualquer orientação ou correção de rumo do ponto de vista dele, para eliminar qualquer chance de erro. Por exemplo, se a aeronave precisa virar à esquerda para passar sobre a sua posição, diga ao piloto para virar à esquerda. Quando ele começar a se aproximar do rumo correto, diga-lhe "roll out" (nivele). Continue fazendo as correções necessárias para alinhar a aeronave com você. Dê também ao piloto estimativas da distância até você e esteja preparado para fazer uma contagem regressiva até a sua posição. Exemplo: "Você está a uma milha... a meia milha... você estará sobre a minha posição em dez segundos, nove, oito, sete, seis, cinco, quatro, três, dois, um, marcar." Isso ajudará o piloto a estimar a sua distância à frente do nariz do avião. Lembre-se de que os pilotos podem não conseguir ver diretamente para baixo, apenas à frente, em um ângulo que depende do projeto da aeronave.
+*  Dê ao piloto qualquer orientação ou correção de rumo do ponto de vista dele, para eliminar qualquer chance de erro. Por exemplo, se a aeronave precisa virar à esquerda para passar sobre a sua posição, diga ao piloto para virar à esquerda. Quando ele começar a se aproximar do rumo correto, diga-lhe "roll out" (encerre a curva e nivele as asas). Continue fazendo as correções necessárias para alinhar a aeronave com você. Dê também ao piloto estimativas da distância até você e esteja preparado para fazer uma contagem regressiva até a sua posição. Exemplo: "Você está a uma milha... a meia milha... você estará sobre a minha posição em dez segundos, nove, oito, sete, seis, cinco, quatro, três, dois, um, agora (mark)." Isso ajudará o piloto a estimar a sua distância à frente do nariz do avião. Lembre-se de que os pilotos podem não conseguir ver diretamente para baixo, apenas à frente, em um ângulo que depende do projeto da aeronave.
 
 19-44\. O simples fato de você ter feito contato com os resgatistas não significa que esteja seguro. Siga as instruções e continue usando boas técnicas de sobrevivência e evasão até ser de fato resgatado.
