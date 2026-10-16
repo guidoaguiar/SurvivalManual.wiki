@@ -4,7 +4,7 @@
 
 ### KITS DE SOBREVIVÊNCIA
 
-O ambiente é a chave para os tipos de itens de que você vai precisar no seu kit de sobrevivência. A quantidade de equipamento que você coloca no kit depende de como você vai carregá-lo. Um kit carregado no corpo terá de ser menor do que um carregado em um veículo. Mantenha os itens mais importantes no corpo. Por exemplo, seu mapa e sua bússola (também na forma de [apps](Apps) no celular) devem estar sempre com você, assim como um isqueiro e um [multitool](MultiTool). 
+O ambiente é a chave para os tipos de itens de que você vai precisar no seu kit de sobrevivência. A quantidade de equipamento que você coloca no kit depende de como você vai carregá-lo. Um kit carregado no corpo terá de ser menor do que um carregado em um veículo. Mantenha os itens mais importantes no corpo. Por exemplo, seu mapa e sua bússola (também na forma de [apps](Apps) no celular) devem estar sempre com você, assim como um isqueiro e uma [ferramenta multiuso](MultiTool). 
 
 Ao montar seu kit de sobrevivência, escolha itens multiuso, compactos, leves, duráveis e, acima de tudo, funcionais. Um item não é bom se tem ótima aparência, mas não faz aquilo para que foi projetado. Os itens devem se complementar de camada em camada. Um espelho de sinalização no bolso pode ter como reserva sinalizadores em formato de caneta no seu LBE e um painel de sinalização na mochila. Um isqueiro no bolso pode ser reforçado por uma barra de magnésio no seu LBE - **LBE é o equipamento de transporte de carga (load bearing equipment); ignore esta sigla se você não for militar ou veterano**. Além disso, isca seca na mochila.
 
@@ -21,7 +21,7 @@ Seu kit de sobrevivência deve ser dividido nas seguintes categorias:
 * Fogo
 * Abrigo
 * Alimento
-* Médico
+* Itens médicos
 * Sinalização
 * Diversos
 
@@ -61,7 +61,7 @@ Cada categoria deve conter itens que permitam atender às suas necessidades bás
 
 ## Alimento
 
-* Faca - pode ser a do seu multitool
+* Faca - pode ser a da sua ferramenta multiuso
 * Arame para laços
 * Anzóis
 * Linha de pesca e de laços
@@ -72,11 +72,11 @@ Cada categoria deve conter itens que permitam atender às suas necessidades bás
 * Papel-alumínio
 * Sacos para congelador
 
-## Médico
+## Itens médicos
 
 * Comprimidos de oxitetraciclina (para tratar diarreia ou infecção)
 * Lâminas cirúrgicas ou faca de preparação cirúrgica
-* Suturas em borboleta
+* Curativos borboleta (fitas de sutura)
 * Protetor labial, alfinetes de segurança
 * Fios de sutura, medicamento antidiarreico (imodium)
 * Medicamento antimalárico (doxiciclina)

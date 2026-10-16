@@ -13,10 +13,10 @@ Em uma situação de sobrevivência, as armas servem a vários propósitos, da a
 
 ### b. Espingarda
 - **Finalidade**: Eficaz para defesa a curta distância e para caçar aves ou animais pequenos.
-- **Vantagens**: Versátil com diferentes munições (p. ex., chumbo grosso, chumbinho, balote); muito eficaz a curtas distâncias.
+- **Vantagens**: Versátil com diferentes munições (p. ex., chumbo grosso, chumbo fino, balote); muito eficaz a curtas distâncias.
 - **Considerações**: Alcance limitado; o recarregamento pode ser lento.
 
-### c. Pistola
+### c. Arma curta (pistola ou revólver)
 - **Finalidade**: Adequada para defesa pessoal em espaços reduzidos.
 - **Vantagens**: Compacta, portátil e fácil de carregar; mais rápida de sacar em emergências.
 - **Considerações**: Precisão limitada à distância; menor poder de parada em comparação com rifles ou espingardas.

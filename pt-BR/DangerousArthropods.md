@@ -1,6 +1,6 @@
 <!-- translated-from: e10887a · status: machine -->
 
-> Os insetos costumam ser subestimados como perigo para o sobrevivente. Nos Estados Unidos, morrem mais pessoas por ano por picadas de abelha, e pelo choque anafilático resultante, do que por picadas de cobra. Alguns outros insetos são venenosos o bastante para matar, mas muitas vezes o maior perigo é a transmissão de doenças.
+> Os insetos costumam ser subestimados como perigo para o sobrevivente. Nos Estados Unidos, morrem mais pessoas por ano por picadas de abelha, e pelo choque anafilático resultante, do que por picadas de cobra. Alguns outros insetos são peçonhentos o bastante para matar, mas muitas vezes o maior perigo é a transmissão de doenças.
 ** *
 
 ![](image232.jpg)
@@ -8,7 +8,7 @@
 **Escorpião**  
 Ordem _Scorpionidae_  
 
-**Descrição:** Marrom-escuro, amarelo ou preto. Têm pinças semelhantes às de uma lagosta, de 7,5 a 20 centímetros de comprimento (3 a 8 polegadas), e uma cauda articulada, geralmente mantida sobre o dorso. Existem 800 espécies de escorpiões.
+**Descrição:** Marrom fosco, amarelo ou preto. Têm pinças semelhantes às de uma lagosta, de 7,5 a 20 centímetros de comprimento (3 a 8 polegadas), e uma cauda articulada, geralmente mantida sobre o dorso. Existem 800 espécies de escorpiões.
 
 **Habitat:** Matéria em decomposição, sob entulho, troncos e pedras. Alimenta-se à noite. Às vezes se esconde em botas.
 
@@ -41,7 +41,7 @@ Espécies de _Atrax_ (_A. robustus, A. formidablis_)
 
 **Habitat:** Florestas, selvas e áreas de arbustos. A teia tem uma abertura em forma de funil.
 
-**Distribuição:** Austrália. (Outras espécies não venenosas no mundo todo.)
+**Distribuição:** Austrália. (Outras espécies não peçonhentas no mundo todo.)
 ** *
 
 ![](image235.jpg)
@@ -59,7 +59,7 @@ Espécies de _Theraphosidae_ e _Lycosa_
 
 ![](image236.jpg)
 
-**Viúva-negra (aranha-viúva)**  
+**Aranha-viúva**  
 Espécies de _Latrodectus_  
 
 **Descrição:** Aranhas escuras com marcas vermelho-claras ou alaranjadas no abdômen da fêmea.
@@ -68,14 +68,14 @@ Espécies de _Latrodectus_
 
 **Distribuição:** Espécies variadas no mundo todo. Viúva-negra nos Estados Unidos, viúva-vermelha no Oriente Médio e viúva-marrom na Austrália.
 
-**OBSERVAÇÃO:** As fêmeas são o sexo venenoso. A viúva-vermelha do Oriente Médio é a única aranha conhecida por ser mortal para o ser humano.
+**OBSERVAÇÃO:** As fêmeas são o sexo peçonhento. A viúva-vermelha do Oriente Médio é a única aranha conhecida por ser mortal para o ser humano.
 ** *
 
 ![](image237.jpg)
 
 **Centopeia (lacraia)**  
 
-**Descrição:** Corpo de múltiplas articulações com até 30 centímetros (12 polegadas) de comprimento. Laranja-escuro a marrom, com olhos pontuais pretos na base da antena. Existem 2.800 espécies no mundo todo.
+**Descrição:** Corpo de múltiplas articulações com até 30 centímetros (12 polegadas) de comprimento. Laranja fosco a marrom, com olhos pontuais pretos na base da antena. Existem 2.800 espécies no mundo todo.
 
 **Habitat:** Sob cascas de árvores e pedras durante o dia. Ativa à noite.
 

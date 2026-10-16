@@ -1,8 +1,8 @@
 <!-- translated-from: e10887a · status: machine -->
 
-## Ligação direta (chupeta)
+## Chupeta (partida com cabos auxiliares)
 
-Fazer uma ligação direta em um carro é um procedimento relativamente simples que pode colocá-lo de volta na estrada rapidamente. Neste guia, vamos mostrar os passos para fazer uma ligação direta com segurança.
+Dar uma chupeta em um carro é um procedimento relativamente simples que pode colocá-lo de volta na estrada rapidamente. Neste guia, vamos mostrar os passos para dar a partida com segurança com cabos auxiliares.
 
 ### O que você vai precisar
 

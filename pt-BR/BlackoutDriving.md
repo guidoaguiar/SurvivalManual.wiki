@@ -1,6 +1,6 @@
 <!-- translated-from: e10887a · status: machine -->
 
-# Condução em blackout (sem luzes)
+# Direção com faróis apagados
 
 A **condução em blackout** é a prática de operar um veículo com iluminação visível mínima ou nenhuma para evitar ser detectado. Essa habilidade é crucial em cenários em que a furtividade é necessária, como evitar a observação inimiga ou se mover sem ser notado em um ambiente hostil. Dominar a condução em blackout exige uma combinação de preparação, atenção e técnica.
 

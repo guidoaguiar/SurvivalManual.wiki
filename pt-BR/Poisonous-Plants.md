@@ -24,7 +24,7 @@ O ponto é que não existe uma única regra que ajude a identificar plantas vene
 
 ### TUDO SOBRE AS PLANTAS
 
-Muitas plantas venenosas se parecem com seus parentes comestíveis ou com outras plantas comestíveis. Por exemplo, a cicuta (poison hemlock) é muito parecida com a cenoura silvestre. Certas plantas são seguras para comer em determinadas estações ou estágios de crescimento, mas venenosas em outros. Por exemplo, as folhas da erva-dos-cachos (pokeweed) são comestíveis quando a planta começa a crescer, mas logo se tornam venenosas. Você só pode comer algumas plantas e seus frutos quando estão maduros. Por exemplo, o fruto maduro da maçã-de-maio (May apple) é comestível, mas todas as outras partes e o fruto verde são venenosos. Algumas plantas contêm partes comestíveis e partes venenosas; batatas e tomates são alimentos vegetais comuns, mas suas partes verdes são venenosas.
+Muitas plantas venenosas se parecem com seus parentes comestíveis ou com outras plantas comestíveis. Por exemplo, a cicuta (poison hemlock) é muito parecida com a cenoura silvestre. Certas plantas são seguras para comer em determinadas estações ou estágios de crescimento, mas venenosas em outros. Por exemplo, as folhas da caruru-de-cacho (pokeweed) são comestíveis quando a planta começa a crescer, mas logo se tornam venenosas. Você só pode comer algumas plantas e seus frutos quando estão maduros. Por exemplo, o fruto maduro da maçã-de-maio (May apple) é comestível, mas todas as outras partes e o fruto verde são venenosos. Algumas plantas contêm partes comestíveis e partes venenosas; batatas e tomates são alimentos vegetais comuns, mas suas partes verdes são venenosas.
 
 Algumas plantas se tornam tóxicas depois de murchar. Por exemplo, quando a cerejeira-negra (black cherry) começa a murchar, desenvolve-se ácido cianídrico. Métodos específicos de preparo tornam comestíveis algumas plantas que são venenosas cruas. Você pode comer os cormos do jack-in-the-pulpit cortados em fatias finas e completamente secos (a secagem pode levar um ano), mas eles são venenosos se não estiverem completamente secos.
 
@@ -44,15 +44,15 @@ A principal toxina dessas plantas costuma ser um óleo que fica na pele no conta
 
 Os sintomas podem levar de algumas horas a vários dias para aparecer. Os sintomas podem incluir ardência, vermelhidão, coceira, inchaço e bolhas.
 
-Ao ter o primeiro contato com as plantas venenosas ou quando surgirem os primeiros sintomas, tente remover o óleo lavando com sabão e água fria. Se não houver água disponível, esfregue repetidamente a pele com terra ou areia. Não use terra se tiver bolhas. A terra pode romper as bolhas e deixar o corpo exposto a infecções. Depois de remover o óleo, seque a área. Você pode lavar com uma solução de ácido tânico e amassar e esfregar a balsamina (jewelweed) na área afetada para tratar erupções cutâneas causadas por plantas. Você pode fazer ácido tânico a partir da casca de carvalho.
+Ao ter o primeiro contato com as plantas venenosas ou quando surgirem os primeiros sintomas, tente remover o óleo lavando com sabão e água fria. Se não houver água disponível, limpe repetidamente a pele com terra ou areia. Não use terra se tiver bolhas. A terra pode romper as bolhas e deixar o corpo exposto a infecções. Depois de remover o óleo, seque a área. Você pode lavar com uma solução de ácido tânico e amassar e esfregar a jewelweed (Impatiens capensis) na área afetada para tratar erupções cutâneas causadas por plantas. Você pode fazer ácido tânico a partir da casca de carvalho.
 
 As plantas venenosas que causam dermatite de contato são:
-*  Cowhage (pó-de-mico)
+*  Pó-de-mico (cowhage)
 *  Hera-venenosa (poison ivy)
 *  Carvalho-venenoso (poison oak)
 *  Sumagre-venenoso (poison sumac)
 *  Rengas tree
-*  Trombeteira (trumpet vine)
+*  Trepadeira-trombeta (trumpet vine)
 
 ### ENVENENAMENTO POR INGESTÃO
 
@@ -67,10 +67,10 @@ As seguintes plantas podem causar envenenamento por ingestão se ingeridas:
 *  Cinamomo (chinaberry)
 *  Death camas
 *  Lantana
-*  Manchineel (mancenilha)
+*  Mancenilha (manchineel)
 *  Espirradeira (oleander)
 *  Pangi
 *  Pinhão-manso (physic nut)
-*  Cicutas, inclusive a cicuta-aquática (poison and water hemlocks)
-*  Olho-de-cabra (rosary pea)
+*  Cicuta e cicuta-aquática (poison and water hemlocks)
+*  Jequiriti (rosary pea)
 *  Noz-vômica (strychnine tree)
