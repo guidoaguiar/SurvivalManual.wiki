@@ -41,9 +41,9 @@ Você não só deve ter roupas suficientes para se proteger do frio, como també
 Há quatro princípios básicos a seguir para se manter aquecido. Uma maneira fácil de lembrá-los é usar a palavra **COLDER** (em inglês), da seguinte forma:
 
 * **C** – Mantenha as roupas limpas (*Keep clothing clean*)_._ Este princípio é sempre importante para a higiene e o conforto. No inverno, ele também é importante do ponto de vista do calor. Roupas empastadas de sujeira e gordura perdem grande parte do seu valor isolante. O calor pode escapar mais facilmente do corpo através dos bolsões de ar esmagados ou entupidos da roupa.
-* **O** – Evite o superaquecimento (*Avoid overheating*)_._ Quando você fica quente demais, você sua e a roupa absorve a umidade. Isso afeta o seu aquecimento de duas maneiras: a umidade diminui a qualidade isolante da roupa e, à medida que o suor evapora, o seu corpo esfria. Ajuste as roupas para não suar. Faça isso abrindo parcialmente a parca ou o casaco, tirando uma camada interna de roupa, tirando as luvas externas grossas, jogando para trás o capuz da parca ou trocando por um item mais leve para a cabeça. A cabeça e as mãos funcionam como dissipadores de calor eficientes quando você está superaquecido.
+* **O** – Evite o superaquecimento (*Avoid overheating*)_._ Quando você fica quente demais, você sua e a roupa absorve a umidade. Isso afeta o seu aquecimento de duas maneiras: a umidade diminui a qualidade isolante da roupa e, à medida que o suor evapora, o seu corpo esfria. Ajuste as roupas para não suar. Faça isso abrindo parcialmente a parca ou o casaco, tirando uma camada interna de roupa, tirando as luvas sem dedos (mitenes) externas grossas, jogando para trás o capuz da parca ou trocando por um item mais leve para a cabeça. A cabeça e as mãos funcionam como dissipadores de calor eficientes quando você está superaquecido.
 * **L** – Use as roupas folgadas e em camadas (*Wear your clothing loose and in layers*). Usar roupas e calçados apertados restringe a circulação sanguínea e favorece lesões por frio. Isso também diminui o volume de ar retido entre as camadas, reduzindo o valor isolante. Várias camadas de roupa leve são melhores que uma única camada de roupa igualmente grossa, porque as camadas têm entre si um espaço de ar parado. Esse espaço de ar parado proporciona isolamento extra. Além disso, as camadas de roupa permitem que você tire ou ponha camadas para evitar suor excessivo ou para aumentar o aquecimento.
-* **D** – Mantenha as roupas secas (*Keep clothing dry*)_._ Em temperaturas frias, as camadas internas de roupa podem ficar molhadas de suor, e a camada externa, se não for repelente à água, pode ficar molhada pela neve e pela geada derretidas pelo calor do corpo. Use roupa externa repelente à água, se disponível. Ela repele a maior parte da água resultante do derretimento da neve e da geada. Antes de entrar em um abrigo aquecido, sacuda a neve e a geada. Apesar das precauções que você tomar, haverá momentos em que não conseguirá evitar se molhar. Nessas horas, secar as roupas pode se tornar um grande problema. Durante a marcha, pendure as luvas e as meias úmidas na mochila. Às vezes, em temperaturas de congelamento, o vento e o sol secam essas peças. Você também pode colocar meias ou luvas úmidas, desdobradas, perto do corpo para que o calor do corpo as seque. Em um acampamento, pendure as roupas úmidas dentro do abrigo, perto do topo, usando cordas de secagem ou armações improvisadas. Você pode até secar cada peça segurando-a diante de uma fogueira aberta. Seque peças de couro lentamente. Se não houver outro meio de secar as botas, coloque-as entre a capa e o forro do saco de dormir. O calor do seu corpo ajudará a secar o couro.
+* **D** – Mantenha as roupas secas (*Keep clothing dry*)_._ Em temperaturas frias, as camadas internas de roupa podem ficar molhadas de suor, e a camada externa, se não for repelente à água, pode ficar molhada pela neve e pela geada derretidas pelo calor do corpo. Use roupa externa repelente à água, se disponível. Ela repele a maior parte da água resultante do derretimento da neve e da geada. Antes de entrar em um abrigo aquecido, sacuda a neve e a geada. Apesar das precauções que você tomar, haverá momentos em que não conseguirá evitar se molhar. Nessas horas, secar as roupas pode se tornar um grande problema. Durante a marcha, pendure os mitenes e as meias úmidas na mochila. Às vezes, em temperaturas de congelamento, o vento e o sol secam essas peças. Você também pode colocar meias ou mitenes úmidos, desdobrados, perto do corpo para que o calor do corpo as seque. Em um acampamento, pendure as roupas úmidas dentro do abrigo, perto do topo, usando cordas de secagem ou armações improvisadas. Você pode até secar cada peça segurando-a diante de uma fogueira aberta. Seque peças de couro lentamente. Se não houver outro meio de secar as botas, coloque-as entre a capa e o forro do saco de dormir. O calor do seu corpo ajudará a secar o couro.
 * **E** – Examine o seu uniforme em busca de áreas gastas, rasgos e sujeira (*Examine your uniform*).
 * **R** – Conserte o seu uniforme cedo, antes que rasgos e buracos fiquem grandes demais para remendar (*Repair your uniform early*). Kits de costura improvisados podem ser feitos com ossos, fibras vegetais, cordão 550 e espinhos grandes.
 
@@ -51,7 +51,7 @@ Um saco de dormir pesado, forrado com pluma, é um item valioso de equipamento d
 
 Outros itens importantes de sobrevivência são: uma faca; fósforos à prova d'água em um recipiente à prova d'água, de preferência com uma pedra de sílex presa; uma bússola resistente; mapa; relógio; lona impermeável para o chão e para cobertura; lanterna; binóculos; óculos escuros; alimentos de emergência ricos em gordura; equipamento para obtenção de alimentos; e itens de sinalização.
 
-Lembre-se: um ambiente de clima frio pode ser muito severo. Pense bastante na escolha do equipamento certo para sobreviver no frio. Se tiver dúvida sobre um item que nunca usou, teste-o em um ambiente de "acampamento de quintal" durante a noite antes de ir mais longe. Depois de escolher os itens essenciais para a sua sobrevivência, não os perca depois de entrar em um ambiente de clima frio.
+Lembre-se: um ambiente de clima frio pode ser muito severo. Pense bastante na escolha do equipamento certo para sobreviver no frio. Se tiver dúvida sobre um item que nunca usou, teste-o em um ambiente de "acampamento de quintal" durante a noite antes de ir mais longe. Uma vez escolhidos os itens essenciais para a sua sobrevivência, não os perca depois de entrar em um ambiente de clima frio.
 
 ### HIGIENE
 
@@ -65,9 +65,9 @@ Se fizer a barba, tente fazê-lo antes de ir dormir. Isso dará à sua pele a ch
 
 ### ASPECTOS MÉDICOS
 
-Quando você está saudável, a temperatura do seu núcleo interno (temperatura do tronco) permanece quase constante em 37 graus C (98,6 graus F). Como os membros e a cabeça têm menos tecido protetor que o tronco, a temperatura deles varia e pode não chegar à temperatura do núcleo.
+Quando você está saudável, a temperatura central (temperatura do tronco) permanece quase constante em 37 graus C (98,6 graus F). Como os membros e a cabeça têm menos tecido protetor que o tronco, a temperatura deles varia e pode não chegar à temperatura do núcleo.
 
-O seu corpo tem um sistema de controle que lhe permite reagir a temperaturas extremas para manter o equilíbrio da temperatura. Há três fatores principais que afetam esse equilíbrio de temperatura: a produção de calor, a perda de calor e a evaporação. A diferença entre a temperatura do núcleo do corpo e a temperatura do ambiente governa a taxa de produção de calor. O seu corpo consegue eliminar calor melhor do que consegue produzi-lo. O suor ajuda a controlar o equilíbrio térmico. O suor máximo eliminará calor quase tão rápido quanto o esforço máximo o produz.
+O seu corpo tem um sistema de controle que lhe permite reagir a temperaturas extremas para manter o equilíbrio da temperatura. Há três fatores principais que afetam esse equilíbrio de temperatura: a produção de calor, a perda de calor e a evaporação. A diferença entre a temperatura central do corpo e a temperatura do ambiente governa a taxa de produção de calor. O seu corpo consegue eliminar calor melhor do que consegue produzi-lo. O suor ajuda a controlar o equilíbrio térmico. O suor máximo eliminará calor quase tão rápido quanto o esforço máximo o produz.
 
 O tremor faz o corpo produzir calor. Ele também causa fadiga que, por sua vez, leva a uma queda da temperatura corporal. O movimento do ar ao redor do corpo afeta a perda de calor. Já se observou que um homem nu exposto ao ar parado a cerca de 0 grau C (32 graus F) consegue manter o equilíbrio térmico se tremer o mais forte que puder. No entanto, ele não pode tremer para sempre.
 
@@ -83,7 +83,7 @@ O conhecimento dos sinais e sintomas e o uso do sistema de duplas são fundament
 
 A hipotermia é a redução da temperatura do corpo a uma taxa mais rápida do que a que o corpo consegue produzir calor. As causas da hipotermia podem ser a exposição geral ou o encharcamento súbito do corpo ao cair em um lago ou ao ser atingido por borrifos de combustível ou de outros líquidos.
 
-O sintoma inicial é o tremor. Esse tremor pode progredir até o ponto em que fica incontrolável e interfere na capacidade da pessoa de cuidar de si mesma. Isso começa quando a temperatura do núcleo do corpo cai para cerca de 35,5 graus C (96 graus F). Quando a temperatura do núcleo chega a 35 a 32 graus C (95 a 90 graus F), podem ocorrer raciocínio lento, raciocínio irracional e uma falsa sensação de calor. Temperaturas do núcleo de 32 a 30 graus C (90 a 86 graus F) e abaixo resultam em rigidez muscular, inconsciência e sinais de vida quase imperceptíveis. Se a temperatura do núcleo da vítima cair abaixo de 25 graus C (77 graus F), a morte é quase certa.
+O sintoma inicial é o tremor. Esse tremor pode progredir até o ponto em que fica incontrolável e interfere na capacidade da pessoa de cuidar de si mesma. Isso começa quando a temperatura central do corpo cai para cerca de 35,5 graus C (96 graus F). Quando a temperatura central chega a 35 a 32 graus C (95 a 90 graus F), podem ocorrer pensamento lento, raciocínio irracional e uma falsa sensação de calor. Temperaturas centrais de 32 a 30 graus C (90 a 86 graus F) e abaixo resultam em rigidez muscular, inconsciência e sinais de vida quase imperceptíveis. Se a temperatura central da vítima cair abaixo de 25 graus C (77 graus F), a morte é quase certa.
 
 Para tratar a hipotermia, reaqueça o corpo inteiro. Se houver meios disponíveis, reaqueça a pessoa imergindo primeiro apenas a região do tronco em água morna a 37,7 a 43,3 graus C (100 a 110 graus F).
 
@@ -123,13 +123,13 @@ Se a pessoa estiver consciente, dê a ela líquidos quentes e adoçados. Mel ou 
 > 
 > Não force uma pessoa inconsciente a beber.
 
-Há dois perigos no tratamento da hipotermia: reaquecer rápido demais e a "queda posterior" (*after-drop*). Reaquecer rápido demais pode causar problemas circulatórios na vítima, resultando em insuficiência cardíaca. A queda posterior é a queda brusca da temperatura do núcleo do corpo que ocorre ao retirar a vítima da água morna. Sua causa provável é o retorno ao núcleo (tronco interno) do sangue dos membros, antes estagnado, à medida que a recirculação ocorre. Concentrar-se em aquecer a região do núcleo e estimular a circulação periférica reduzirá os efeitos da queda posterior. Imergir o tronco em um banho morno, se possível, é o melhor tratamento.
+Há dois perigos no tratamento da hipotermia: reaquecer rápido demais e a "queda posterior" (*after-drop*). Reaquecer rápido demais pode causar problemas circulatórios na vítima, resultando em insuficiência cardíaca. A queda posterior é a queda brusca da temperatura central do corpo que ocorre ao retirar a vítima da água morna. Sua causa provável é o retorno ao núcleo (tronco interno) do sangue dos membros, antes estagnado, à medida que a recirculação ocorre. Concentrar-se em aquecer a região do núcleo e estimular a circulação periférica reduzirá os efeitos da queda posterior. Imergir o tronco em um banho morno, se possível, é o melhor tratamento.
 
 **CONGELAMENTO (LESÃO POR FRIO)**
 
 Esta lesão é resultado de tecidos congelados. O congelamento leve atinge apenas a pele, que adquire uma palidez branca e opaca. O congelamento profundo se estende a uma profundidade abaixo da pele. Os tecidos ficam sólidos e imóveis. Os pés, as mãos e as áreas expostas do rosto são particularmente vulneráveis ao congelamento.
 
-A melhor prevenção do congelamento, quando você está com outras pessoas, é usar o sistema de duplas. Verifique o rosto do seu companheiro com frequência e certifique-se de que ele verifique o seu. Se estiver sozinho, cubra periodicamente o nariz e a parte inferior do rosto com a mão enluvada.
+A melhor prevenção do congelamento, quando você está com outras pessoas, é usar o sistema de duplas. Verifique o rosto do seu companheiro com frequência e certifique-se de que ele verifique o seu. Se estiver sozinho, cubra periodicamente o nariz e a parte inferior do rosto com a mão coberta pelo mitene.
 
 As orientações a seguir ajudarão você a se manter aquecido e a evitar o congelamento quando fizer muito frio ou quando as roupas não forem adequadas:
 
@@ -138,24 +138,24 @@ As orientações a seguir ajudarão você a se manter aquecido e a evitar o cong
 * _Mãos._ Mexa as mãos dentro das luvas. Aqueça colocando as mãos junto ao corpo.
 * _Pés._ Mexa os pés e balance os dedos dentro das botas.
 
-A perda de sensibilidade nas mãos e nos pés é um sinal de congelamento. Se você perdeu a sensibilidade por apenas pouco tempo, o congelamento provavelmente é leve. Caso contrário, presuma que o congelamento é profundo. Para reaquecer um congelamento leve, use as mãos ou as luvas para aquecer o rosto e as orelhas. Coloque as mãos debaixo das axilas. Coloque os pés junto ao estômago do seu companheiro. Uma lesão de congelamento profundo, se descongelada e congelada de novo, causará mais dano do que uma pessoa sem treinamento médico consegue tratar. A [Figura 15-2](#fig15-2) lista algumas orientações do que fazer e do que não fazer em relação ao congelamento.
+A perda de sensibilidade nas mãos e nos pés é um sinal de congelamento. Se você perdeu a sensibilidade por apenas pouco tempo, o congelamento provavelmente é leve. Caso contrário, presuma que o congelamento é profundo. Para reaquecer um congelamento leve, use as mãos ou os mitenes para aquecer o rosto e as orelhas. Coloque as mãos debaixo das axilas. Coloque os pés junto à barriga do seu companheiro. Uma lesão de congelamento profundo, se descongelada e congelada de novo, causará mais dano do que uma pessoa sem treinamento médico consegue tratar. A [Figura 15-2](#fig15-2) lista algumas orientações do que fazer e do que não fazer em relação ao congelamento.
 
 |Faça|Não faça|
 |--|-----|
-|Verifique periodicamente se há congelamento.|Esfregue a lesão com neve.|
-|Reaqueça o congelamento leve.|Beba bebidas alcoólicas.|
-|Evite que as áreas lesionadas congelem de novo.|Fume.|
-| |Tente descongelar uma lesão de congelamento profundo se estiver longe de assistência médica definitiva.|
+|Verificar periodicamente se há congelamento.|Esfregar a lesão com neve.|
+|Reaquecer o congelamento leve.|Beber bebidas alcoólicas.|
+|Evitar que as áreas lesionadas congelem de novo.|Fumar.|
+| |Tentar descongelar uma lesão de congelamento profundo se estiver longe de assistência médica definitiva.|
 
 <a name="fig15-2"></a>**Figura 15-2\. O que Fazer e o que Não Fazer no Congelamento**
 
 **PÉ DE TRINCHEIRA E PÉ DE IMERSÃO**
 
-Essas condições resultam de muitas horas ou dias de exposição a condições molhadas ou úmidas a uma temperatura logo acima do congelamento. Os sintomas são uma sensação de agulhadas, formigamento, dormência e, depois, dor. A pele inicialmente parecerá molhada, encharcada, branca e enrugada. À medida que a condição progride e o dano aparece, a pele ganhará uma coloração vermelha e depois azulada ou preta. Os pés ficam frios, inchados e com aparência cerosa. Andar se torna difícil e os pés ficam pesados e dormentes. Os nervos e os músculos sofrem o principal dano, mas pode ocorrer gangrena. Em casos extremos, a carne morre e pode ser necessário amputar o pé ou a perna. A melhor prevenção é manter os pés secos. Leve meias extras com você em um pacote à prova d'água. Você pode secar meias molhadas contra o tronco (costas ou peito). Lave os pés e ponha meias secas todos os dias.
+Essas condições resultam de muitas horas ou dias de exposição a condições molhadas ou úmidas a uma temperatura logo acima do ponto de congelamento. Os sintomas são uma sensação de agulhadas, formigamento, dormência e, depois, dor. A pele inicialmente parecerá molhada, encharcada, branca e enrugada. À medida que a condição progride e o dano aparece, a pele ganhará uma coloração vermelha e depois azulada ou preta. Os pés ficam frios, inchados e com aparência cerosa. Andar se torna difícil e os pés ficam pesados e dormentes. Os nervos e os músculos sofrem o principal dano, mas pode ocorrer gangrena. Em casos extremos, a carne morre e pode ser necessário amputar o pé ou a perna. A melhor prevenção é manter os pés secos. Leve meias extras com você em um pacote à prova d'água. Você pode secar meias molhadas contra o tronco (costas ou peito). Lave os pés e ponha meias secas todos os dias.
 
 **DESIDRATAÇÃO**
 
-Quando você está agasalhado com muitas camadas de roupa em tempo frio, pode não perceber que está perdendo umidade do corpo. As roupas grossas absorvem a umidade que evapora no ar. Você deve beber água para repor essa perda de líquido. A sua necessidade de água é tão grande em um ambiente frio quanto em um ambiente quente ([veja Deserto](Desert)). Uma maneira de saber se você está ficando desidratado é verificar a cor da sua urina na neve. Se a sua urina deixar a neve amarelo-escura, você está ficando desidratado e precisa repor os líquidos do corpo. Se deixar a neve de amarelo-claro a sem cor, os líquidos do seu corpo estão em um equilíbrio mais normal.
+Quando você está agasalhado com muitas camadas de roupa em tempo frio, pode não perceber que está perdendo umidade do corpo. As roupas grossas absorvem a umidade que evapora no ar. Você deve beber água para repor essa perda de líquido. A sua necessidade de água é tão grande em um ambiente frio quanto em um ambiente quente ([veja Deserto](Desert)). Uma maneira de saber se você está ficando desidratado é verificar a cor da sua urina na neve. Se a sua urina deixar a neve amarelo-escura, você está ficando desidratado e precisa repor os líquidos do corpo. Se a urina deixar a neve amarelo-clara ou sem cor, os líquidos do seu corpo estão em um equilíbrio mais normal.
 
 **DIURESE PELO FRIO**
 
@@ -163,7 +163,7 @@ A exposição ao frio aumenta a produção de urina. Ela também diminui os líq
 
 **QUEIMADURA DE SOL**
 
-A pele exposta pode sofrer queimadura de sol mesmo quando a temperatura do ar está abaixo de zero. Os raios do sol se refletem em todos os ângulos na neve, no gelo e na água, atingindo áreas sensíveis da pele: lábios, narinas e pálpebras. A exposição ao sol causa queimadura mais rapidamente em altitudes elevadas do que em altitudes baixas. Aplique creme para queimadura de sol ou protetor labial no rosto quando estiver ao sol.
+A pele exposta pode sofrer queimadura de sol mesmo quando a temperatura do ar está abaixo de zero. Os raios do sol se refletem em todos os ângulos na neve, no gelo e na água, atingindo áreas sensíveis da pele: lábios, narinas e pálpebras. A exposição ao sol causa queimadura mais rapidamente em altitudes elevadas do que em altitudes baixas. Aplique protetor solar ou protetor labial no rosto quando estiver ao sol.
 
 **CEGUEIRA DA NEVE**
 
@@ -189,7 +189,7 @@ As picadas de insetos podem infeccionar por coçar constantemente. As moscas pod
 
 **NOTA:** No frio extremo, não use metal, como a fuselagem de uma aeronave, como abrigo. O metal conduzirá para longe do abrigo o pouco calor que você consegue gerar.
 
-15-43\. Abrigos feitos de gelo ou neve geralmente exigem ferramentas como picaretas de gelo ou serras. Você também deve gastar muito tempo e energia para construir um abrigo assim. Ventile sempre um abrigo fechado, principalmente se pretende acender fogo dentro dele. Bloqueie sempre a entrada do abrigo, se possível, para manter o calor dentro e o vento fora. Use uma mochila ou um bloco de neve. Construa um abrigo que não seja maior que o necessário. Isso reduzirá o espaço a ser aquecido. Um erro fatal na construção de abrigos para clima frio é fazer o abrigo tão grande que ele rouba o calor do corpo em vez de ajudar a conservá-lo.
+15-43\. Abrigos feitos de gelo ou neve geralmente exigem ferramentas como piolets (machados de gelo) ou serras. Você também deve gastar muito tempo e energia para construir um abrigo assim. Ventile sempre um abrigo fechado, principalmente se pretende acender fogo dentro dele. Bloqueie sempre a entrada do abrigo, se possível, para manter o calor dentro e o vento fora. Use uma mochila ou um bloco de neve. Construa um abrigo que não seja maior que o necessário. Isso reduzirá o espaço a ser aquecido. Um erro fatal na construção de abrigos para clima frio é fazer o abrigo tão grande que ele rouba o calor do corpo em vez de ajudar a conservá-lo.
 
 15-44\. Nunca durma diretamente no chão. Estenda ramos de pinheiro, capim ou outro material isolante para impedir que o chão absorva o calor do seu corpo.
 
@@ -239,7 +239,7 @@ As picadas de insetos podem infeccionar por coçar constantemente. As moscas pod
 
 **BOTE SALVA-VIDAS PARA 20 PESSOAS**
 
-15-54\. Este bote é o bote padrão para travessias sobre a água das aeronaves da Força Aérea dos EUA. Você pode usá-lo como abrigo. Não deixe que grandes quantidades de neve se acumulem na proteção superior. Se for colocado em área aberta, ele também serve como um bom sinal para aeronaves que passam por cima.
+15-54\. Este bote é o bote salva-vidas padrão para voos sobre a água das aeronaves da Força Aérea dos EUA. Você pode usá-lo como abrigo. Não deixe que grandes quantidades de neve se acumulem na proteção superior. Se for colocado em área aberta, ele também serve como um bom sinal para aeronaves que passam por cima.
 
 ### FOGO
 
@@ -256,13 +256,13 @@ As picadas de insetos podem infeccionar por coçar constantemente. As moscas pod
 15-60\. Combustíveis abundantes dentro do limite das árvores são os seguintes:
 
 * O espruce é comum nas regiões do interior. Por ser uma conífera, o espruce produz muita fumaça quando queimado na primavera e no verão. No entanto, queima quase sem fumaça no fim do outono e no inverno.
-* O tamaraque também é uma conífera. É a única árvore da família do pinheiro que perde as agulhas no outono. Sem as agulhas, parece um espruce morto, mas tem muitos botões e cones nodosos nos galhos nus. Quando queima, a madeira do tamaraque produz muita fumaça e é excelente para fins de sinalização.
+* O lariço-americano (tamarack, *Larix laricina*) também é uma conífera. É a única árvore da família do pinheiro que perde as agulhas no outono. Sem as agulhas, parece um espruce morto, mas tem muitos botões e cones nodosos nos galhos nus. Quando queima, a madeira do lariço-americano produz muita fumaça e é excelente para fins de sinalização.
 * As bétulas são decíduas e a madeira queima quente e rápido, como se estivesse embebida em óleo ou querosene. A maioria das bétulas cresce perto de riachos e lagos, mas de vez em quando você encontrará algumas em terreno mais alto e longe da água.
 * O salgueiro e o amieiro crescem nas regiões árticas, normalmente em áreas alagadiças ou perto de lagos e riachos. Essas madeiras queimam quente e rápido, sem muita fumaça.
 
 15-61\. Musgo seco, capim e salgueiro arbustivo são outros materiais que você pode usar como combustível. Eles costumam ser abundantes perto de riachos nas tundras (planícies abertas e sem árvores). Ao amarrar em feixes ou torcer capins ou outra vegetação arbustiva para formar uma massa grande e sólida, você terá um combustível de queima mais lenta e mais produtivo.
 
-15-62\. Se houver combustível ou óleo disponível de um veículo acidentado ou de uma aeronave abatida, use-o como combustível. Deixe o combustível no tanque para armazenamento, retirando o suprimento apenas à medida que precisar. O óleo coagula em temperaturas extremamente frias; portanto, drene-o do veículo ou da aeronave enquanto ainda estiver quente, se não houver perigo de explosão ou incêndio. Se não tiver recipiente, deixe o óleo escorrer sobre a neve ou o gelo. Recolha o combustível conforme precisar.
+15-62\. Se houver combustível ou óleo disponível de um veículo acidentado ou de uma aeronave caída, use-o como combustível. Deixe o combustível no tanque para armazenamento, retirando o suprimento apenas à medida que precisar. O óleo coagula em temperaturas extremamente frias; portanto, drene-o do veículo ou da aeronave enquanto ainda estiver quente, se não houver perigo de explosão ou incêndio. Se não tiver recipiente, deixe o óleo escorrer sobre a neve ou o gelo. Recolha o combustível conforme precisar.
 
 > **CUIDADO**
 > 
@@ -315,11 +315,11 @@ Há várias fontes de alimento nas regiões árticas e subárticas. O tipo de al
 
 Durante os meses de verão, você pode obter facilmente peixes e outros seres aquáticos nas águas costeiras, riachos, rios e lagos. Use as técnicas descritas no [Capítulo Alimentos](Food) para pescar.
 
-As águas costeiras do Atlântico Norte e do Pacífico Norte são ricas em frutos do mar. Você pode encontrar facilmente lagostins, caramujos, mariscos, ostras e caranguejos-reis. Em áreas onde há grande diferença entre os níveis de maré alta e de maré baixa, você pode encontrar moluscos facilmente na maré baixa. Cave na areia das planícies de maré. Procure nas poças de maré e nos recifes afastados da costa. Em áreas onde há pequena diferença entre os níveis de maré alta e baixa, as ondas de tempestade costumam lançar moluscos nas praias.
+As águas costeiras do Atlântico Norte e do Pacífico Norte são ricas em frutos do mar. Você pode encontrar facilmente lagostins, caramujos, mariscos, ostras e caranguejos-reais. Em áreas onde há grande diferença entre os níveis de maré alta e de maré baixa, você pode encontrar moluscos facilmente na maré baixa. Cave na areia das planícies de maré. Procure nas poças de maré e nos recifes afastados da costa. Em áreas onde há pequena diferença entre os níveis de maré alta e baixa, as ondas de tempestade costumam lançar moluscos nas praias.
 
 As ovas do ouriço-do-mar espinhoso que vive nas águas ao redor das Ilhas Aleutas e do sul do Alasca são um excelente alimento. Procure os ouriços-do-mar nas poças de maré. Quebre a casca colocando-a entre duas pedras. As ovas têm cor amarelo-vivo.
 
-A maioria dos peixes e das ovas de peixes do norte é comestível. As exceções são a carne do tubarão-da-groenlândia (tubarão ártico) e as ovas dos escorpiões-do-mar (sculpins).
+A maioria dos peixes e das ovas de peixes do norte é comestível. As exceções são a carne do tubarão-da-groenlândia (tubarão ártico) e as ovas dos sculpins (cotídeos, família Cottidae).
 
 Os bivalves, como mariscos e mexilhões, costumam ser mais saborosos do que os frutos do mar de concha espiralada, como os caramujos.
 
@@ -343,7 +343,7 @@ O pepino-do-mar é outro animal marinho comestível. Dentro do corpo dele há ci
 
 15-86\. A carne de foca sem orelhas (foca-verdadeira) é uma das melhores carnes disponíveis. No entanto, é preciso muita habilidade para chegar perto o bastante de uma foca sem orelhas para matá-la. Na primavera, as focas costumam tomar sol sobre o gelo ao lado de seus buracos de respiração. Mas elas levantam a cabeça mais ou menos a cada 30 segundos para procurar seu inimigo, o urso-polar.
 
-15-87\. Para se aproximar de uma foca, faça como os esquimós: fique a favor do vento em relação a ela (o lado para onde o vento sopra), aproximando-se com cautela enquanto ela dorme. Se ela se mexer, pare e imite os movimentos dela, deitando-se plano sobre o gelo, levantando e baixando a cabeça e ondulando levemente o corpo. Aproxime-se da foca com o corpo de lado para ela e os braços junto ao corpo, de modo a parecer o mais possível com outra foca. O gelo na borda do buraco de respiração costuma ser liso e inclinado, de modo que o menor movimento da foca pode fazê-la escorregar para a água. Portanto, tente chegar a 22 a 45 metros (73 a 148 pés) da foca e matá-la instantaneamente (mire no cérebro). Tente alcançar a foca antes que ela escorregue para a água. No inverno, uma foca morta geralmente flutua, mas é difícil de recuperar da água.
+15-87\. Para se aproximar de uma foca, faça como os esquimós: fique a favor do vento em relação a ela (o lado para onde o vento sopra), aproximando-se com cautela enquanto ela dorme. Se ela se mexer, pare e imite os movimentos dela, deitando-se rente ao gelo, levantando e baixando a cabeça e ondulando levemente o corpo. Aproxime-se da foca com o corpo de lado para ela e os braços junto ao corpo, de modo a parecer o mais possível com outra foca. O gelo na borda do buraco de respiração costuma ser liso e inclinado, de modo que o menor movimento da foca pode fazê-la escorregar para a água. Portanto, tente chegar a 22 a 45 metros (73 a 148 pés) da foca e matá-la instantaneamente (mire no cérebro). Tente alcançar a foca antes que ela escorregue para a água. No inverno, uma foca morta geralmente flutua, mas é difícil de recuperar da água.
 
 15-88\. Evite que a gordura e a pele da foca entrem em contato com qualquer arranhão ou pele ferida que você tenha. Você poderia contrair o "spekk-finger", uma reação que faz as mãos ficarem muito inchadas.
 
@@ -366,11 +366,11 @@ Existem algumas plantas que crescem nas regiões árticas e subárticas que são
 Você enfrentará muitos obstáculos se a sua situação de sobrevivência ocorrer em uma região ártica ou subártica. A sua localização e a época do ano determinarão os tipos de obstáculos e os perigos inerentes. Você deve:
 
 * Evitar viajar durante uma nevasca.
-* Tomar cuidado ao atravessar gelo fino. Distribua o seu peso deitando-se plano e rastejando.
+* Tomar cuidado ao atravessar gelo fino. Distribua o seu peso deitando-se rente ao gelo e rastejando.
 * Atravessar riachos quando o nível da água estiver mais baixo. A ação normal de congelamento e degelo pode fazer o nível de um riacho variar tanto quanto 2 a 2,5 metros (7 a 8 pés) por dia. Essa variação pode ocorrer a qualquer hora do dia, dependendo da distância de uma geleira, da temperatura e do terreno. Considere essa variação do nível da água ao escolher um local de acampamento perto de um riacho.
 * Levar em conta o ar ártico límpido. Ele dificulta estimar distâncias. Com mais frequência você subestima do que superestima as distâncias.
 * Evitar viajar em condições de "whiteout" (ofuscamento branco). A falta de cores contrastantes torna impossível avaliar a natureza do terreno.
-* Atravessar sempre uma ponte de neve em ângulo reto com o obstáculo que ela transpõe. Encontre a parte mais forte da ponte sondando à sua frente com uma vara ou picareta de gelo. Distribua o seu peso rastejando ou usando raquetes de neve ou esquis.
+* Atravessar sempre uma ponte de neve em ângulo reto com o obstáculo que ela transpõe. Encontre a parte mais forte da ponte sondando à sua frente com uma vara ou piolet (machado de gelo). Distribua o seu peso rastejando ou usando raquetes de neve ou esquis.
 * Montar acampamento cedo, para ter bastante tempo de construir um abrigo.
 * Considerar rios congelados ou não congelados como vias de deslocamento. No entanto, alguns rios que parecem congelados podem ter áreas moles e abertas que tornam o deslocamento muito difícil ou que podem não permitir caminhar, esquiar nem usar trenó.
 * Usar raquetes de neve se estiver viajando sobre terreno coberto de neve. Neve com 30 ou mais centímetros (12 ou mais polegadas) de profundidade dificulta o deslocamento. Se não tiver raquetes de neve, faça um par usando salgueiro, tiras de pano, couro ou outro material adequado.
@@ -379,7 +379,7 @@ Você enfrentará muitos obstáculos se a sua situação de sobrevivência ocorr
 
 ### SINAIS DO TEMPO
 
-15-97\. Na maioria das situações, você pode determinar os efeitos que o tempo pode ter nas necessidades básicas de sobrevivência. Vários bons indicadores de mudanças climáticas incluem os seguintes:
+15-97\. Na maioria das situações, você pode determinar os efeitos que o tempo pode ter nas necessidades básicas de sobrevivência. Vários bons indicadores de mudanças do tempo incluem os seguintes:
 
 **VENTO**
 
