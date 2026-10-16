@@ -10,7 +10,7 @@ Geralmente é melhor se deslocar à noite, por causa da ocultação que a escuri
 * Estradas e trilhas.
 * Áreas habitadas.
 * Cursos d'água e pontes.
-* Linhas naturais de deriva (caminhos naturais que o terreno conduz a seguir).
+* Linhas naturais de deriva (trajetos que o terreno naturalmente induz a seguir).
 * Estruturas feitas pelo homem.
 * Todo o pessoal civil e militar.
 
@@ -48,7 +48,7 @@ Outras considerações de planejamento podem fazer parte do que a equipe já tem
 
 Concluído o planejamento, certifique-se de que todos conheçam e memorizem o plano inteiro. Os membros da equipe devem saber as distâncias e os azimutes de toda a rota até a próxima área de esconderijo. Devem estudar o mapa e conhecer os vários tipos de terreno que atravessarão, de modo a poderem se deslocar sem usar o mapa.
 
-Não ocupe um local de esconderijo por mais de 24 horas. Na maioria das situações, esconda-se durante o dia e desloque-se à noite. Limite suas ações no local de esconderijo às que foram discutidas acima. Uma vez no local de esconderijo, restrinja todo movimento a menos de 45 centímetros (18 polegadas) acima do solo. Não faça fogueiras nem prepare comida. A fumaça e o cheiro de comida revelarão sua localização. Antes de deixar o local de esconderijo, esterilize-o para evitar que o rastreiem.
+Não ocupe um local de esconderijo por mais de 24 horas. Na maioria das situações, esconda-se durante o dia e desloque-se à noite. Limite suas ações no local de esconderijo às que foram discutidas acima. Uma vez no local de esconderijo, restrinja todo movimento a menos de 45 centímetros (18 polegadas) acima do solo. Não faça fogueiras nem prepare comida. A fumaça e o cheiro de comida revelarão sua localização. Antes de deixar o local de esconderijo, elimine todos os vestígios (esterilize o local) para evitar que o rastreiem.
 
 **ÁREAS DE REFÚGIO (HOLE-UP)**
 
@@ -60,8 +60,8 @@ Uma área de refúgio deve oferecer muita cobertura e ocultação para o desloca
 * Reconhecer a área em busca de recursos e de possíveis rotas de deslocamento ocultas até o local de esconderijo alternativo.
 * Coletar alimentos (castanhas, frutas silvestres, vegetais). Ao se deslocar pela área em busca de alimento, mantenha a segurança e evite deixar rastros ou outros sinais. Ao armar armadilhas e laços, mantenha-os bem camuflados e em locais onde seja improvável que as pessoas os descubram. Lembre-se de que a população local às vezes usa intensamente as trilhas perto de fontes de água.
 * Obter água de fontes dentro da área de esconderijo. Tenha cuidado para não deixar rastros ou sinais nas margens das fontes de água ao buscá-la. Pisar em rochas duras ou troncos nas margens para obter água reduzirá os sinais que você deixa.
-* Instalar dispositivos de pesca clandestinos, como estacas, abaixo da superfície da água para evitar a detecção.
-* Localizar um local para fogo bem longe do local de esconderijo. Use-o para preparar comida ou ferver água. Camufle e esterilize o local do fogo após cada uso. Cuide para que a fumaça e a luz do fogo não comprometam a área de refúgio.
+* Instalar dispositivos de pesca clandestinos, como linhas de espera presas a estacas (stakeouts), abaixo da superfície da água para evitar a detecção.
+* Localizar um local para fogo bem longe do local de esconderijo. Use-o para preparar comida ou ferver água. Camufle e elimine todos os vestígios (esterilize o local) do fogo após cada uso. Cuide para que a fumaça e a luz do fogo não comprometam a área de refúgio.
 
 Enquanto estiver na área de refúgio, a segurança continua sendo sua principal preocupação. Designe membros da equipe para tarefas específicas. Para limitar o movimento pela área, uma equipe de dois homens pode executar mais de uma tarefa. Por exemplo, a equipe que busca água também pode instalar os dispositivos de pesca. Não ocupe a área de refúgio por mais de 72 horas.
 
@@ -78,10 +78,10 @@ Se você chegou a um país amigo ou neutro, use os seguintes procedimentos para 
 * Faça um croqui do local, anotando o terreno, os obstáculos, as rotinas e os revezamentos da guarda e quaisquer dispositivos sensores ou fios de tropeço. Concluído o reconhecimento, a equipe vai ao local de esconderijo, informa o restante da equipe e planeja cruzar a fronteira à noite.
 * Depois de cruzar a fronteira, estabeleça um local de esconderijo do outro lado e tente localizar as posições amigas. Não revele sua presença.
 * Dependendo do tamanho da sua equipe de deslocamento, mantenha dois homens vigiando o possível local de encontro com as forças amigas até ficarem convencidos de que o pessoal é realmente amigo.
-* Faça contato com as forças amigas durante o dia. As pessoas escolhidas para fazer o contato devem estar desarmadas, sem equipamento e com identificação positiva à mão. A pessoa que realmente fizer o encontro deve ser alguém que se pareça o menos possível com o inimigo.
+* Faça contato com as forças amigas durante o dia. As pessoas escolhidas para fazer o contato devem estar desarmadas, sem equipamento e com identificação comprovada à mão. A pessoa que realmente fizer o encontro deve ser alguém que se pareça o menos possível com o inimigo.
 * Durante o contato propriamente dito, apenas uma pessoa deve fazê-lo. A outra pessoa fornece a segurança e observa a área do encontro a uma distância segura. O observador deve estar longe o bastante para poder avisar o resto da equipe de deslocamento se algo der errado.
 * Espere até que o grupo que ele vai contatar olhe em sua direção, para não surpreendê-lo. Ele se levanta de trás da cobertura, com as mãos acima da cabeça, e declara que é americano. Depois disso, segue as instruções que lhe forem dadas. Evita responder a quaisquer perguntas táticas e não dá nenhuma indicação de que há outros membros da equipe.
-* Só revele que há outras pessoas com ele depois de verificar a própria identidade e de se certificar de que contatou forças amigas.
+* Só revele que há outras pessoas com ele depois que a identidade dele for confirmada e ele se certificar de que contatou forças amigas.
 
 Podem surgir problemas de idioma ou dificuldades para confirmar identidades. A equipe de deslocamento deve manter a segurança, ter paciência e ter um plano de contingência.
 
@@ -107,4 +107,4 @@ Se você não tiver nada branco, uma peça de roupa servirá para chamar a aten�
 
 É crucial, no momento do contato, que haja luz suficiente para a patrulha identificar você como amigo.
 
-Qualquer que seja a técnica de encontro que decidir usar, tenha extremo cuidado. Do ponto de vista da patrulha amiga ou do pessoal amigo que ocupa um perímetro, você é hostil até que eles façam uma identificação positiva.
+Qualquer que seja a técnica de encontro que decidir usar, tenha extremo cuidado. Do ponto de vista da patrulha amiga ou do pessoal amigo que ocupa um perímetro, você é hostil até que eles façam uma identificação comprovada.

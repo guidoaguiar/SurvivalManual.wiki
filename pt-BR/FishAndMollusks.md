@@ -22,7 +22,7 @@ Evite os tubarões sempre que possível. Siga os procedimentos descritos no [Cap
 
 Os tubarões variam de tamanho, mas não há relação entre o tamanho do tubarão e a probabilidade de ataque. Até os tubarões menores podem ser perigosos, principalmente quando se deslocam em cardumes.
 
-Se for mordido por um tubarão, a medida mais importante é estancar o sangramento rapidamente. Sangue na água atrai mais tubarões. Leve você mesmo ou a vítima para um bote ou para a terra firme o quanto antes. Se estiver na água, formem um círculo em volta da vítima (se não estiver sozinho) e estanque o sangramento com um torniquete.
+Se for mordido por um tubarão, a medida mais importante é estancar o sangramento rapidamente. Sangue na água atrai mais tubarões. Suba num bote ou leve a vítima para um bote ou para a terra firme o quanto antes. Se estiver na água, forme um círculo em volta da vítima (se não estiver sozinho) e estanque o sangramento com um torniquete.
 
 **OUTROS PEIXES FEROZES**
 
@@ -48,15 +48,15 @@ As arraias habitam águas rasas, especialmente nos trópicos, mas também em reg
 
 ![](image244.jpg)
 
-**Peixe-coelho**  
+**Peixe-coelho (rabbitfish)**  
 Espécies de _Siganidae_  
 
-Os peixes-coelho são encontrados predominantemente nos recifes dos oceanos Pacífico e Índico. Medem em média cerca de 30 centímetros (12 polegadas) de comprimento e têm espinhos muito afiados nas nadadeiras. Os espinhos são peçonhentos e podem causar dor intensa.
+Os peixes-coelho (rabbitfish) são encontrados predominantemente nos recifes dos oceanos Pacífico e Índico. Medem em média cerca de 30 centímetros (12 polegadas) de comprimento e têm espinhos muito afiados nas nadadeiras. Os espinhos são peçonhentos e podem causar dor intensa.
 ** *
 
 ![](image245.jpg)
 
-**Peixe-escorpião ou peixe-zebra**  
+**Peixe-escorpião ou peixe-leão (zebra fish)**  
 Espécies de _Scorpaenidae_  
 
 Os peixes-escorpião vivem principalmente nos recifes dos oceanos Pacífico e Índico. Medem de 30 a 90 centímetros (12 a 35 polegadas) de comprimento, geralmente têm coloração avermelhada e possuem nadadeiras longas e ondulantes e espinhos. Causam uma ferroada intensamente dolorosa.
@@ -79,7 +79,7 @@ Os peixes-pedra são encontrados nas águas tropicais dos oceanos Pacífico e Í
 
 ![](image248.jpg)
 
-**Cirurgião (peixe-cirurgião)**  
+**Cirurgião ou tang (peixe-cirurgião)**  
 Espécies de _Acanthuridae_  
 
 Os peixes-cirurgião medem em média de 20 a 25 centímetros (8 a 10 polegadas) de comprimento, com corpo alto, boca pequena e coloração viva. Têm espinhos em forma de agulha na lateral da cauda que causam ferimentos extremamente dolorosos. Esse peixe é encontrado em todas as águas tropicais.
@@ -87,10 +87,10 @@ Os peixes-cirurgião medem em média de 20 a 25 centímetros (8 a 10 polegadas) 
 
 ![](image249.jpg)
 
-**Peixe-sapo**  
+**Peixe-sapo / toadfish (no Brasil: niquim)**  
 Espécies de _Batrachoididae_  
 
-Os peixes-sapo são encontrados nas águas tropicais da costa da América do Sul e da América Central. Medem entre 17,5 e 25 centímetros (7 a 10 polegadas) de comprimento e têm cor fosca e bocas grandes. Enterram-se na areia e podem ser facilmente pisados. Têm espinhos muito afiados e extremamente venenosos na nadadeira dorsal (do dorso).
+Os toadfish (peixes-sapo da família Batrachoididae, como o niquim) são encontrados nas águas tropicais da costa da América do Sul e da América Central. Medem entre 17,5 e 25 centímetros (7 a 10 polegadas) de comprimento e têm cor fosca e bocas grandes. Enterram-se na areia e podem ser facilmente pisados. Têm espinhos muito afiados e extremamente peçonhentos na nadadeira dorsal (do dorso).
 ** *
 
 ![](image250.jpg)
