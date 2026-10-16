@@ -12,13 +12,13 @@ As regiões frias incluem as áreas árticas e subárticas e as áreas imediatam
 
 Dentro das regiões de clima frio, você pode enfrentar dois tipos de ambiente frio: úmido ou seco. Saber em qual deles se enquadra a sua área de operações afetará o planejamento e a execução de uma operação em clima frio.
 
-**AMBIENTES FRIOS ÚMIDOS**
+**AMBIENTES DE CLIMA FRIO E ÚMIDO**
 
-As condições de clima frio úmido existem quando a temperatura média em um período de 24 horas é de -10 graus C (14 graus F) ou menos. As características dessa condição são o congelamento durante as horas mais frias da noite e o degelo durante o dia. Embora as temperaturas sejam mais quentes nessa condição, o terreno costuma ficar muito lamacento por causa da neve semiderretida e da lama. Você deve se concentrar em se proteger do chão molhado e da chuva congelante ou da neve úmida.
+As condições de clima frio e úmido existem quando a temperatura média em um período de 24 horas é de -10 graus C (14 graus F) ou menos. As características dessa condição são o congelamento durante as horas mais frias da noite e o degelo durante o dia. Embora as temperaturas sejam mais quentes nessa condição, o terreno costuma ficar muito lamacento por causa da neve semiderretida e da lama. Você deve se concentrar em se proteger do chão molhado e da chuva congelante ou da neve úmida.
 
-**AMBIENTES FRIOS SECOS**
+**AMBIENTES DE CLIMA FRIO E SECO**
 
-As condições de clima frio seco existem quando a temperatura média em um período de 24 horas permanece abaixo de -10 graus C (14 graus F). Embora as temperaturas nessa condição sejam muito mais baixas que o normal, você não precisa lidar com o congelamento e o degelo. Nessas condições, você precisa de mais camadas de roupa por baixo para se proteger de temperaturas de até -60 graus C (-76 graus F). Existem condições extremamente perigosas quando o vento e a baixa temperatura se combinam.
+As condições de clima frio e seco existem quando a temperatura média em um período de 24 horas permanece abaixo de -10 graus C (14 graus F). Embora as temperaturas nessa condição sejam muito mais baixas que o normal, você não precisa lidar com o congelamento e o degelo. Nessas condições, você precisa de mais camadas de roupa por baixo para se proteger de temperaturas de até -60 graus C (-76 graus F). Existem condições extremamente perigosas quando o vento e a baixa temperatura se combinam.
 
 ### SENSAÇÃO TÉRMICA
 
