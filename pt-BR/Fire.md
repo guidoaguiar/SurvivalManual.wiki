@@ -51,7 +51,7 @@ Ela esconde o fogo e serve bem para cozinhar.
 Para fazer uma fogueira subterrânea ou buraco de fogo Dakota ([Figura 7-2](#fig7-2)):
 
 * Cave um buraco no chão.
-* Do lado de onde vem o vento, fure ou cave um buraco maior que se ligue ao primeiro, para ventilação.
+* Do lado de onde vem o vento, fure ou cave um buraco grande ligado ao primeiro, para ventilação.
 * Faça o fogo dentro do buraco, como mostrado na ilustração.
 
 <a name="fig7-2"></a>![Figura 7-2\. Buraco de fogo Dakota](fig07-02.png)
@@ -79,7 +79,7 @@ Você precisa de três tipos de material ([Figura 7-4](#fig7-4)) para fazer uma 
       <td>
         <ul>
           <li>Casca de bétula</li>
-          <li>Casca interna desfiada de cedro, castanheira ou olmo-vermelho (red elm)</li>
+          <li>Casca interna desfiada de cedro (cedar), castanheiro (chestnut) ou olmo-vermelho (red elm)</li>
           <li>Aparas finas de madeira</li>
           <li>Capim seco, samambaias, musgo, fungos</li>
           <li>Palha</li>
@@ -92,7 +92,7 @@ Você precisa de três tipos de material ([Figura 7-4](#fig7-4)) para fazer uma 
         <ul>
           <li>Galhos pequenos</li>
           <li>Tiras pequenas de madeira</li>
-          <li>Nó de pinheiro (lighter knot) de tocos de pinheiro, com alta concentração de resina</li>
+          <li>Nó resinoso (lighter knot) de tocos de pinheiro, com alta concentração de resina</li>
           <li>Papelão grosso</li>
           <li>Pedaços de madeira retirados do interior de peças maiores</li>
           <li>Madeira embebida em materiais altamente inflamáveis, como gasolina, óleo ou cera</li>
@@ -121,7 +121,7 @@ Você precisa de três tipos de material ([Figura 7-4](#fig7-4)) para fazer uma 
     <tr>
       <td>
         <ul>
-          <li>Madeira podre (a parte completamente apodrecida de troncos ou árvores mortas)</li>
+          <li>Madeira podre (punk) (a parte completamente apodrecida de troncos ou árvores mortas)</li>
           <li>Nós de árvores perenes</li>
           <li>Penugem de aves (penas finas)</li>
           <li>Penugem de sementes (asclépia, taboa seca, junco ou cardo)</li>
@@ -207,8 +207,8 @@ Certifique-se de que os fósforos sejam à prova d'água. Guarde-os também em u
 Use este método ([Figura 7-6](#fig7-6)) somente em dias claros e ensolarados.
 A lente pode vir de binóculos, de uma câmera, de miras telescópicas ou de lupas.
 Incline a lente para concentrar os raios do sol sobre a isca.
-Mantenha a lente sobre o mesmo ponto até a isca começar a brasear.
-Sopre com suavidade ou abane a isca até virar chama e leve-a à fogueira montada.
+Mantenha a lente sobre o mesmo ponto até a isca começar a formar brasa.
+Sopre com suavidade ou abane a isca até virar chama e leve-a à fogueira já montada.
 
 <a name="fig7-6"></a>![Figura 7-6\. Método da lente](fig07-06.png)
 
@@ -216,7 +216,7 @@ Sopre com suavidade ou abane a isca até virar chama e leve-a à fogueira montad
 
 **Isqueiro de magnésio (metal match)**
 
-Coloque uma folha plana e seca sob a isca, com uma parte exposta. Apoie a ponta do bastão de metal sobre a folha seca, segurando o bastão com uma mão e uma faca com a outra. Raspe a faca contra o bastão para produzir faíscas. As faíscas atingirão a isca. Quando a isca começar a brasear, proceda como acima.
+Coloque uma folha plana e seca sob a isca, com uma parte exposta. Apoie a ponta do bastão (isqueiro de magnésio) sobre a folha seca, segurando o bastão com uma mão e uma faca com a outra. Raspe a faca contra o bastão para produzir faíscas. As faíscas atingirão a isca. Quando a isca começar a fumegar, proceda como acima.
 
 **Bateria**
 
@@ -257,7 +257,7 @@ O arado de fogo ([Figura 7-7](#fig7-7)) é um método de ignição por fricção
 A técnica de acender fogo com arco e broca ([Figura 7-8](#fig7-8)) é simples, mas exige muito esforço e persistência para produzir fogo.
  Você precisa dos seguintes itens para usar este método:
 
-* _Soquete._ O soquete é uma pedra ou um pedaço de madeira dura, fácil de segurar, com uma leve depressão em um dos lados. Use-o para manter a broca no lugar e aplicar pressão para baixo.
+* _Apoio (socket)._ O apoio é uma pedra ou um pedaço de madeira dura, fácil de segurar, com uma leve depressão em um dos lados. Use-o para manter a broca no lugar e aplicar pressão para baixo.
 * _Broca._ A broca deve ser uma vara reta de madeira dura curada, com cerca de 2 centímetros (3/4 de polegada) de diâmetro e 25 centímetros (10 polegadas) de comprimento. A ponta de cima é arredondada e a de baixo é romba (para produzir mais atrito).
 * _Tábua de fogo._ Embora qualquer tábua possa ser usada, é preferível uma tábua de madeira macia curada, com cerca de 2,5 centímetros (1 polegada) de espessura e 10 centímetros (4 polegadas) de largura. Faça uma depressão a cerca de 2 centímetros (3/4 de polegada) da borda, em um dos lados da tábua. No lado de baixo, faça um corte em V da borda da tábua até a depressão.
 * _Arco._ O arco é uma vara verde e flexível, com cerca de 2,5 centímetros (3/4 de polegada) de diâmetro, com uma corda de arco. O tipo de madeira não importa. A corda pode ser qualquer tipo de cordame. Amarre a corda de uma ponta do arco à outra, sem nenhuma folga.
@@ -266,11 +266,11 @@ A técnica de acender fogo com arco e broca ([Figura 7-8](#fig7-8)) é simples, 
 
 **Figura 7-8\. Arco e broca**
 
-Para usar o arco e broca, primeiro prepare a fogueira montada.
+Para usar o arco e broca, primeiro prepare a fogueira já montada.
 Depois coloque um punhado de isca sob o corte em V da tábua de fogo.
 Ponha um pé sobre a tábua de fogo.
 Passe a corda do arco em volta da broca e encaixe a broca na depressão já feita na tábua de fogo.
-Coloque o soquete, segurado em uma das mãos, no alto da broca para mantê-la em posição.
+Coloque o apoio (socket), segurado em uma das mãos, no alto da broca para mantê-la em posição.
 Pressione a broca para baixo e serre o arco para a frente e para trás para girar a broca ([Figura 7-8](#fig7-8)).
 Depois de estabelecer um movimento suave, aplique mais pressão para baixo e mova o arco mais rápido.
 Essa ação moerá pó preto quente dentro da isca, fazendo uma brasa pegar.

@@ -14,7 +14,7 @@ Temperaturas altas, chuvas fortes e umidade opressiva caracterizam as regiões e
 
 A chuva é forte, muitas vezes com trovões e relâmpagos. Uma chuva repentina bate no dossel das árvores, transformando filetes de água em torrentes furiosas e fazendo os rios subirem. Com a mesma rapidez, a chuva para. Podem ocorrer tempestades violentas, geralmente no fim dos meses de verão.
 
-Furacões, ciclones e tufões se formam sobre o mar e avançam terra adentro, causando maremotos e devastação no litoral. Ao escolher locais de acampamento, certifique-se de que estejam acima de qualquer possível alagamento. Os ventos predominantes variam entre o inverno e o verão. Na estação seca chove uma vez por dia e na monção chove continuamente. No Sudeste Asiático, os ventos do Oceano Índico trazem a monção, mas a região fica seca quando o vento sopra da massa terrestre da China.
+Furacões, ciclones e tufões se formam sobre o mar e avançam terra adentro, causando ondas de maré de tempestade e devastação no litoral. Ao escolher locais de acampamento, certifique-se de que estejam acima de qualquer possível alagamento. Os ventos predominantes variam entre o inverno e o verão. Na estação seca chove uma vez por dia e na monção chove continuamente. No Sudeste Asiático, os ventos do Oceano Índico trazem a monção, mas a região fica seca quando o vento sopra da massa terrestre da China.
 
 Nos trópicos, o dia e a noite têm a mesma duração. A escuridão cai depressa e o amanhecer é igualmente repentino.
 
@@ -54,7 +54,7 @@ As características das florestas sazonais semiperenes americanas e africanas co
 * O diâmetro das árvores é, em média, de 0,5 metro (2 pés).
 * As folhas caem durante uma seca sazonal.
 
-Com exceção das palmeiras sago, nipa e coco, crescem nessas áreas as mesmas plantas comestíveis das florestas tropicais úmidas.
+Com exceção x crescem nessas áreas as mesmas plantas comestíveis das florestas tropicais úmidas.
 
 Essas florestas são encontradas em partes da Colômbia e da Venezuela e na bacia amazônica, na América do Sul; em partes do sudeste litorâneo do Quênia, da Tanzânia e de Moçambique, na África; e no nordeste da Índia, em grande parte de Mianmar (Birmânia), na Tailândia, na Indochina, em Java e em partes de outras ilhas indonésias, na Ásia.
 
@@ -85,7 +85,7 @@ Há savanas em partes da Venezuela, do Brasil e das Guianas, na América do Sul.
 
 **PÂNTANOS DE ÁGUA SALGADA**
 
-Os pântanos de água salgada são comuns em áreas costeiras sujeitas a inundação pelas marés. Os mangues (mangrove) prosperam nesses pântanos e podem chegar a 12 metros (39 pés) de altura. Suas raízes emaranhadas são um obstáculo ao movimento. A visibilidade neste tipo de pântano é ruim, e o deslocamento é extremamente difícil. Às vezes, riachos que permitem o uso de uma jangada formam canais, mas em geral é preciso atravessar este pântano a pé.
+Os pântanos de água salgada são comuns em áreas costeiras sujeitas a inundação pelas marés. As árvores de mangue prosperam nesses pântanos e podem chegar a 12 metros (39 pés) de altura. Suas raízes emaranhadas são um obstáculo ao movimento. A visibilidade neste tipo de pântano é ruim, e o deslocamento é extremamente difícil. Às vezes, riachos que permitem o uso de uma jangada formam canais, mas em geral é preciso atravessar este pântano a pé.
 
 Há pântanos de água salgada na África Ocidental, em Madagascar, na Malásia, nas ilhas do Pacífico, na América Central e na América do Sul e na foz do rio Ganges, na Índia. Os pântanos nas fozes dos rios Orinoco e Amazonas e dos rios da Guiana consistem em lama e árvores que oferecem pouca sombra. As marés nos pântanos de água salgada podem variar até 12 metros (3 pés).
 
@@ -95,7 +95,7 @@ Evite totalmente este pântano, se puder. Se houver canais de água atravessando
 
 **PÂNTANOS DE ÁGUA DOCE**
 
-Os pântanos de água doce ocorrem em áreas baixas do interior. Suas características são massas de sub-bosque espinhoso, juncos, gramíneas e palmeiras baixas ocasionais, que reduzem a visibilidade e dificultam o deslocamento. Muitas vezes há ilhas pontilhando esses pântanos, permitindo que você saia da água. A fauna é abundante nesses pântanos.
+Os pântanos de água doce ocorrem em áreas baixas do interior. Suas características são massas de sub-bosque espinhoso, caniços, gramíneas e palmeiras baixas ocasionais, que reduzem a visibilidade e dificultam o deslocamento. Muitas vezes há ilhas pontilhando esses pântanos, permitindo que você saia da água. A fauna é abundante nesses pântanos.
 
 ### DESLOCAMENTO EM ÁREAS DE SELVA
 
@@ -105,7 +105,7 @@ Para se mover com facilidade, você precisa desenvolver o "olho de selva", ou se
 
 Mantenha-se alerta e avance devagar e com constância pela mata densa ou pela selva. Pare periodicamente para escutar e verificar a sua orientação. Use um facão para abrir caminho na vegetação densa, mas não corte sem necessidade, ou você se esgotará rapidamente. Se usar um facão, golpeie de baixo para cima ao cortar cipós, para reduzir o ruído, porque o som se propaga a longas distâncias na selva. Use uma vara para afastar a vegetação. Usar uma vara também ajudará a desalojar formigas que picam, aranhas ou cobras. **Não** agarre arbustos ou cipós ao subir encostas; eles podem ter espinhos irritantes ou pontiagudos.
 
-Muitos animais da selva e da mata seguem trilhas de caça. Essas trilhas serpenteiam e se cruzam, mas muitas vezes levam à água ou a clareiras. Use essas trilhas se elas levarem na direção em que você quer seguir.
+Muitos animais da selva e da mata seguem trilhas de animais. Essas trilhas serpenteiam e se cruzam, mas muitas vezes levam à água ou a clareiras. Use essas trilhas se elas levarem na direção em que você quer seguir.
 
 Em muitos países, linhas elétricas e telefônicas correm por quilômetros em áreas pouco habitadas. Normalmente, a faixa de servidão é desimpedida o bastante para facilitar o deslocamento. Ao seguir por essas linhas, tenha cuidado ao se aproximar de transformadores e estações repetidoras. Em território inimigo, eles podem estar vigiados.
 
@@ -124,7 +124,7 @@ Se você for vítima de um acidente aéreo, os itens mais importantes a levar do
 
 Abrigue-se da chuva tropical, do sol e dos insetos. Mosquitos transmissores da malária e outros insetos são perigos imediatos, portanto proteja-se contra picadas.
 
-Não saia da área da queda sem marcar cuidadosamente a sua rota. Use a bússola. Saiba qual direção você está tomando.
+Não saia da área da queda sem sinalizar cuidadosamente a sua rota (com marcas nas árvores ou outros sinais). Use a bússola. Saiba qual direção você está tomando.
 
 Nos trópicos, até o menor arranhão pode infeccionar perigosamente com rapidez. Trate prontamente qualquer ferimento, por menor que seja.
 
@@ -134,13 +134,13 @@ Embora a água seja abundante na maioria dos ambientes tropicais, você pode ter
 
 **ANIMAIS: SINAIS DE ÁGUA**
 
-Os animais muitas vezes podem levar você até a água. A maioria dos animais precisa de água regularmente. Animais que pastam, como os cervos, quase nunca estão longe da água e geralmente bebem ao amanhecer e ao entardecer. Trilhas de animais que convergem muitas vezes levam à água. Os carnívoros (comedores de carne) não são indicadores confiáveis de água. Eles obtêm umidade dos animais que comem e podem passar longos períodos sem água.
+Os animais muitas vezes podem levar você até a água. A maioria dos animais precisa de água regularmente. Animais que pastam, como os veados, quase nunca estão longe da água e geralmente bebem ao amanhecer e ao entardecer. Trilhas de animais que convergem muitas vezes levam à água. Os carnívoros (comedores de carne) não são indicadores confiáveis de água. Eles obtêm umidade dos animais que comem e podem passar longos períodos sem água.
 
 As aves também podem, às vezes, levar você até a água. As que comem grãos, como tentilhões e pombos, nunca estão longe da água. Elas bebem ao amanhecer e ao entardecer. Quando voam reto e baixo, estão indo para a água. Quando voltam da água, estão saciadas e voam de árvore em árvore, descansando com frequência. Não confie em aves aquáticas para levar você até a água. Elas voam longas distâncias sem parar. Gaviões, águias e outras aves de rapina obtêm líquidos das suas presas; você não pode usá-los como indicadores de água.
 
 Os insetos, especialmente as abelhas, podem ser bons indicadores de água. As abelhas raramente se afastam mais de 6 quilômetros (4 milhas) dos seus ninhos ou colmeias. Normalmente haverá uma fonte de água nesse raio. As formigas precisam de água. Uma coluna de formigas subindo por uma árvore está indo a um pequeno reservatório de água acumulada. Esses reservatórios existem até em áreas áridas. A maioria das moscas, especialmente a European mason fly, fica a menos de 100 metros (330 pés) da água. Essa mosca é facilmente reconhecível pelo corpo verde iridescente.
 
-Pegadas humanas geralmente levam a um poço, a um furo ou a uma cacimba. Arbustos ou pedras podem cobri-lo para reduzir a evaporação. Recoloque a cobertura após o uso.
+Pegadas humanas geralmente levam a um poço, a um poço perfurado ou a uma cacimba. Arbustos ou pedras podem cobri-lo para reduzir a evaporação. Recoloque a cobertura após o uso.
 
 **ÁGUA: DAS PLANTAS**
 
@@ -156,7 +156,7 @@ Na Austrália, a water tree, a desert oak e a bloodwood têm raízes perto da su
 
 **Palmeiras**
 
-As palmeiras buri, coco e nipa contêm todas um líquido açucarado muito bom de beber. Para obter o líquido, dobre para baixo uma haste florida de uma dessas palmeiras e corte a ponta. Se você cortar uma fatia fina da haste a cada 12 horas, o fluxo se renovará, tornando possível coletar até um litro por dia. Os brotos da palmeira nipa crescem a partir da base, de modo que você pode trabalhar ao nível do chão. Nas árvores adultas de outras espécies, talvez seja necessário subir nelas para alcançar uma haste florida. O leite do coco tem grande teor de água, mas pode conter um forte laxante nos frutos maduros. Beber demais desse leite pode fazer você perder mais líquido do que bebe.
+O buri (palmeira asiática, *Corypha*), o coqueiro e a nipa contêm todos um líquido açucarado muito bom de beber. Para obter o líquido, dobre para baixo uma haste florida de uma dessas palmeiras e corte a ponta. Se você cortar uma fatia fina da haste a cada 12 horas, o fluxo se renovará, tornando possível coletar até um litro por dia. Os brotos da palmeira nipa crescem a partir da base, de modo que você pode trabalhar ao nível do chão. Nas árvores adultas de outras espécies, talvez seja necessário subir nelas para alcançar uma haste florida. O leite do coco tem grande teor de água, mas pode conter um forte laxante nos frutos maduros. Beber demais desse leite pode fazer você perder mais líquido do que bebe.
 
 **ÁGUA: DA CONDENSAÇÃO**
 
