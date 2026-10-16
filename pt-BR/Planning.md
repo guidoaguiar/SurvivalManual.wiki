@@ -1,0 +1,11 @@
+<!-- translated-from: e10887a · status: machine -->
+
+> O planejamento de sobrevivência nada mais é do que perceber que algo poderia acontecer e colocar você em uma situação de sobrevivência e, com isso em mente, tomar medidas para aumentar suas chances de sobreviver.
+>
+> Preparação significa preparar você mesmo e seu kit de sobrevivência para as contingências previstas no seu plano. Prepare-se garantindo que suas vacinas e seu tratamento dentário estejam em dia. Amacie suas botas e verifique se elas têm boas solas e propriedades repelentes à água. Estude a área, o clima, o terreno e os métodos indígenas de obtenção de alimento e água. Você deve avaliar continuamente os dados, mesmo depois de feito o plano, para atualizá-lo conforme necessário e lhe dar a maior chance possível de sobrevivência. Outro exemplo de preparação é localizar as saídas de emergência de uma aeronave ao embarcar em um voo. **Pratique o que você planejou com os itens do seu kit de sobrevivência - conheça seu equipamento. Verificar garante que os itens funcionam e que você sabe usá-los.** Acenda uma fogueira na chuva para saber que, quando for crucial se aquecer, você consegue. Revise os itens médicos do seu kit e tenha instruções impressas sobre o uso deles, para que, mesmo em momentos de estresse, você não cometa erros que ameacem a vida.
+
+### IMPORTÂNCIA DO PLANEJAMENTO
+
+O planejamento prévio detalhado é essencial em possíveis situações de sobrevivência. Incluir considerações de sobrevivência no planejamento da missão aumentará suas chances de sobreviver caso ocorra uma emergência. Por exemplo, se o seu trabalho exige que você atue em uma área pequena e fechada que limita o que você pode carregar consigo, planeje onde colocar sua mochila ou seu equipamento de transporte de carga (LBE). **Coloque-a onde não o impeça de sair rapidamente da área, mas onde fique facilmente acessível.**
+
+Um aspecto importante do planejamento prévio é a medicina preventiva. Garantir que você não tenha problemas dentários e que suas vacinas estejam em dia ajudará a evitar problemas dentários ou de saúde. Alguns problemas dentários podem evoluir ao ponto de você não conseguir comer o suficiente para sobreviver. Deixar de manter as vacinas em dia pode significar que seu corpo não está imune a doenças prevalentes na região.
