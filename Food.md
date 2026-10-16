@@ -95,7 +95,7 @@ All species of birds are edible, although the flavor will vary considerably. The
 |Some sea birds|Sandbars or low sand islands|Spring and early summer in temperate and arctic regions|
 |Gulls, auks, murres and cormorants|Steep rocky coasts|Spring and early summer in temperate and arctic regions|
 
-**Figure 8-4\. Birds' Nesting Places**
+<a name="fig8-4"></a>**Figure 8-4\. Birds' Nesting Places**
 
 <a name="fig8-5"></a>![Figure 8-5\. Catching Birds in a Net](fig08-05.png)
 

@@ -145,7 +145,7 @@ A loss of feeling in your hands and feet is a sign of frostbite. If you have los
 |Keep injuried areas from refreezing.|Smoke.|
 | |Try to thaw out a deep frostbite injury if you are away from definitive medical care.|
 
-**Figure 15-2\. Frostbite Dos and Don'ts**
+<a name="fig15-2"></a>**Figure 15-2\. Frostbite Dos and Don'ts**
 
 **TRENCH FOOT AND IMMERSION FOOT**
 

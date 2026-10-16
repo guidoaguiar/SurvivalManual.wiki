@@ -27,7 +27,7 @@ Cover all areas of exposed skin, including face, hands, neck, and ears. Use camo
 |Arctic|Blotches|
 |Grass or open area|Slash|
 
-**Figure 21-1\. Camouflage Methods for Specific Areas**
+<a name="fig21-1"></a>**Figure 21-1\. Camouflage Methods for Specific Areas**
 
 **SHINE**
 

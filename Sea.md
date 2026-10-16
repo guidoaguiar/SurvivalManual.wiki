@@ -129,7 +129,7 @@ The greatest threat you face when submerged in cold water is death due to hypoth
 
 **Note:** Wearing an antiexposure suit may increase these times up to a maximum of 24 hours.
 
-**Figure 16-7\. Life Expectancy Times for Immersion in Water**
+<a name="fig16-7"></a>**Figure 16-7\. Life Expectancy Times for Immersion in Water**
 
 Your best protection against the effects of cold water is to get into the life raft, stay dry, and insulate your body from the cold surface of the bottom of the raft. If these actions are not possible, wearing an antiexposure suit will extend your life expectancy considerably. Remember, keep your head and neck out of the water and well insulated from the cold water's effects when the temperature is below 19 degrees C (66 degrees F). Wearing life preservers increases the predicted survival time as body position in the water increases the chance of survival.
 
