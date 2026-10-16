@@ -118,7 +118,7 @@ Se você tem um paraquedas e três postes e a situação tática permite, faça 
 É fácil e leva muito pouco tempo para fazer este tepee.
 Ele oferece proteção contra os elementos e pode servir como dispositivo de sinalização, ao realçar uma pequena quantidade de luz de uma fogueira ou vela. É grande o bastante para abrigar várias pessoas e seus equipamentos e para permitir dormir, cozinhar e guardar lenha.
 
-Você pode fazer este tepee ([Figura 5-4](#fig5-4)) usando partes do velame de um paraquedas principal ou reserva de pessoal, ou ele inteiro. Se usar um paraquedas padrão de pessoal, você precisa de três postes de 3,5 a 4,5 metros (12 a 15 pés) de comprimento e cerca de 5 centímetros (2 polegadas) de diâmetro.
+Você pode fazer este tepee ([Figura 5-4](#fig5-4)) usando partes do velame de um paraquedas individual (principal ou reserva), ou ele inteiro. Se usar um paraquedas padrão de pessoal, você precisa de três postes de 3,5 a 4,5 metros (12 a 15 pés) de comprimento e cerca de 5 centímetros (2 polegadas) de diâmetro.
 
 <a name="fig5-4"></a>![Figura 5-4\. Tepee de paraquedas com três postes](fig05-04.png)
 
@@ -192,7 +192,7 @@ Para fazer este abrigo, você deve:
 
 O tecido do paraquedas torna este abrigo resistente ao vento, e o abrigo é pequeno o bastante para ser aquecido com facilidade.
 Uma vela, usada com cuidado, pode manter a temperatura interna confortável.
-No entanto, este abrigo não é satisfatório quando está nevando, pois até uma nevasca leve o faz desabar.
+No entanto, este abrigo não é satisfatório quando está nevando, pois até uma nevada leve o faz desabar.
 
 **REDE DE PARAQUEDAS**
 
@@ -230,7 +230,7 @@ Amarre o topo das estacas de apoio para que as toras verdes e a terra fiquem no 
 Com só um pouco mais de esforço, você pode ter um varal de secagem.
 Corte alguns postes de 2 centímetros de diâmetro (3/4 de polegada de diâmetro), compridos o bastante para cobrir a distância entre o suporte horizontal do abrigo inclinado e o topo da parede refletora de fogo.
 Apoie uma ponta dos postes no suporte do abrigo inclinado e a outra no topo da parede refletora.
-Coloque e amarre gravetos menores atravessados sobre esses postes. Agora você tem um lugar para secar roupas, carne ou peixe.
+Coloque e amarre varas menores atravessadas sobre esses postes. Agora você tem um lugar para secar roupas, carne ou peixe.
 
 **CAMA DE PÂNTANO**
 
@@ -250,14 +250,14 @@ Para fazer uma cama de pântano, você deve:
 * Cobrir o topo da estrutura da cama com folhas largas ou capim para formar uma superfície macia para dormir.
 * Construir uma base para fogo colocando argila, silte ou lama em um canto da cama de pântano e deixando secar.
 
-Outro abrigo projetado para tirá-lo da água ou do solo molhado, mantendo-o acima deles, usa a mesma configuração retangular da cama de pântano. Basta colocar gravetos e galhos no sentido do comprimento, por dentro das árvores (ou dos postes), até haver material suficiente para elevar a superfície de dormir acima do nível da água.
+Outro abrigo projetado para tirá-lo da água ou do solo molhado, mantendo-o acima deles, usa a mesma configuração retangular da cama de pântano. Basta colocar varas e galhos no sentido do comprimento, por dentro das árvores (ou dos postes), até haver material suficiente para elevar a superfície de dormir acima do nível da água.
 
 **ABRIGOS NATURAIS**
 
 Não deixe de notar as formações naturais que oferecem abrigo. Exemplos são cavernas, fendas em rochas, moitas de arbustos, pequenas depressões, grandes pedras no lado de sotavento dos morros, árvores grandes com galhos baixos e árvores caídas com galhos grossos. No entanto, ao escolher uma formação natural:
 
 * Fique longe de terrenos baixos, como ravinas, vales estreitos ou leitos de riachos. As áreas baixas acumulam o ar frio e pesado à noite e, por isso, são mais frias do que o terreno elevado ao redor. O terreno baixo, denso e arbustivo também abriga mais insetos.
-* Procure cobras peçonhentas, carrapatos, ácaros, escorpiões e formigas que ferroam.
+* Verifique se há cobras peçonhentas, carrapatos, ácaros, escorpiões e formigas que ferroam.
 * Procure pedras soltas, galhos mortos, cocos ou outras coisas que cresçam naturalmente e possam cair sobre o seu abrigo.
 
 **CABANA DE DETRITOS**
@@ -273,8 +273,8 @@ Para fazer uma cabana de detritos, você deve:
 
 * Construí-la fazendo um tripé com duas estacas curtas e uma cumeeira comprida, ou apoiando uma das pontas de uma cumeeira comprida no alto de uma base firme.
 * Firmar a cumeeira (o poste que corre ao longo do abrigo) pelo método do tripé ou prendendo-a a uma árvore, mais ou menos na altura da cintura.
-* Apoiar gravetos grandes dos dois lados da cumeeira para criar um efeito de costelas em forma de cunha. Certifique-se de que as costelas sejam largas o bastante para acomodar o seu corpo e inclinadas o bastante para escoar a umidade.
-* Colocar gravetos mais finos e ramos, atravessados sobre as costelas. Eles formam um entrelaçado que impede que o material isolante (capim, agulhas de pinheiro, folhas) caia entre as costelas para a área de dormir.
+* Apoiar galhos grossos (varas grandes) dos dois lados da cumeeira para criar um efeito de costelas em forma de cunha. Certifique-se de que as costelas sejam largas o bastante para acomodar o seu corpo e inclinadas o bastante para escoar a umidade.
+* Colocar varetas finas e ramos, atravessados sobre as costelas. Eles formam um entrelaçado que impede que o material isolante (capim, agulhas de pinheiro, folhas) caia entre as costelas para a área de dormir.
 * Acrescentar sobre as costelas detritos leves, secos, se possível, e macios, até que o material isolante tenha pelo menos 1 metro (3 pés) de espessura; quanto mais espesso, melhor.
 * Colocar uma camada de 30 centímetros (1 pé) de material isolante dentro do abrigo.
 * Na entrada, empilhar material isolante que você possa puxar para si depois de estar dentro do abrigo, para fechar a entrada, ou construir uma porta.
@@ -282,7 +282,7 @@ Para fazer uma cabana de detritos, você deve:
 
 **ABRIGO NA NEVE EM COVA DE ÁRVORE**
 
-Se você está em uma área fria e coberta de neve onde crescem árvores perenes e tem uma ferramenta de cavar, pode fazer um abrigo em cova de árvore ([Figura 5-12](#fig5-12)).
+Se você está em uma área fria e coberta de neve onde crescem árvores sempre-verdes e tem uma ferramenta de cavar, pode fazer um abrigo em cova de árvore ([Figura 5-12](#fig5-12)).
 
 <a name="fig5-12"></a>![Figura 5-12\. Abrigo na neve em cova de árvore](fig05-12.png)
 
@@ -293,7 +293,7 @@ Para fazer este abrigo, você deve:
 * Encontrar uma árvore de galhos densos que ofereça cobertura superior.
 * Cavar a neve ao redor do tronco até atingir a profundidade e o diâmetro desejados, ou até chegar ao chão.
 * Compactar a neve ao redor da parte de cima e do interior do buraco para dar sustentação.
-* Encontrar e cortar outros ramos de árvores perenes. Colocá-los sobre a abertura da cova para lhe dar cobertura superior adicional. Colocar ramos de árvores perenes no fundo da cova para isolamento.
+* Encontrar e cortar outros ramos de sempre-verdes. Colocá-los sobre a abertura da cova para lhe dar cobertura superior adicional. Colocar ramos de sempre-verdes no fundo da cova para isolamento.
 
 Veja [Frio](Cold) para outros abrigos para o Ártico ou para tempo frio.
 
@@ -308,11 +308,11 @@ O abrigo de sombra na praia ([Figura 5-13](#fig5-13)) o protege do sol, do vento
 
 Para fazer este abrigo, você deve:
 
-* Encontrar e juntar madeira de deriva ou outro material natural para usar como vigas de apoio e como ferramenta de cavar.
+* Encontrar e juntar madeira trazida pelo mar ou outro material natural para usar como vigas de apoio e como ferramenta de cavar.
 * Escolher um local acima da marca de maré alta.
 * Raspar ou cavar uma vala no sentido norte-sul, para que receba o mínimo de luz solar. Faça a vala comprida e larga o bastante para você se deitar com conforto.
 * Amontoar terra em três lados da vala. Quanto mais alto o monte, mais espaço dentro do abrigo.
-* Colocar as vigas de apoio (madeira de deriva ou outro material natural) atravessadas sobre a vala, em cima do monte, para formar a estrutura de um telhado.
+* Colocar as vigas de apoio (madeira trazida pelo mar ou outro material natural) atravessadas sobre a vala, em cima do monte, para formar a estrutura de um telhado.
 * Ampliar a entrada do abrigo cavando mais areia na frente dela.
 * Usar materiais naturais, como capim ou folhas, para formar uma cama dentro do abrigo.
 
