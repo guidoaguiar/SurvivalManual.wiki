@@ -54,7 +54,7 @@ As características das florestas sazonais semiperenes americanas e africanas co
 * O diâmetro das árvores é, em média, de 0,5 metro (2 pés).
 * As folhas caem durante uma seca sazonal.
 
-Com exceção x crescem nessas áreas as mesmas plantas comestíveis das florestas tropicais úmidas.
+Com exceção das palmeiras sago e nipa e do coqueiro, crescem nessas áreas as mesmas plantas comestíveis das florestas tropicais úmidas.
 
 Essas florestas são encontradas em partes da Colômbia e da Venezuela e na bacia amazônica, na América do Sul; em partes do sudeste litorâneo do Quênia, da Tanzânia e de Moçambique, na África; e no nordeste da Índia, em grande parte de Mianmar (Birmânia), na Tailândia, na Indochina, em Java e em partes de outras ilhas indonésias, na Ásia.
 
