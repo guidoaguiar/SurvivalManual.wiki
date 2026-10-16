@@ -145,7 +145,7 @@ Para fazer o destilador, você deve:
 * Encha o saco de ar, virando a abertura para a brisa ou "recolhendo" ar para dentro do saco.
 * Encha o saco plástico de metade a três quartos com vegetação verde e folhosa. Remova todos os gravetos duros ou espinhos afiados que possam furar o saco.
 * Coloque uma pedra pequena ou item semelhante dentro do saco.
-* Feche o saco e amarrar a boca com firmeza o mais perto possível da ponta do saco, para manter o máximo de espaço de ar. Se você tiver um pedaço de tubo, um canudo pequeno ou um caniço oco, insira uma das pontas na boca do saco antes de amarrá-la com firmeza. Depois, amarre ou tampe o tubo para que o ar não escape. Esse tubo permitirá escoar a água condensada sem desamarrar o saco.
+* Feche o saco e amarre a boca com firmeza o mais perto possível da ponta do saco, para manter o máximo de espaço de ar. Se você tiver um pedaço de tubo, um canudo pequeno ou um caniço oco, insira uma das pontas na boca do saco antes de amarrá-la com firmeza. Depois, amarre ou tampe o tubo para que o ar não escape. Esse tubo permitirá escoar a água condensada sem desamarrar o saco.
 
 > **CUIDADO**
 > 
