@@ -182,7 +182,7 @@ Você pode abrir uma via aérea e mantê-la aberta seguindo estes passos:
 
 * _Passo 1._ Verifique se a vítima tem obstrução parcial ou completa da via aérea. Se ela consegue tossir ou falar, deixe que elimine a obstrução naturalmente. Fique por perto, tranquilize a vítima e esteja pronto para desobstruir a via aérea dela e fazer respiração boca a boca caso ela fique inconsciente. Se a via aérea dela estiver completamente obstruída, aplique compressões abdominais até a obstrução ser eliminada.
 * _Passo 2._ Com um dedo, varra rapidamente a boca da vítima para retirar quaisquer objetos estranhos, dentes quebrados, dentaduras e areia.
-* _Passo 3._ Usando o manobra de tração da mandíbula, segure os ângulos da mandíbula inferior da vítima e levante com as duas mãos, uma de cada lado, movendo a mandíbula para a frente. Para ter estabilidade, apoie os cotovelos na superfície em que a vítima está deitada. Se os lábios dela estiverem fechados, abra suavemente o lábio inferior com o polegar. 
+* _Passo 3._ Usando a manobra de tração da mandíbula, segure os ângulos da mandíbula inferior da vítima e levante com as duas mãos, uma de cada lado, movendo a mandíbula para a frente. Para ter estabilidade, apoie os cotovelos na superfície em que a vítima está deitada. Se os lábios dela estiverem fechados, abra suavemente o lábio inferior com o polegar. 
 
 <a name="fig4-1"></a>![Figura 4-1\. Manobra de Tração da Mandíbula](https://github.com/ligi/SurvivalManual/assets/1590519/26e212fb-23a1-48cf-b9c1-f4b66a57c01d) <!-- https://raw.githubusercontent.com/inferno986return/SurvivalManual-ebook/main/e-book/OEBPS/images/basic_medicine/fig04-01.png -->
 
