@@ -8,7 +8,7 @@
 
 ### ABRIGO PRIMÁRIO
 
-Seu abrigo primário em uma situação de sobrevivência será o que você veste. Isso vale quer você esteja em uma situação de calor, frio, tropical, desértica ou ártica. Para que suas roupas o protejam, elas precisam estar em bom estado e ser usadas corretamente. Recomendo muito comprar suas roupas em uma loja local de roupas de trabalho. Desde que descobri isso, a frequência com que preciso comprar roupas caiu drasticamente. Se você estiver em Berlim, recomendo muito a [Working Dress](https://www.working-dress.com/) (na Warschauer Street, 30), na Warschauer-Strasse: um homem realmente simpático e divertido que vende roupas de alta qualidade com humildade e que também faz ajustes e consertos. A única exceção real para mim são as camisetas, porque eu as ganho em conferências e outros eventos. Isso não só economiza tempo, como também reduz o desperdício. E elas não só são mais duráveis, como também são mais desvinculadas da moda. Assim, se eu precisar substituir uma peça, em geral posso pegar exatamente a mesma coisa e não preciso escolher algo novo. Dessa forma, também sei que vai servir bem e posso cuidar das coisas que são importantes para mim. Vou até um pouco além e tenho 5 pares da mesma calça, de modo que nem preciso pensar no que vestir ao acordar. Simplesmente pego o próximo par de calças limpo. Isso também facilita a lavagem e usa menos recursos cognitivos. Conhecer todos os bolsos o tempo todo também é uma grande vantagem, e a calça que uso tem até um bom ponto de fixação para o coldre da minha ferramenta multiuso (MultiTool). Assim, é mais fácil de trocar do que seria com um cinto. **Em uma situação de sobrevivência, roupas duráveis também são uma grande vantagem, pois talvez você não consiga comprar novas com facilidade.**
+Seu abrigo primário em uma situação de sobrevivência será o que você veste. Isso vale quer você esteja em uma situação de calor, frio, tropical, desértica ou ártica. Para que suas roupas o protejam, elas precisam estar em bom estado e ser usadas corretamente. Roupas de trabalho resistentes são uma boa escolha: duram mais que roupas da moda e são fáceis de consertar. Se você comprar várias peças iguais, sempre saberá o que serve e onde está cada coisa nos bolsos, e substituir uma peça gasta é simples. **Em uma situação de sobrevivência, roupas duráveis também são uma grande vantagem, pois talvez você não consiga comprar novas com facilidade.**
 
 ### ESCOLHA DO LOCAL DO ABRIGO
 
@@ -105,7 +105,7 @@ Para fazer a tenda, você deve:
 
 Se você precisar de um apoio central, use os mesmos métodos do abrigo inclinado com poncho.
 Outro apoio central é um cavalete em A, montado do lado de fora, mas sobre o centro da tenda ([Figura 5-3](#fig5-3)).
-Use dois bastões de 90 a 120 centímetros de comprimento (12 a 16 pés de comprimento), um deles com a ponta bifurcada, para formar o cavalete em A.
+Use dois bastões de 90 a 120 centímetros de comprimento (3 a 4 pés de comprimento), um deles com a ponta bifurcada, para formar o cavalete em A.
 Amarre o cordão do capuz ao cavalete em A para sustentar o centro da tenda.
 
 <a name="fig5-3"></a>![Figura 5-3\. Tenda de poncho com cavalete em A](fig05-03.png)

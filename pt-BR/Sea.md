@@ -306,7 +306,7 @@ Em regiões quentes, estripe e sangre os peixes imediatamente depois de capturá
 
 Nunca coma peixes que tenham brânquias pálidas e brilhantes, olhos afundados, pele e carne flácidas ou odor desagradável. Os peixes bons apresentam as características opostas. Os peixes marinhos têm cheiro de água salgada ou cheiro limpo de peixe. Não confunda enguias com cobras-marinhas, que têm corpo obviamente escamoso e cauda fortemente achatada, em forma de remo. Tanto as enguias quanto as cobras-marinhas são comestíveis, mas você deve manusear estas últimas com cuidado, por causa de suas picadas peçonhentas. O coração, o sangue, a parede intestinal e o fígado da maioria dos peixes são comestíveis. Cozinhe os intestinos. Também são comestíveis os peixes menores parcialmente digeridos que você possa encontrar no estômago de peixes grandes. Além disso, as tartarugas marinhas são comestíveis.
 
-A carne de tubarão é uma boa fonte de alimento, crua, seca ou cozida. A carne de tubarão estraga muito depressa, devido à alta concentração de ureia no sangue; por isso, sangre-a imediatamente e deixe-a de molho em várias trocas de água. As pessoas preferem algumas espécies de tubarão a outras. Considere todos comestíveis, exceto o tubarão-da-groenlândia, cuja carne contém grandes quantidades de vitamina A. Não coma o fígado, devido ao alto teor de vitamina A.
+A carne de tubarão é uma boa fonte de alimento, crua, seca ou cozida. A carne de tubarão estraga muito depressa, devido à alta concentração de ureia no sangue; por isso, sangre-a imediatamente e deixe-a de molho em várias trocas de água. As pessoas preferem algumas espécies de tubarão a outras. Considere todos comestíveis, exceto o tubarão-da-groenlândia, cuja carne crua é tóxica por causa do alto teor de óxido de trimetilamina (TMAO); comê-la causa sintomas semelhantes aos de uma embriaguez forte. Não coma o fígado, devido ao alto teor de vitamina A.
 
 **Auxílios de pesca**
 
@@ -512,7 +512,7 @@ Sobreviver no litoral certamente pode proporcionar maior abundância de suas nec
 
 **Coral**
 
-O coral, morto ou vivo, pode causar cortes dolorosos. Há centenas de perigos na água que podem causar ferimentos perfurantes profundos, sangramento intenso e perigo de infecção. Limpe bem todos os cortes de coral. Não use iodo para desinfetar cortes de coral. Alguns pólipos de coral se alimentam de iodo e podem crescer dentro da sua carne se você usar iodo.
+O coral, morto ou vivo, pode causar cortes dolorosos. Há centenas de espécies de coral e outros perigos do recife que podem causar ferimentos perfurantes profundos, sangramento intenso e perigo de infecção. Limpe bem todos os cortes de coral. Não use iodo para desinfetar cortes de coral. Alguns pólipos de coral se alimentam de iodo e podem crescer dentro da sua carne se você usar iodo.
 
 **Peixes venenosos**
 
@@ -554,7 +554,7 @@ Mexilhões, lapas, vôngoles (clams), caracóis-marinhos, polvos, lulas e lesmas
 
 **Vermes**
 
-Os vermes do litoral geralmente são comestíveis, mas é melhor usá-los como isca de pesca. Evite os poliquetos (bristle worms) que parecem lagartas peludas. Evite também os vermes tubícolas de tubos com bordas afiadas. Os vermes-flecha (arrow worms), também chamados de anfioxo (amphioxus), não são vermes verdadeiros. Você os encontra na areia. São excelentes frescos ou secos.
+Os vermes do litoral geralmente são comestíveis, mas é melhor usá-los como isca de pesca. Evite os poliquetos (bristle worms) que parecem lagartas peludas. Evite também os vermes tubícolas de tubos com bordas afiadas. Os anfioxos (lancelets; amphioxus) não são vermes verdadeiros. Você os encontra na areia. São excelentes frescos ou secos.
 
 **Caranguejos, lagostas e cracas**
 

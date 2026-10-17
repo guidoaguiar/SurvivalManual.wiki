@@ -6,7 +6,7 @@
 
 ### PRIMARY SHELTER
 
-Your primary shelter in a survival situation will be what you wear. This point is true regardless of whether you are in a hot, cold, tropical, desert, or arctic situation. For your clothes to protect you, they must be in a good condition and be worn properly. I highly recommend getting your clothes from a local work-wear shop. Since discovering this – the frequency I have had to buy clothes has dropped drastically. If you are ever in Berlin – I highly recommend [Working Dress](https://www.working-dress.com/) (at 30, Warschauer Street) in Warschauer-Strasse – a really friendly and fun man humbly selling high-quality clothes and he also alters/repairs them. The only real exception for me is t-shirts because I get them at conferences and other events. This not only saves time – this also reduces waste. And they are not only more durable – they are also more decoupled from fashion. So If I have to replace a piece – I can usually just get the very same thing and do not have to select something new. This way I also know it will fit well and can care for the things that are important to me. I even go a bit further and have 5 pairs of the same trousers, so I do not even have to think about what to wear after waking up. I just take the next clean pair of trousers. This also makes washing easier and uses less cognitive resources. Knowing all the pockets all the time is also a big plus and the one I wear even has a nice mount-point for my MultiTool holster. So it is easier to change than it would with a belt. **In a survival situation, durable clothes are also a real plus as you might not be able to easily buy new ones.**
+Your primary shelter in a survival situation will be what you wear. This point is true regardless of whether you are in a hot, cold, tropical, desert, or arctic situation. For your clothes to protect you, they must be in a good condition and be worn properly. Sturdy work clothes are a good choice: they last longer than fashion clothing and are easy to repair. If you buy several of the same item, you always know what fits and where everything is in your pockets, and replacing a worn piece is simple. **In a survival situation, durable clothes are also a real plus as you might not be able to easily buy new ones.**
 
 ### SHELTER SITE SELECTION
 
@@ -103,7 +103,7 @@ To make the tent, you should:
 
 If you need a center support, use the same methods as for the poncho lean-to.
 Another center support is an A-frame set outside but over the center of the tent ([Figure 5-3](#fig5-3)).
-Use two 90- to 120-centimeter-long (12- to 16-foot-long) sticks, one with a forked end, to form the A-frame.
+Use two 90- to 120-centimeter-long (3- to 4-foot-long) sticks, one with a forked end, to form the A-frame.
 Tie the hood's drawstring to the A-frame to support the center of the tent.
 
 <a name="fig5-3"></a>![Figure 5-3\. Poncho Tent With A-Frame](fig05-03.png)

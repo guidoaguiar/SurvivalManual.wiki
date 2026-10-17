@@ -150,7 +150,7 @@ Most of the rafts in the U.S. Army and Air Force inventories can satisfy the nee
 
 * Air-Check that all chambers are inflated and that all inflation valves are closed and equalization tube clamps (found on the 25-, 35-, and 46-man rafts) are clamped off when fully inflated.
 * Assistance-Assist others into the raft. Remove all puncture-producing items from pockets and move flotation devices to the rear of the body. Use proper boarding techniques; for example, the boarding loop on the seven-man raft and the boarding ramps on the 25-, 35-, and 46-man rafts.
-* Anchor-Ensure the sea anchor is properly deployed. It can be found 180 degreesaway from the equalization tube on the 25-, 35-, and 46-man rafts.
+* Anchor-Ensure the sea anchor is properly deployed. It can be found 180 degrees away from the equalization tube on the 25-, 35-, and 46-man rafts.
 * Accessory bag-Locate the accessory bag. It will be tethered to the raft between the smooth side of the CO<sub>2</sub> bottle and the closest boarding ramp.
 * Assessment-Assess the situation and keep a positive mental attitude.
 
@@ -258,7 +258,7 @@ At night, secure the tarpaulin like a sunshade, and turn up its edges to collect
 
 **Manual Reverse Osmosis Desalinator**
 
-Most rafts today are equipped with a manual reverse osmosis desalinator (MROD). The MROD is a very highly efficient water purifier designed to remove salt particles from seawater, thereby making seawater potable. The two most common models are the Survivor 35 and the Survivor 06, which make approximately 132 and 22 liters (35 and 6 gallons) of potable water in a 24-hour period if used continuously. Water procurement at sea is a 24-hour-a-day job. The MROD's life cycle is up to 189270 liters (50,000 gallons) of water. The MROD has a 10-year shelf life before it must be repacked by the manufacturer.
+Most rafts today are equipped with a manual reverse osmosis desalinator (MROD). The MROD is a very highly efficient water purifier designed to remove salt particles from seawater, thereby making seawater potable. The two most common models are the Survivor 35 and the Survivor 06, which make approximately 132 and 22 liters (35 and 6 gallons) of potable water in a 24-hour period if used continuously. Water procurement at sea is a 24-hour-a-day job. The MROD's life cycle is up to 189,270 liters (50,000 gallons) of water. The MROD has a 10-year shelf life before it must be repacked by the manufacturer.
 
 To operate the MROD, place both the intake (larger dual hose) and the potable water supply hose into the water. Begin a 2-second cycle of pumping the handle—one second up, one second down. A pressure indicator will protrude from the pump housing to show that the proper flow is being maintained. An orange band will be visible when the correct rhythm is maintained. Purge the antimicrobial packing agent from the filter medium for 2 minutes. Then begin to collect potable water.
 
@@ -304,7 +304,7 @@ In warm regions, gut and bleed fish immediately after catching them. Cut fish th
 
 Never eat fish that have pale, shiny gills, sunken eyes, flabby skin and flesh, or an unpleasant odor. Good fish show the opposite characteristics. Sea fish have a saltwater or clean fishy odor. Do not confuse eels with sea snakes that have an obviously scaly body and strongly compressed, paddle-shaped tail. Both eels and sea snakes are edible, but you must handle the latter with care because of their poisonous bites. The heart, blood, intestinal wall, and liver of most fish are edible. Cook the intestines. Also edible are the partly digested smaller fish that you may find in the stomachs of large fish. In addition, sea turtles are edible.
 
-Shark meat is a good source of food whether raw, dried, or cooked. Shark meat spoils very rapidly due to the high concentration of urea in the blood; therefore, bleed it immediately and soak it in several changes of water. People prefer some shark species over others. Consider them all edible except the Greenland shark, whose flesh contains high quantities of vitamin A. Do not eat the livers, due to high vitamin A content.
+Shark meat is a good source of food whether raw, dried, or cooked. Shark meat spoils very rapidly due to the high concentration of urea in the blood; therefore, bleed it immediately and soak it in several changes of water. People prefer some shark species over others. Consider them all edible except the Greenland shark, whose raw flesh is toxic because of its high content of trimethylamine oxide (TMAO); eating it causes symptoms like severe drunkenness. Do not eat the livers, due to high vitamin A content.
 
 **Fishing Aids**
 
@@ -418,7 +418,7 @@ When you are in a raft and see sharks:
 * Do not throw garbage overboard.
 * Do not let your arms, legs, or equipment hang in the water.
 * Keep quiet and do not move around.
-* Bury all dead as soon as possible. If there are many sharks in the area, conduct the burial at night.
+* Bury all dead at sea as soon as possible. If there are many sharks in the area, conduct the burial at night.
 
 When you are in a raft and a shark attack is imminent, hit the shark with anything you have, except your hands. You will do more damage to your hands than the shark. If you strike with an oar, be careful not to lose or break it.
 
@@ -450,7 +450,7 @@ You may be able to detect land by the pattern of the waves (refracted) as they a
 
 Once you have found land, you must get ashore safely. To raft ashore, you can usually use the one-man raft without danger. However, going ashore in a strong surf is dangerous. Take your time. Select your landing point carefully. Try not to land when the sun is low and straight in front of you. Try to land on the lee side of an island or on a point of land jutting out into the water. Keep your eyes open for gaps in the surf line, and head for them. Avoid coral reefs and rocky cliffs. There are no coral reefs near the mouths of freshwater streams. Avoid rip currents or strong tidal currents that may carry you far out to sea. Either signal ashore for help or sail around and look for a sloping beach where the surf is gentle.
 
-If you have to go through the surf to reach shore, take down the mast. Keep your clothes and shoes on to avoid severe cuts. Adjust and inflate your life vest. Trail the sea anchor over the stem using as much line as you have. Use the oars or paddles and constantly adjust the sea anchor to keep a strain on the anchor line. These actions will keep the raft pointed toward shore and prevent the sea from throwing the stern around and capsizing you. Use the oars or paddles to help ride in on the seaward side of a large wave.
+If you have to go through the surf to reach shore, take down the mast. Keep your clothes and shoes on to avoid severe cuts. Adjust and inflate your life vest. Trail the sea anchor over the stern using as much line as you have. Use the oars or paddles and constantly adjust the sea anchor to keep a strain on the anchor line. These actions will keep the raft pointed toward shore and prevent the sea from throwing the stern around and capsizing you. Use the oars or paddles to help ride in on the seaward side of a large wave.
 
 The surf may be irregular and velocity may vary, so modify your procedure as conditions demand. A good method of getting through the surf is to have half the men sit on one side of the raft, half on the other, facing away from each other. When a heavy sea bears down, half should row (pull) toward the sea until the crest passes; then the other half should row (pull) toward the shore until the next heavy sea comes along.
 
@@ -510,7 +510,7 @@ Surviving on the seashore certainly can provide a greater abundance of your basi
 
 **Coral**
 
-Coral, dead or alive, can inflict painful cuts. There are hundreds of water hazards that can cause deep puncture wounds, severe bleeding, and the danger of infection. Clean all coral cuts thoroughly. Do not use iodine to disinfect any coral cuts. Some coral polyps feed on iodine and may grow inside your flesh if you use iodine.
+Coral, dead or alive, can inflict painful cuts. There are hundreds of species of coral and other reef hazards that can cause deep puncture wounds, severe bleeding, and the danger of infection. Clean all coral cuts thoroughly. Do not use iodine to disinfect any coral cuts. Some coral polyps feed on iodine and may grow inside your flesh if you use iodine.
 
 **Poisonous Fish**
 
@@ -552,7 +552,7 @@ Mussels, limpets, clams, sea snails, octopuses, squids, and sea slugs are all ed
 
 **Worms**
 
-Coastal worms are generally edible, but it is better to use them for fish bait. Avoid bristle worms that look like fuzzy caterpillars. Also, avoid tubeworms that have sharp-edged tubes. Arrow worms, alias amphioxus, are not true worms. You find them in the sand. They are excellent either fresh or dried.
+Coastal worms are generally edible, but it is better to use them for fish bait. Avoid bristle worms that look like fuzzy caterpillars. Also, avoid tubeworms that have sharp-edged tubes. Lancelets (amphioxus) are not true worms. You find them in the sand. They are excellent either fresh or dried.
 
 **Crabs, Lobsters, and Barnacles**
 
