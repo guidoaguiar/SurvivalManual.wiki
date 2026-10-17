@@ -131,7 +131,7 @@ _Terebridae_ species
 These shells are found in both temperate and tropical waters. They are similar to cone shells but much thinner and longer. They poison in the same way as cone shells, but their venom is not as poisonous.
 ### FISH WITH TOXIC FLESH
 
-There are no simple rules to tell edible fish from those with poisonous flesh. [Figure 8-2](Food) shows the most common toxic fish. All of these fish contain various types of poisonous substances or toxins in their flesh and are dangerous to eat. They have the following common characteristics:
+There are no simple rules to tell edible fish from those with poisonous flesh. [Figure 8-2](Food#fig8-2) shows the most common toxic fish. All of these fish contain various types of poisonous substances or toxins in their flesh and are dangerous to eat. They have the following common characteristics:
 *  Most live in shallow water around reefs or lagoons.
 *  Many have boxy or round bodies with hard shell-like skins covered with bony plates or spines. They have small parrotlike mouths, small gills, and small or absent belly fins. Their names suggest their shape.
 

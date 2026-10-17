@@ -20,7 +20,7 @@ Cover all areas of exposed skin, including face, hands, neck, and ears. Use camo
 
 |Area|Method|
 |---|---|
-|Temperature deciduous forest|Blotches|
+|Temperate deciduous forest|Blotches|
 |Coniferous forest|Broad slash|
 |Jungle|Broad slash|
 |Desert|Slash|
@@ -95,11 +95,11 @@ Along with camouflage of your body, you need to camouflage your movement from vi
 * Brush out tracks: Use a tree branch to brush or pat out tracks in open ground. This is effective in concealing the number in the party, but leaves obvious signs in itself.
 * Use hard or stony ground: Using this type of terrain minimizes the signs you leave slowing the visual tracker.
 * Make abrupt direction changes: Using this technique combined with the use of hard or stony ground can be very effective in slowing the visual tracker as it will be much harder to detect the direction change.
-* Use well-used paths: Although the use of paths is not advisable, there may be times you can use them to your advantage. For example, if you have been in an area long enough to surveil the path to determine the traffic patterns, you could use the path prior to a farmer moving a heard of cows down the path, eliminating your sign.
+* Use well-used paths: Although the use of paths is not advisable, there may be times you can use them to your advantage. For example, if you have been in an area long enough to surveil the path to determine the traffic patterns, you could use the path prior to a farmer moving a herd of cows down the path, eliminating your sign.
 * Use foot coverings: They can assist in aging or virtually eliminating your signs. Examples include sandbags, rags, old socks, or commercial foot coverings made from imitation sheepskin (these seem to work the best).
 * Change footgear: Use this method in an area such as hard or stony ground. Vary the tread pattern.
 * Use custom footgear: Militaries generally have a standard issue footgear, although with the world economy, this is changing. If you know that the area you are working in has a standard issue footgear, you may want to acquire a pair or have that tread pattern put on your boots.
-* Walk backwards: This can be useful at times but there are pitfalls to avoid. Avoid turning your foot out. When you look over your left shoulder your left foot tends to turn outward and visa versa. Avoid dragging dirt backwards. Try to place your footfalls so that the toe indention is deeper than your heel indention to give the appearance of moving forward.
+* Walk backwards: This can be useful at times but there are pitfalls to avoid. Avoid turning your foot out. When you look over your left shoulder your left foot tends to turn outward and vice versa. Avoid dragging dirt backwards. Try to place your footfalls so that the toe indention is deeper than your heel indention to give the appearance of moving forward.
 * Confuse the start point: Whatever the point on the ground you start your evasion, try to confuse it by walking numerous cloverleaf patterns out of and back into it before you leave on your initial route (this can assist in delaying dog trackers also).
 * Use streams, lakes, waterways: This is a judgement call on your part. Ask yourself: Is the stream moving in the direction you need to go? Is it fast or slow moving water? Will it put you that much farther ahead of the trackers? (Note: You will leave more signs upon exiting the water.)
 * Crossing roads or paths with the traffic pattern: When crossing roads or paths try to cross with the direction of travel, not perpendicular, this will assist in your tracks blending into normal traffic patterns and making them harder to follow.

@@ -6,7 +6,7 @@
 
 O ambiente é a chave para os tipos de itens de que você vai precisar no seu kit de sobrevivência. A quantidade de equipamento que você coloca no kit depende de como você vai carregá-lo. Um kit carregado no corpo terá de ser menor do que um carregado em um veículo. Mantenha os itens mais importantes no corpo. Por exemplo, seu mapa e sua bússola (também na forma de [apps](Apps) no celular) devem estar sempre com você, assim como um isqueiro e uma [ferramenta multiuso](MultiTool). 
 
-Ao montar seu kit de sobrevivência, escolha itens multiuso, compactos, leves, duráveis e, acima de tudo, funcionais. Um item não é bom se tem ótima aparência, mas não faz aquilo para que foi projetado. Os itens devem se complementar de camada em camada. Um espelho de sinalização no bolso pode ter como reserva sinalizadores em formato de caneta no seu LBE e um painel de sinalização na mochila. Um isqueiro no bolso pode ser reforçado por uma barra de magnésio no seu LBE - **LBE é o equipamento de transporte de carga (load bearing equipment); ignore esta sigla se você não for militar ou veterano**. Além disso, isca seca na mochila.
+Ao montar seu kit de sobrevivência, escolha itens multiuso, compactos, leves, duráveis e, acima de tudo, funcionais. Um item não é bom se tem ótima aparência, mas não faz aquilo para que foi projetado. Os itens devem se complementar de camada em camada. Um espelho de sinalização no bolso pode ter como reserva sinalizadores em formato de caneta no seu LBE e um painel de sinalização na mochila. Um isqueiro no bolso pode ser reforçado por uma barra de magnésio no seu LBE - **LBE é o equipamento de transporte de carga (load bearing equipment); ignore esta sigla se você não for militar ou veterano**. Além disso, leve isca seca na mochila.
 
 Seu kit de sobrevivência não precisa ser elaborado. Você só precisa de itens funcionais que atendam às suas necessidades e de um estojo para guardá-los. Por exemplo, você pode usar uma caixa de curativos, uma saboneteira, uma lata de tabaco, um estojo de primeiros socorros ou outro recipiente adequado. Esse recipiente deve ser:
 
@@ -38,7 +38,7 @@ Cada categoria deve conter itens que permitam atender às suas necessidades bás
 
 ## Água
 
-* Filtro de água como o [LifeStraw](LifeStraw) 
+* Filtro de água como o LifeStraw 
 * Preservativos sem lubrificante para transportar água
 * Água sanitária
 * Gotas de iodopovidona

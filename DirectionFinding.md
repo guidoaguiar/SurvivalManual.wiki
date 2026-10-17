@@ -58,13 +58,13 @@
 
 18-12\. Cassiopeia or the Lazy W has five stars that form a shape like a "W." One side of the "W" appears flattened or "lazy." The North Star can be found by bisecting the angle formed on the lazy side. Extend this line about five times the distance between the bottom of the "W" and the top. The North Star is located between Cassiopeia and the Ursa Major (Big Dipper).
 
-18-13\. After locating the North Star, locate the North Pole or true north by drawing an imaginary line directly to the earth.
+18-13\. After locating the North Star, find true north by imagining a straight line dropped from the star to the horizon. The point where it meets the horizon is due north.
 
 **THE SOUTHERN SKY**
 
 18-14a\. Because there is no single star bright enough to be easily recognized near the south celestial pole, you can use a constellation known as the Southern Cross. You can use it as a signpost to the South ([Figure 18-4](#fig18-4)). The Southern Cross or Crux has five stars. Its four brightest stars form a cross. The two stars that make up the Cross's long axis are used as a guideline. To determine south, imagine a distance four-and-one-half to five times the distance between these stars and the horizon. The pointer stars to the left of the Southern Cross serve two purposes. First, they provide an additional cue toward south by imagining a line from the stars toward the ground. Second, the pointer stars help accurately identify the true Southern Cross from the False Cross. The intersection of the Southern Cross and the two pointer stars is very dark and devoid of stars. This area is called the coal sac. Look down to the horizon from this imaginary point and select a landmark to steer by. In a static survival situation, you can fix this location in daylight if you drive stakes in the ground at night to point the way.
 
-<a name="fig18-4"></a>![Figure 18-4\. Southern Cross](fig18-04.png)
+<a name="fig18-4"></a>![Figure 18-4a\. Southern Cross](fig18-04.png)
 
 **Figure 18-4a\. Southern Cross**
 

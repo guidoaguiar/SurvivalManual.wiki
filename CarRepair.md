@@ -26,7 +26,7 @@ Start with the red (positive) jumper cable. Attach one end to the positive termi
 Attach the other end of the red cable to the positive terminal of the working battery.
 Now, take the black (negative) jumper cable and attach one end to the negative terminal of the working battery.
 Attach the remaining end of the black cable to an unpainted metal surface under the hood of the dead car. This can be a bolt or bracket. Do not attach it to the negative terminal of the dead battery, as this can create a spark.
-Step 4: Start the Working Vehicle
+### Step 4: Start the Working Vehicle
 
 Start the vehicle with the good battery and let it run for a few minutes. This will help charge the dead battery in the other car.
 

@@ -87,7 +87,7 @@ Há savanas em partes da Venezuela, do Brasil e das Guianas, na América do Sul.
 
 Os pântanos de água salgada são comuns em áreas costeiras sujeitas a inundação pelas marés. As árvores de mangue prosperam nesses pântanos e podem chegar a 12 metros (39 pés) de altura. Suas raízes emaranhadas são um obstáculo ao movimento. A visibilidade neste tipo de pântano é ruim, e o deslocamento é extremamente difícil. Às vezes, riachos que permitem o uso de uma jangada formam canais, mas em geral é preciso atravessar este pântano a pé.
 
-Há pântanos de água salgada na África Ocidental, em Madagascar, na Malásia, nas ilhas do Pacífico, na América Central e na América do Sul e na foz do rio Ganges, na Índia. Os pântanos nas fozes dos rios Orinoco e Amazonas e dos rios da Guiana consistem em lama e árvores que oferecem pouca sombra. As marés nos pântanos de água salgada podem variar até 12 metros (3 pés).
+Há pântanos de água salgada na África Ocidental, em Madagascar, na Malásia, nas ilhas do Pacífico, na América Central e na América do Sul e na foz do rio Ganges, na Índia. Os pântanos nas fozes dos rios Orinoco e Amazonas e dos rios da Guiana consistem em lama e árvores que oferecem pouca sombra. As marés nos pântanos de água salgada podem variar até 12 metros (40 pés).
 
 Tudo em um pântano de água salgada pode parecer hostil a você, de sanguessugas e insetos a crocodilos e jacarés (caimans). Evite os animais perigosos deste pântano.
 

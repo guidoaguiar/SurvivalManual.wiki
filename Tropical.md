@@ -54,7 +54,7 @@ The characteristics of the American and African semievergreen seasonal forests c
 
 Except for the sago, nipa, and coconut palms, the same edible plants grow in these areas as in the tropical rain forests.
 
-You find these forests in portions of Columbia and Venezuela and the Amazon basin in South America; in portions of southeast coastal Kenya, Tanzania, and Mozambique in Africa; in Northeastern India, much of Burma, Thailand, Indochina, Java, and parts of other Indonesian islands in Asia.
+You find these forests in portions of Colombia and Venezuela and the Amazon basin in South America; in portions of southeast coastal Kenya, Tanzania, and Mozambique in Africa; in Northeastern India, much of Burma, Thailand, Indochina, Java, and parts of other Indonesian islands in Asia.
 
 **TROPICAL SCRUB AND THORN FORESTS**
 
@@ -85,7 +85,7 @@ You find savannas in parts of Venezuela, Brazil, and the Guianas in South Americ
 
 Saltwater swamps are common in coastal areas subject to tidal flooding. Mangrove trees thrive in these swamps. Mangrove trees can reach heights of 12 meters (39 feet). Their tangled roots are an obstacle to movement. Visibility in this type of swamp is poor, and movement is extremely difficult. Sometimes, streams that you can raft form channels, but you usually must travel on foot through this swamp.
 
-You find saltwater swamps in West Africa, Madagascar, Malaysia, the Pacific islands, Central and South America, and at the mouth of the Ganges River in India. The swamps at the mouths of the Orinoco and Amazon rivers and rivers of Guyana consist of mud and trees that offer little shade. Tides in saltwater swamps can vary as much as 12 meters (3 feet).
+You find saltwater swamps in West Africa, Madagascar, Malaysia, the Pacific islands, Central and South America, and at the mouth of the Ganges River in India. The swamps at the mouths of the Orinoco and Amazon rivers and rivers of Guyana consist of mud and trees that offer little shade. Tides in saltwater swamps can vary as much as 12 meters (40 feet).
 
 Everything in a saltwater swamp may appear hostile to you, from leeches and insects to crocodiles and caimans. Avoid the dangerous animals in this swamp.
 

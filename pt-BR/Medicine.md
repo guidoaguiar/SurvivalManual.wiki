@@ -66,7 +66,7 @@ Você também pode usar a frequência do pulso e da respiração para estimar a 
 * Com uma perda de 0,75 a 1,5 litro, o pulso ficará em 100 a 120 batimentos por minuto e a respiração em 20 a 30 respirações por minuto.
 * Com uma perda de 1,5 a 2 litros, o pulso ficará em 120 a 140 batimentos por minuto e a respiração em 30 a 40 respirações por minuto. Sinais vitais acima dessas frequências exigem cuidados avançados.
 
-Certifique-se de que a água que você bebe não contenha contaminantes nocivos. O ideal é levar [um LifeStraw](LifeStraw) como parte do [seu kit](Kits) para filtrar a água. Leia mais sobre isso no [capítulo sobre água](Water).
+Certifique-se de que a água que você bebe não contenha contaminantes nocivos. O ideal é levar um LifeStraw como parte do [seu kit](Kits) para filtrar a água. Leia mais sobre isso no [capítulo sobre água](Water).
 
 **ALIMENTO**
 

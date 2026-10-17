@@ -213,7 +213,7 @@ When possible, purify all water you get from vegetation or from the ground by bo
 
 Purify water by the following methods:
 
-* If you are lucky you packed a filter like [the LifeStraw](LifeStraw) as part of [your Kit](Kits)
+* If you are lucky you packed a filter like the LifeStraw as part of [your Kit](Kits)
 * Use water purification tablets. (Follow the directions provided.)
 * Place 5 drops of 2 percent tincture of iodine in a 1-liter (1-quart) canteen full of clear water. If the canteen is full of cloudy or cold water, use 10 drops. (Let the canteen of water stand for 30 minutes before drinking.)
 * Use 8 drops of 10 percent povidone-iodine (the common antiseptic strength) per 1 liter (1 quart) of clear water. If the water is cloudy, use 16 drops. Let stand for 30 minutes, or 60 minutes if the water is cold.

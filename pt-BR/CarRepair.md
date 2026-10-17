@@ -28,7 +28,7 @@ Comece pelo cabo vermelho (positivo). Conecte uma ponta ao terminal positivo da 
 Conecte a outra ponta do cabo vermelho ao terminal positivo da bateria que funciona.
 Agora, pegue o cabo preto (negativo) e conecte uma ponta ao terminal negativo da bateria que funciona.
 Conecte a ponta restante do cabo preto a uma superfície metálica sem pintura sob o capô do carro com a bateria descarregada. Pode ser um parafuso ou um suporte. Não a conecte ao terminal negativo da bateria descarregada, pois isso pode gerar uma faísca.
-Passo 4: Ligue o veículo que funciona
+### Passo 4: Ligue o veículo que funciona
 
 Ligue o veículo com a bateria boa e deixe-o funcionando por alguns minutos. Isso ajudará a carregar a bateria descarregada do outro carro.
 

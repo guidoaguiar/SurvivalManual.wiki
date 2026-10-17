@@ -90,9 +90,9 @@ You can broadcast a Morse signal farther than you can project your voice, and li
 
 The famous SOS distress signal is ubiquitous, and indicates that you need to be rescued: dot dot dot, dash, dash, dash, dot dot dot (**• • • — — — • • •**). But beyond this knowledge, Morse code could be useful for exchanging further information about your situation. For instance, if you are trapped in a cave: what do you need first? Are there people in your group that need special assistance?
 
-This exchange could be achieved using a Morse signal generator app, like the libre [Morse]  (https://github.com/Crazy-Marvin/Morse). Morse allows you to type your message (English is the International Morse tradition, but broken English works fine, as well) and the app will play the corresponding sound using the flashlight, screen, or loudspeaker of the phone.
+This exchange could be achieved using a Morse signal generator app, like the libre [Morse](https://github.com/Crazy-Marvin/Morse). Morse allows you to type your message (English is the International Morse tradition, but broken English works fine, as well) and the app will play the corresponding sound using the flashlight, screen, or loudspeaker of the phone.
 
-[Trailsense](https://f-droid.org/en/packages/com.kylecorry.trail_sense/) has the limited Morse ability to flash an SOS signal with the flashlight or the whistle (Although in my {ElonSatoshi} experience the whistle goes BEEEEEP BEEEEEP BEEEEEP instead of BEEP BEEP BEEP BEEEEEP BEEEEEP BEEEEEP BEEP BEEP BEEP)
+[Trailsense](https://f-droid.org/en/packages/com.kylecorry.trail_sense/) has the limited Morse ability to flash an SOS signal with the flashlight or the whistle (Although in my experience the whistle goes BEEEEEP BEEEEEP BEEEEEP instead of BEEP BEEP BEEP BEEEEEP BEEEEEP BEEEEEP BEEP BEEP BEEP)
 
 ### Music
 

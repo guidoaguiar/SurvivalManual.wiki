@@ -133,7 +133,7 @@ Espécies de _Terebridae_
 Essas conchas são encontradas tanto em águas temperadas quanto tropicais. São semelhantes às conchas-cone, mas muito mais finas e compridas. Envenenam da mesma forma que as conchas-cone, mas seu veneno é menos tóxico.
 ### PEIXES COM CARNE TÓXICA
 
-Não existem regras simples para distinguir peixes comestíveis daqueles com carne venenosa. A [Figura 8-2](Food) mostra os peixes tóxicos mais comuns. Todos esses peixes contêm vários tipos de substâncias venenosas ou toxinas na carne e é perigoso comê-los. Eles têm as seguintes características em comum:
+Não existem regras simples para distinguir peixes comestíveis daqueles com carne venenosa. A [Figura 8-2](Food#fig8-2) mostra os peixes tóxicos mais comuns. Todos esses peixes contêm vários tipos de substâncias venenosas ou toxinas na carne e é perigoso comê-los. Eles têm as seguintes características em comum:
 *  A maioria vive em águas rasas ao redor de recifes ou lagoas.
 *  Muitos têm corpo em forma de caixa ou arredondado, com pele dura, semelhante a uma casca, coberta de placas ósseas ou espinhos. Têm boca pequena, parecida com bico de papagaio, brânquias pequenas e nadadeiras ventrais pequenas ou ausentes. Seus nomes sugerem seu formato.
 

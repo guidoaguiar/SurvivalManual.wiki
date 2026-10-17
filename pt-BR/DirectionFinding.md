@@ -60,13 +60,13 @@
 
 18-12\. Cassiopeia, o "W preguiçoso", tem cinco estrelas que formam uma figura semelhante a um "W". Um lado do "W" parece achatado ou "preguiçoso". A Estrela do Norte pode ser encontrada dividindo ao meio o ângulo formado no lado preguiçoso. Prolongue essa linha por cerca de cinco vezes a distância entre a base do "W" e o topo. A Estrela do Norte fica entre Cassiopeia e a Ursa Maior (Grande Carro).
 
-18-13\. Depois de localizar a Estrela do Norte, localize o Polo Norte ou o norte verdadeiro traçando uma linha imaginária diretamente até a Terra.
+18-13\. Depois de localizar a Estrela do Norte, encontre o norte verdadeiro imaginando uma linha reta que desce da estrela até o horizonte. O ponto em que ela toca o horizonte é o norte.
 
 **O CÉU DO SUL**
 
 18-14a\. Como não há uma única estrela brilhante o bastante para ser facilmente reconhecida perto do polo celeste sul, você pode usar uma constelação conhecida como Cruzeiro do Sul. Você pode usá-la como uma placa de sinalização para o Sul ([Figura 18-4](#fig18-4)). O Cruzeiro do Sul, ou Crux, tem cinco estrelas. Suas quatro estrelas mais brilhantes formam uma cruz. As duas estrelas que compõem o eixo maior da Cruz são usadas como guia. Para determinar o sul, imagine uma distância de quatro vezes e meia a cinco vezes a distância entre essas estrelas e o horizonte. As estrelas indicadoras à esquerda do Cruzeiro do Sul têm duas finalidades. Primeiro, fornecem uma indicação adicional para o sul, imaginando-se uma linha das estrelas em direção ao chão. Segundo, as estrelas indicadoras ajudam a identificar com exatidão o verdadeiro Cruzeiro do Sul, distinguindo-o da Falsa Cruz. A interseção do Cruzeiro do Sul com as duas estrelas indicadoras é muito escura e desprovida de estrelas. Essa área é chamada de Saco de Carvão. Olhe para baixo, em direção ao horizonte, a partir desse ponto imaginário e escolha um ponto de referência para se guiar. Em uma situação de sobrevivência estática, você pode fixar esse local durante o dia se cravar estacas no chão à noite para indicar o caminho.
 
-<a name="fig18-4"></a>![Figura 18-4\. Cruzeiro do Sul](fig18-04.png)
+<a name="fig18-4"></a>![Figura 18-4a\. Cruzeiro do Sul](fig18-04.png)
 
 **Figura 18-4a\. Cruzeiro do Sul**
 

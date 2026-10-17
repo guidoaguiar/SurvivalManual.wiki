@@ -90,9 +90,9 @@ Você consegue transmitir um sinal Morse a uma distância maior do que a que sua
 
 O famoso sinal de socorro SOS é onipresente e indica que você precisa ser resgatado: ponto ponto ponto, traço, traço, traço, ponto ponto ponto (**• • • — — — • • •**). Mas, além desse conhecimento, o código Morse pode ser útil para trocar mais informações sobre a sua situação. Por exemplo, se você estiver preso numa caverna: do que você precisa primeiro? Há pessoas no seu grupo que precisam de assistência especial?
 
-Essa troca pode ser feita com um aplicativo gerador de sinal Morse, como o [Morse]  (https://github.com/Crazy-Marvin/Morse), que é livre. O Morse permite digitar sua mensagem (o inglês é a tradição do Morse internacional, mas um inglês estropiado também funciona) e o aplicativo reproduzirá o som correspondente usando a lanterna, a tela ou o alto-falante do celular.
+Essa troca pode ser feita com um aplicativo gerador de sinal Morse, como o [Morse](https://github.com/Crazy-Marvin/Morse), que é livre. O Morse permite digitar sua mensagem (o inglês é a tradição do Morse internacional, mas um inglês estropiado também funciona) e o aplicativo reproduzirá o som correspondente usando a lanterna, a tela ou o alto-falante do celular.
 
-O [Trailsense](https://f-droid.org/en/packages/com.kylecorry.trail_sense/) tem uma capacidade limitada de Morse: piscar um sinal SOS com a lanterna ou o apito (embora, na minha {ElonSatoshi} experiência, o apito faça BIIIIIP BIIIIIP BIIIIIP em vez de BIP BIP BIP BIIIIIP BIIIIIP BIIIIIP BIP BIP BIP)
+O [Trailsense](https://f-droid.org/en/packages/com.kylecorry.trail_sense/) tem uma capacidade limitada de Morse: piscar um sinal SOS com a lanterna ou o apito (embora, na minha experiência, o apito faça BIIIIIP BIIIIIP BIIIIIP em vez de BIP BIP BIP BIIIIIP BIIIIIP BIIIIIP BIP BIP BIP)
 
 ### Música
 

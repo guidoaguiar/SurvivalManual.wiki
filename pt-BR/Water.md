@@ -215,7 +215,7 @@ Quando possível, purifique toda a água obtida de vegetação ou do solo ferven
 
 Purifique a água pelos seguintes métodos:
 
-* Com sorte, você levou um filtro como [o LifeStraw](LifeStraw) no [seu kit](Kits)
+* Com sorte, você levou um filtro como o LifeStraw no [seu kit](Kits)
 * Use pastilhas de purificação de água. (Siga as instruções fornecidas.)
 * Coloque 5 gotas de tintura de iodo a 2 por cento em um cantil de 1 litro cheio de água límpida. Se o cantil estiver cheio de água turva ou fria, use 10 gotas. (Deixe o cantil com a água em repouso por 30 minutos antes de beber.)
 * Use 8 gotas de iodopovidona (PVP-I) a 10 por cento (a concentração comum do antisséptico) por litro de água límpida. Se a água estiver turva, use 16 gotas. Deixe em repouso por 30 minutos, ou 60 minutos se a água estiver fria.
