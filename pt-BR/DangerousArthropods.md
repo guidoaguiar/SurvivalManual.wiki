@@ -22,7 +22,7 @@ Ordem _Scorpionidae_
 ![](image233.jpg)
 
 **Aranha-marrom ou aranha-reclusa-marrom**  
-_Laxosceles reclusa_  
+_Loxosceles reclusa_  
 
 **Descrição:** Marrom a preta, com um "violino" evidente na parte de trás da cabeça e do tórax. Corpo robusto com pernas longas e finas de 2,5 a 4 centímetros (1 a 1 1/2 polegada) de comprimento.
 
@@ -68,7 +68,7 @@ Espécies de _Latrodectus_
 
 **Distribuição:** Espécies variadas no mundo todo. Viúva-negra nos Estados Unidos, viúva-vermelha no Oriente Médio e viúva-marrom na Austrália.
 
-**OBSERVAÇÃO:** As fêmeas são o sexo peçonhento. A viúva-vermelha do Oriente Médio é a única aranha conhecida por ser mortal para o ser humano.
+**OBSERVAÇÃO:** As fêmeas são o sexo peçonhento. As picadas de viúvas são muito dolorosas e podem ser perigosas, principalmente para crianças, idosos e doentes, mas as mortes são raras.
 ** *
 
 ![](image237.jpg)

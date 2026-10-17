@@ -124,55 +124,55 @@ Seria possível escrever uma enciclopédia inteira de plantas silvestres comest�
 
 ## Zona Temperada
 
-* Amaranto (_Amaranths retroflex_ e outras espécies)
-* Arrowroot (_Sagittarius_ species)
-* Aspargo (_Asparagus officials_)
-* Faia (fruto: beechnut) (_Fags_ species)
-* Amora-preta (_Rubes_ species)
-* Mirtilo (_Vaccinium_ species)
+* Amaranto (_Amaranthus retroflexus_ e outras espécies)
+* Arrowroot (espécies de _Sagittaria_)
+* Aspargo (_Asparagus officinalis_)
+* Faia (fruto: beechnut) (espécies de _Fagus_)
+* Amora-preta (espécies de _Rubus_)
+* Mirtilo (espécies de _Vaccinium_)
 * Bardana (_Arctium_ _lappa_)
-* Taboa (cattails) (_Typha_ species)
-* Castanheiro (chestnut) (_Castanea_ species)
+* Taboa (cattails) (espécies de _Typha_)
+* Castanheiro (chestnut) (espécies de _Castanea_)
 * Chicória (_Cichorium intybus_)
 * Chufa (_Cyperus esculentus_)
 * Dente-de-leão (_Taraxacum officinale_)
 * Hemerocale (daylily) (_Hemerocallis fulva)_
-* Urtiga (_Urtica_ species)
-* Carvalhos (_Quercus_ species)
+* Urtiga (espécies de _Urtica_)
+* Carvalhos (espécies de _Quercus_)
 * Caqui-americano (persimmon) (_Diospyros virginiana_)
-* Tanchagem (plantain) (_Plantago_ species)
+* Tanchagem (plantain) (espécies de _Plantago_)
 * Fitolaca (pokeweed) (_Phytolacca americana_)
-* Figueira-da-índia (prickly pear cactus) (_Opuntia_ species)
+* Figueira-da-índia (prickly pear cactus) (espécies de _Opuntia_)
 * Beldroega (_Portulaca oleracea_)
 * Sassafrás (_Sassafras albidum_)
 * Azeda-de-ovelha (sheep sorrel) (_Rumex acetosella_)
-* Morangos (_Fragaria_ species)
-* Cardo (_Cirsium_ species)
+* Morangos (espécies de _Fragaria_)
+* Cardo (espécies de _Cirsium_)
 * Ninfeia e lótus (_Nuphar, Nelumbo_ e outras espécies)
-* Cebola e alho silvestres (_Allium_ species)
-* Rosa silvestre (_Rosa_ species)
-* Trevo-azedo (wood sorrel) (_Oxalis_ species)
+* Cebola e alho silvestres (espécies de _Allium_)
+* Rosa silvestre (espécies de _Rosa_)
+* Trevo-azedo (wood sorrel) (espécies de _Oxalis_)
 
 ## Zona Tropical
 
 * Bambu (_Bambusa_ e outras espécies)
-* Bananas (_Musa_ species)
+* Bananas (espécies de _Musa_)
 * Fruta-pão (_Artocarpus incisa_)
-* Castanha-de-caju (_Anacardium occidental_)
-* Coco (_Cocoa nucifera)_
+* Castanha-de-caju (_Anacardium occidentale_)
+* Coco (_Cocos nucifera_)
 * Manga (_Mangifera indica_)
 * Palmeiras (várias espécies)
-* Mamão (_Carica_ species)
+* Mamão (espécies de _Carica_)
 * Cana-de-açúcar (_Saccharum officinarum_)
-* Taro (_Colocasia_ species)
+* Taro (espécies de _Colocasia_)
 
 ## Zona Desértica
 
 * Acácia (_Acacia farnesiana_)
-* Agave (_Agave_ species)
+* Agave (espécies de _Agave_)
 * Cacto (várias espécies)
 * Tamareira (_Phoenix dactylifera_)
-* Amaranto-do-deserto (desert amaranth) (_Amaranths palmer_)
+* Amaranto-do-deserto (desert amaranth) (_Amaranthus palmeri_)
 
 **ALGAS MARINHAS**
 
@@ -182,7 +182,7 @@ Uma planta que você nunca deve ignorar é a alga marinha. É uma forma de alga 
 * Alga verde (alface-do-mar) (_Ulva lactuca_)
 * Musgo-irlandês (Irish moss) (_Chondrus crispus_)
 * Kelp (_Alaria esculenta_)
-* Laver (_Porphyra_ species)
+* Laver (espécies de _Porphyra_)
 * Mojaban (_Sargassum fulvellum_)
 * Sugar wrack (_Laminaria saccharina_)
 
@@ -236,7 +236,7 @@ Os remédios a seguir são para uso apenas em uma situação de sobrevivência. 
 * _Hemorroidas._ Trate-as com lavagens externas feitas com chá de casca de olmo ou de carvalho, com o suco espremido de folhas de tanchagem (plantain) ou com uma decocção de raiz de selo-de-salomão (Solomon's seal). O ácido tânico ou a hamamélis (witch hazel) darão alívio calmante por causa de suas propriedades adstringentes.
 * _Brotoeja (miliária)._ O ácido tânico ou a hamamélis (witch hazel) darão alívio calmante por causa de suas propriedades adstringentes, mas o amido de milho ou qualquer planta não venenosa amassada e em pó deve ajudar a secar a brotoeja depois de uma limpeza minuciosa.
 * _Prisão de ventre._ Alivie a prisão de ventre bebendo decocções de folhas de dente-de-leão, de frutos da roseira (rose hips) ou de casca de nogueira. Comer flores cruas de hemerocale (daylily) também ajuda. Grandes quantidades de água, em qualquer forma, são essenciais para aliviar a prisão de ventre.
-* _Anti-helmínticos para vermes ou parasitas intestinais._ A maioria dos tratamentos para vermes ou parasitas é tóxica, só que mais para os vermes ou parasitas do que para os seres humanos. Portanto, todos os tratamentos devem ser usados com moderação. Os tratamentos incluem chá de tanaceto (tansy) _(Tanacetum vulgare)_ ou de folhas de cenoura selvagem (venenosa). O ácido tânico muito forte também pode ser usado com cautela, pois é muito pesado para o fígado. Veja [Primeiros Socorros](Medicine) para outras técnicas de vermifugação.
+* _Anti-helmínticos para vermes ou parasitas intestinais._ A maioria dos tratamentos para vermes ou parasitas é tóxica, só que mais para os vermes ou parasitas do que para os seres humanos. Portanto, todos os tratamentos devem ser usados com moderação. Já se usou chá de folhas de tanaceto (tansy) _(Tanacetum vulgare)_, mas o próprio tanaceto é tóxico em quantidades maiores. Não use cenoura selvagem, que é facilmente confundida com a cicuta, que é mortal. O ácido tânico muito forte também pode ser usado com cautela, pois é muito pesado para o fígado. Veja [Primeiros Socorros](Medicine) para outras técnicas de vermifugação.
 * _Antiflatulentos para gases e cólicas._ Use um chá feito de sementes de cenoura; use chá de folhas de hortelã para acalmar o estômago.
 * _Lavagens antifúngicas._ Faça uma decocção de folhas de nogueira, casca de carvalho ou bolotas para tratar tinha e pé de atleta. Aplique-a com frequência no local, alternando com exposição direta à luz solar. A tanchagem (plantain) de folha larga também já foi usada com sucesso, mas qualquer tratamento deve ser usado em conjunto com a luz solar, se possível. O jewelweed e o vinagre fazem excelentes lavagens, mas às vezes são difíceis de encontrar.
 * _Queimaduras._ O ácido tânico, o açúcar e o mel podem ser usados como explicado em [Primeiros Socorros](Medicine).

@@ -104,7 +104,7 @@ Não existem regras infalíveis para identificar rapidamente serpentes peçonhen
 <tr>
 
 <td valign="top">
-*  Víbora-comum (common adder) _(Vipers berus)_
+*  Víbora-comum (common adder) _(Vipera berus)_
 *  Víbora-de-pallas (Pallas' viper) _(Agkistrodon halys)_
 
 </td>
@@ -179,7 +179,7 @@ As regiões polares não têm serpentes por causa de seus ambientes inóspitos. 
 
 ### LAGARTOS PERIGOSOS
 
-O monstro-de-gila (Gila monster; _Heloderma suspectrum_), do sudoeste dos Estados Unidos e do México, é um lagarto perigoso e peçonhento, de pele escura e muito texturizada, marcada por manchas rosadas. Em geral mede de 35 a 45 centímetros (14 a 18 polegadas) de comprimento e tem uma cauda grossa e curta. É improvável que o monstro-de-gila morda, a menos que seja importunado, mas sua mordida é peçonhenta.
+O monstro-de-gila (Gila monster; _Heloderma suspectum_), do sudoeste dos Estados Unidos e do México, é um lagarto perigoso e peçonhento, de pele escura e muito texturizada, marcada por manchas rosadas. Em geral mede de 35 a 45 centímetros (14 a 18 polegadas) de comprimento e tem uma cauda grossa e curta. É improvável que o monstro-de-gila morda, a menos que seja importunado, mas sua mordida é peçonhenta.
 
 O lagarto-de-contas mexicano (Mexican beaded lizard; _Heloderma horridum_) se parece com seu parente, o monstro-de-gila. No entanto, tem manchas mais uniformes, em vez de faixas de cor. Também é peçonhento e tem natureza dócil. Pode ser encontrado do México à América Central.
 
@@ -223,7 +223,7 @@ O peixe-aranha (weever fish; espécies de _Trachinidae_) mede em média 30 cent�
 
 **NOTA:** O [Apêndice](FishAndMollusks) traz mais detalhes sobre esses peixes peçonhentos e moluscos tóxicos.
 
-Considera-se que o fígado do urso-polar é tóxico, por causa das altas concentrações de vitamina A. Há risco de morte após comer esse órgão. Outra carne tóxica é a da tartaruga-de-pente (hawksbill). Esses animais se distinguem por um bico curvado para baixo e por pintas amarelas no pescoço e nas nadadeiras dianteiras. Pesam mais de 275 quilos (605 libras) e é improvável que sejam capturados.
+Considera-se que o fígado do urso-polar é tóxico, por causa das altas concentrações de vitamina A. Há risco de morte após comer esse órgão. Outra carne tóxica é a da tartaruga-de-pente (hawksbill). Esses animais se distinguem por um bico curvado para baixo e por pintas amarelas no pescoço e nas nadadeiras dianteiras. Os adultos costumam pesar de 45 a 80 quilos (100 a 175 libras).
 
 Muitos peixes que vivem em lagoas, estuários ou recifes próximos à costa são venenosos para comer, embora alguns sejam perigosos apenas em certas épocas do ano. Embora a maioria seja de peixes tropicais, desconfie de comer qualquer peixe não identificável, onde quer que você esteja. Alguns peixes predadores, como a barracuda e o snapper, podem se tornar tóxicos se os peixes de que se alimentam em águas rasas forem venenosos. Os tipos mais venenosos parecem ter bicos de papagaio e pele dura como carapaça, com espinhos, e muitas vezes conseguem inflar o corpo como balões. No entanto, em certas épocas do ano, as populações indígenas consideram o baiacu uma iguaria.
 

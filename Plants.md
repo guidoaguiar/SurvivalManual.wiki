@@ -122,11 +122,11 @@ An entire encyclopedia of edible wild plants could be written, but space limits 
 
 ## Temperate Zone
 
-* Amaranth (_Amaranths retroflex_ and other species)
-* Arrowroot (_Sagittarius_ species)
-* Asparagus (_Asparagus officials_)
-* Beechnut (_Fags_ species)
-* Blackberries (_Rubes_ species)
+* Amaranth (_Amaranthus retroflexus_ and other species)
+* Arrowroot (_Sagittaria_ species)
+* Asparagus (_Asparagus officinalis_)
+* Beechnut (_Fagus_ species)
+* Blackberries (_Rubus_ species)
 * Blueberries (_Vaccinium_ species)
 * Burdock (_Arctium_ _lappa_)
 * Cattail (_Typha_ species)
@@ -156,8 +156,8 @@ An entire encyclopedia of edible wild plants could be written, but space limits 
 * Bamboo (_Bambusa_ and other species)
 * Bananas (_Musa_ species)
 * Breadfruit (_Artocarpus incisa_)
-* Cashew nut (_Anacardium occidental_)
-* Coconut (_Cocoa nucifera)_
+* Cashew nut (_Anacardium occidentale_)
+* Coconut (_Cocos nucifera_)
 * Mango (_Mangifera indica_)
 * Palms (various species)
 * Papaya (_Carica_ species)
@@ -170,7 +170,7 @@ An entire encyclopedia of edible wild plants could be written, but space limits 
 * Agave (_Agave_ species)
 * Cactus (various species)
 * Date palm (_Phoenix dactylifera_)
-* Desert amaranth (_Amaranths palmer_)
+* Desert amaranth (_Amaranthus palmeri_)
 
 **SEAWEEDS**
 
@@ -234,13 +234,13 @@ The following remedies are for use only in a survival situation. Do not use them
 * _Hemorrhoids._ Treat them with external washes from elm bark or oak bark tea, from the expressed juice of plantain leaves, or from a Solomon's seal root decoction. Tannic acid or witch hazel will provide soothing relief because of their astringent properties.
 * _Heat rash._ Tannic acid or witch hazel will provide soothing relief because of their astringent properties but cornstarch or any crushed and powdered, nonpoisonous plant should help to dry out the rash after a thorough cleansing.
 * _Constipation._ Relieve constipation by drinking decoctions from dandelion leaves, rose hips, or walnut bark. Eating raw daylily flowers will also help. Large amounts of water in any form are critical to relieving constipation.
-* _Antihelminthics for worms or intestinal parasites._ Most treatment for worms or parasites are toxicjust more so for the worms or parasites than for humans. Therefore, all treatments should be used in moderation. Treatments include tea made from tansy _(Tanacetum vulgare)_ or from wild carrot (poisonous) leaves. Very strong tannic acid can also be used with caution as it is very hard on the liver. See [Medicine](Medicine) for more deworming techniques.
+* _Antihelminthics for worms or intestinal parasites._ Most treatments for worms or parasites are toxic, just more so for the worms or parasites than for humans. Therefore, all treatments should be used in moderation. Tea made from tansy _(Tanacetum vulgare)_ leaves has been used, but tansy is itself toxic in larger amounts. Do not use wild carrot, which is easily confused with deadly poison hemlock. Very strong tannic acid can also be used with caution as it is very hard on the liver. See [Medicine](Medicine) for more deworming techniques.
 * _Antiflatulents for gas and cramps._ Use a tea made from carrot seeds; use tea made from mint leaves to settle the stomach.
 * _Antifungal washes._ Make a decoction of walnut leaves, oak bark, or acorns to treat ringworm and athlete's foot. Apply it frequently to the site, alternating with exposure to direct sunlight. Broad-leaf plantain has also been used with success but any treatment should be used in addition to sunlight if possible. Jewelweed and vinegar make excellent washes but are sometimes difficult to find.
 * _Burns._ Tannic acid, sugar, and honey can be used as explained in [Medicine](Medicine).
 * _Dentifrices for teeth._ See [Medicine](Medicine) for other techniques in addition to using twigs of sweet gum for its anti-inflammatory, analgesic, and antiseptic properties.
 * _Insect repellents._ Garlic and onions can be eaten and the raw plant juice rubbed on the skin to repel some insects. Sassafras leaves can be rubbed on the skin. Cedar chips may help repel insects around your shelter.
-* _Tannic acid._ Because tannic acid is used for so many treatments (burns, antihemorrhagics, antihelminthics, antiseptics, antidiarrheals, antifungals, bronchitis, skin inflammation, lice), a note as to its preparation is in order. All thready plants, especially trees, contain tannic acid. Hardwood trees generally contain more than softwood trees. Of the hardwoods, oakespecially red and chestnutcontain the highest amount. The warty looking knots in oak trees can contain as much as 28 percent tannic acid. This knot, the inner bark of trees, and pine needles (cut into 2-centimeter [1-inch] strips), can all be boiled down to extract tannic acid. Boiling can be done in as little as 15 minutes (very weak), to 2 hours (moderate), through 12 hours to 3 days (very strong). The stronger concoctions will have a dark color that will vary depending on the type of tree. All will have an increasingly vile taste in relation to their concentration.
+* _Tannic acid._ Because tannic acid is used for so many treatments (burns, antihemorrhagics, antihelminthics, antiseptics, antidiarrheals, antifungals, bronchitis, skin inflammation, lice), a note as to its preparation is in order. All woody plants, especially trees, contain tannic acid. Hardwood trees generally contain more than softwood trees. Of the hardwoods, oakespecially red and chestnutcontain the highest amount. The warty looking knots in oak trees can contain as much as 28 percent tannic acid. This knot, the inner bark of trees, and pine needles (cut into 2-centimeter [1-inch] strips), can all be boiled down to extract tannic acid. Boiling can be done in as little as 15 minutes (very weak), to 2 hours (moderate), through 12 hours to 3 days (very strong). The stronger concoctions will have a dark color that will vary depending on the type of tree. All will have an increasingly vile taste in relation to their concentration.
 
 ### MISCELLANEOUS USES OF PLANTS
 

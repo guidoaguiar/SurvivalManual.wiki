@@ -20,7 +20,7 @@ _Scorpionidae_ order
 ![](image233.jpg)
 
 **Brown house spider or brown recluse spider**  
-_Laxosceles reclusa_  
+_Loxosceles reclusa_  
 
 **Description:** Brown to black with obvious "fiddle" on back of head and thorax. Chunky body with long, slim legs 2.5 to 4 centimeters (1 to 1 1/2 inches) long.
 
@@ -66,7 +66,7 @@ _Latrodectus_ species
 
 **Distribution:** Varied species worldwide. Black widow in United States, red widow in Middle East, and brown widow in Australia.
 
-**NOTE:** Females are the poisonous gender. Red widow in the Middle East is the only spider known to be deadly to man.
+**NOTE:** Females are the venomous gender. Widow spider bites are very painful and can be dangerous, especially to children, the elderly, and the sick, but deaths are rare.
 ** *
 
 ![](image237.jpg)

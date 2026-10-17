@@ -26,13 +26,13 @@ Tarantulas are large, hairy spiders (_Theraphosidae_ and _Lycosa_ species) best 
 
 **CENTIPEDES AND MILLIPEDES**
 
-Centipedes and millipedes are mostly small and harmless, although some tropical and desert species may reach 25 centimeters (10 inches). A few varieties of centipedes have a poisonous bite, but infection is the greatest danger, as their sharp claws dig in and puncture the skin. To prevent skin punctures, brush them off in the direction they are traveling.
+Centipedes and millipedes are mostly small and harmless, although some tropical and desert species may reach 25 centimeters (10 inches). A few varieties of centipedes have a venomous bite, but infection is the greatest danger, as their sharp claws dig in and puncture the skin. To prevent skin punctures, brush them off in the direction they are traveling.
 
 **BEES, WASPS, AND HORNETS**
 
 Bees, wasps, and hornets come in many varieties and have a wide diversity of habits and habitats. You recognize bees by their hairy and usually thick body, while the wasps, hornets, and yellow jackets have more slender, nearly hairless bodies. Some bees, such as honeybees, live in colonies. They may be either domesticated or living wild in caves or hollow trees. You may find other bees, such as carpenter bees, in individual nest holes in wood or in the ground like bumblebees. The main danger from bees is the barbed stinger located on their abdomens. When a bee stings you, it rips its stinger out of its abdomen along with the venom sac, and dies. Except for killer bees, most bees tend to be more docile than wasps, hornets, and yellow jackets, which have smooth stingers and are capable of repeated attacks.
 
- voidance is the best tactic for self-protection. Watch out for flowers or fruit where bees may be feeding. Be careful of meat-eating yellow jackets when cleaning fish or game. The average person has a relatively minor and temporary reaction to bee stings and recovers in a couple of hours when the pain and headache go away. Those who are allergic to bee venom have severe reactions including anaphylactic shock, coma, and death. If antihistamine medicine is not available and you cannot find a substitute, an allergy sufferer in a survival situation is in grave danger.
+Avoidance is the best tactic for self-protection. Watch out for flowers or fruit where bees may be feeding. Be careful of meat-eating yellow jackets when cleaning fish or game. The average person has a relatively minor and temporary reaction to bee stings and recovers in a couple of hours when the pain and headache go away. Those who are allergic to bee venom have severe reactions including anaphylactic shock, coma, and death. If antihistamine medicine is not available and you cannot find a substitute, an allergy sufferer in a survival situation is in grave danger.
 
 **TICKS**
 
@@ -102,7 +102,7 @@ There are no infallible rules for expedient identification of venomous snakes in
 <tr>
 
 <td valign="top">
-*  Common adder _(Vipers berus)_
+*  Common adder _(Vipera berus)_
 *  Pallas' viper _(Agkistrodon halys)_
 
 </td>
@@ -177,9 +177,9 @@ The polar regions are free of snakes due to their inhospitable environments. Oth
 
 ### DANGEROUS LIZARDS
 
-The Gila monster (_Heloderma suspectrum_) of the American Southwest and Mexico is a dangerous and poisonous lizard with dark, highly textured skin marked by pinkish mottling. It is typically 35 to 45 centimeters (14 to 18 inches) in length and has a thick, stumpy tail. The Gila monster is unlikely to bite unless molested but has a poisonous bite.
+The Gila monster (_Heloderma suspectum_) of the American Southwest and Mexico is a dangerous and venomous lizard with dark, highly textured skin marked by pinkish mottling. It is typically 35 to 45 centimeters (14 to 18 inches) in length and has a thick, stumpy tail. The Gila monster is unlikely to bite unless molested but has a poisonous bite.
 
-The Mexican beaded lizard (_Heloderma horridum_) resembles its relative, the Gila monster. However, it has more uniform spots rather than bands of color. It also is poisonous and has a docile nature. You may find it from Mexico to Central America.
+The Mexican beaded lizard (_Heloderma horridum_) resembles its relative, the Gila monster. However, it has more uniform spots rather than bands of color. It also is venomous and has a docile nature. You may find it from Mexico to Central America.
 
 The komodo dragon is a giant lizard (_Varanus komodoensis_) that grows to more than 3 meters (10 feet) in length. It can be dangerous if you try to capture it. This Indonesian lizard can weigh more than 135 kilograms (300 pounds).
 
@@ -193,7 +193,7 @@ Piranhas (_Serrasalmo_ species) are another hazard of the Orinoco and Amazon Riv
 
 Be careful when handling and capturing large freshwater turtles, such as the snapping turtles and soft-shelled turtles of North America and the matamata and other turtles of South America. All of these turtles will bite in self-defense and can amputate fingers and toes.
 
-The platypus or duckbill (_Ornithorhyncus anatinus_) is the only member of its family and is easily recognized. It has a long body covered with grayish, short hair, a tail like a beaver, and a bill like a duck. Growing up to 60 centimeters (24 inches) in length, it may appear to be a good food source, but this egg-laying mammal, the only one in the world, is very dangerous. The male has a poisonous spur on each hind foot that can inflict intensely painful wounds. You find the platypus only in Australia, mainly along mud banks on waterways.
+The platypus or duckbill (_Ornithorhyncus anatinus_) is the only member of its family and is easily recognized. It has a long body covered with grayish, short hair, a tail like a beaver, and a bill like a duck. Growing up to 60 centimeters (24 inches) in length, it may appear to be a good food source, but this egg-laying mammal, the only one in the world, is very dangerous. The male has a venomous spur on each hind foot that can inflict intensely painful wounds. You find the platypus only in Australia, mainly along mud banks on waterways.
 
 ### DANGERS IN BAYS AND ESTUARIES
 
@@ -213,7 +213,7 @@ Tang or surgeonfish (_Acanthuridae_ species) average 20 to 25 centimeters (8 to 
 
 Toadfish (_Batrachoididae_ species) live in tropical waters off the Gulf Coast of the United States and along both coasts of Central and South America. These dully-colored fish average 18 to 25 centimeters (7 to 10 inches) in length. They typically bury themselves in the sand to await fish and other prey. They have sharp, very toxic spines along their backs.
 
-Poisonous scorpion fish or zebra fish (_Scorpaenidae_ species) are mostly around reefs in the tropical Indian and Pacific oceans and occasionally in the Mediterranean and Aegean seas. They average 30 to 75 centimeters (12 to 29 inches) in length. Their coloration is highly variable, from reddish brown to almost purple or brownish yellow. They have long, wavy fins and spines and their sting is intensely painful. Less poisonous relatives live in the Atlantic Ocean.
+Venomous scorpion fish or zebra fish (_Scorpaenidae_ species) are mostly around reefs in the tropical Indian and Pacific oceans and occasionally in the Mediterranean and Aegean seas. They average 30 to 75 centimeters (12 to 29 inches) in length. Their coloration is highly variable, from reddish brown to almost purple or brownish yellow. They have long, wavy fins and spines and their sting is intensely painful. Less venomous relatives live in the Atlantic Ocean.
 
 Stonefish (_Synanceja_ species) are in the Pacific and Indian oceans. They can inject a painful venom from their dorsal spines when stepped on or handled carelessly. They are almost impossible to see because of their lumpy shape and drab colors. They range in size up to 40 centimeters (16 inches).
 
@@ -221,7 +221,7 @@ Weever fish (_Trachinidae_ species) average 30 centimeters (12 inches) long. The
 
 **NOTE:** The [Appendix](FishAndMollusks) provides more details on these venomous fish and toxic mollusks.
 
-The livers of polar bears are considered toxic due to high concentrations of vitamin A. There is a chance of death after eating this organ. Another toxic meat is the flesh of the hawksbill turtle. These animals are distinguished by a down-turned bill and yellow polka dots on their neck and front flippers. They weigh more than 275 kilograms (605 pounds) and are unlikely to be captured.
+The livers of polar bears are considered toxic due to high concentrations of vitamin A. There is a chance of death after eating this organ. Another toxic meat is the flesh of the hawksbill turtle. These animals are distinguished by a down-turned bill and yellow polka dots on their neck and front flippers. Adults usually weigh 45 to 80 kilograms (100 to 175 pounds).
 
 Many fish living in lagoons, estuaries, or reefs near shore are poisonous to eat, though some are only seasonally dangerous. Although the majority are tropical fish; be wary of eating any unidentifiable fish wherever you are. Some predatory fish, such as barracuda and snapper, may become toxic if the fish they feed on in shallow waters are poisonous. The most poisonous types appear to have parrotlike beaks and hard shell-like skins with spines and can often inflate their bodies like balloons. However, at certain times of the year, indigenous populations consider the puffer a delicacy.
 
@@ -235,10 +235,10 @@ Although most people avoid them because of their ferocity, they occasionally eat
 
 The blue-ringed octopus, jellyfish, and the cone and auger shells are other dangerous sea creatures. Therefore, you should always be alert and move carefully in any body of water.
 
-Most octopi are excellent when properly prepared. However, the blue-ringed octopus (_Hapalochlaena lunulata_) can inflict a deadly bite from its parrotlike beak. Fortunately, it is restricted to the Great Barrier Reef of Australia and is very small. It is easily recognized by its grayish white overall color and irridescent blue rings. Authorities warn that all tropical octopus species should be treated with caution because of their poisonous bites, although their flesh is edible.
+Most octopi are excellent when properly prepared. However, the blue-ringed octopus (_Hapalochlaena lunulata_) can inflict a deadly bite from its parrotlike beak. Fortunately, it is restricted to the Great Barrier Reef of Australia and is very small. It is easily recognized by its grayish white overall color and irridescent blue rings. Authorities warn that all tropical octopus species should be treated with caution because of their venomous bites, although their flesh is edible.
 
-Deaths related to jellyfish are rare, but the sting they inflict is extremely painful. The Portuguese man-of-war resembles a large pink or purple balloon floating on the sea. It has poisonous tentacles hanging up to 12 meters (40 feet) below its body. The huge tentacles are actually colonies of stinging cells. Most known deaths from jellyfish are attributed to the man-of-war. Other jellyfish can inflict very painful stings as well. Avoid the long tentacles of any jellyfish, even those washed up on the beach and apparently dead.
+Deaths related to jellyfish are rare, but the sting they inflict is extremely painful. The Portuguese man-of-war resembles a large pink or purple balloon floating on the sea. It has venomous tentacles hanging up to 12 meters (40 feet) below its body. The huge tentacles are actually colonies of stinging cells. Most known deaths from jellyfish are attributed to the man-of-war. Other jellyfish can inflict very painful stings as well. Avoid the long tentacles of any jellyfish, even those washed up on the beach and apparently dead.
 
-The subtropical and tropical cone shells (_Conidae_ species) have a venomous harpoonlike barb. All have a fine netlike pattern on the shell. A membrane may possibly obscure this coloration. There are some very poisonous cone shells, even some lethal ones in the Indian and Pacific oceans. Avoid any shell shaped like an ice cream cone.
+The subtropical and tropical cone shells (_Conidae_ species) have a venomous harpoonlike barb. All have a fine netlike pattern on the shell. A membrane may possibly obscure this coloration. There are some very venomous cone shells, even some lethal ones in the Indian and Pacific oceans. Avoid any shell shaped like an ice cream cone.
 
 The auger shell or terebra (_Terebridae_ species) are much longer and thinner than the cone shells, but can be nearly as deadly. They are found in temperate and tropical seas. Those in the Indian and Pacific oceans have a more toxic venom in their stinging barb. Do not eat these snails, as their flesh may be poisonous.
