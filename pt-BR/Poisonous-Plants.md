@@ -60,7 +60,7 @@ O envenenamento por ingestão pode ser muito grave e levar à morte muito rapida
 
 Os sintomas do envenenamento por ingestão podem incluir náusea, vômito, diarreia, cólicas abdominais, batimentos cardíacos e respiração deprimidos, dores de cabeça, alucinações, boca seca, inconsciência, coma e morte.
 
-Se suspeitar de envenenamento por planta, tente remover o material venenoso da boca e do estômago da vítima o mais rápido possível. Se a vítima estiver consciente, induza o vômito fazendo cócegas no fundo da garganta ou dando-lhe água morna com sal. Se a vítima estiver consciente, dilua o veneno administrando grandes quantidades de água ou leite.
+Se suspeitar de envenenamento por planta, retire qualquer resto de planta da boca da vítima e peça que ela enxágue a boca. **Não** induza o vômito, a menos que pessoal médico mande fazê-lo: o vômito pode causar mais lesões, e a vítima pode se engasgar com ele. Água com sal é perigosa e não deve ser dada. Se a vítima estiver consciente e conseguir engolir, dê pequenas quantidades de água ou leite para diluir o veneno. Se você tiver carvão ativado, dê à vítima para ajudar a absorver o veneno. Procure socorro médico o mais rápido possível.
 
 As seguintes plantas podem causar envenenamento por ingestão se ingeridas:
 *  Mamona (castor bean)

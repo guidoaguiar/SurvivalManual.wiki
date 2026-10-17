@@ -69,7 +69,7 @@ Líquido | Observações
 Bebidas alcoólicas | Desidratam o corpo e prejudicam o discernimento.
 Urina | Contém resíduos corporais nocivos. Tem cerca de 2 por cento de sal.
 Sangue | É salgado e considerado um alimento; portanto, exige líquidos corporais adicionais para ser digerido. Pode transmitir doenças.
-Água do mar | Tem cerca de 4 por cento de sal. São necessários cerca de 2 litros de líquidos do corpo para eliminar os resíduos de 1 litro de água do mar. Portanto, ao beber água do mar, você esgota o suprimento de água do seu corpo, o que pode causar a morte.
+Água do mar | Tem cerca de 3,5 por cento de sal. São necessários cerca de 2 litros de líquidos do corpo para eliminar os resíduos de 1 litro de água do mar. Portanto, ao beber água do mar, você esgota o suprimento de água do seu corpo, o que pode causar a morte.
 
 O orvalho abundante pode fornecer água. Amarre trapos ou tufos de capim fino em volta dos tornozelos e ande pela grama coberta de orvalho antes do nascer do sol. À medida que os trapos ou tufos de capim absorverem o orvalho, torça a água para dentro de um recipiente. Repita o processo até ter um suprimento de água ou até o orvalho acabar. Aborígenes australianos às vezes recolhem assim até 1 litro por hora.
 
@@ -217,11 +217,11 @@ Purifique a água pelos seguintes métodos:
 
 * Com sorte, você levou um filtro como [o LifeStraw](LifeStraw) no [seu kit](Kits)
 * Use pastilhas de purificação de água. (Siga as instruções fornecidas.)
-* Coloque 5 gotas de tintura de iodo a 2 por cento em um cantil cheio de água límpida. Se o cantil estiver cheio de água turva ou fria, use 10 gotas. (Deixe o cantil com a água em repouso por 30 minutos antes de beber.)
-* Use 2 gotas de iodopovidona (PVP-I; povidone-iodine) a 10 por cento (concentração militar) ou iodopovidona titulada a 1 por cento. O equivalente civil costuma ter concentração de 2 por cento, então serão necessárias 10 gotas. Deixe em repouso por 30 minutos. Se a água estiver fria e límpida, espere 60 minutos. Se estiver muito fria ou turva, acrescente 4 gotas e espere 60 minutos.
-* Coloque 2 gotas de água sanitária (hipoclorito de sódio a 5,25 por cento) em um cantil de água. Deixe em repouso por 30 minutos. Se a água estiver fria ou turva, espere 60 minutos. Lembre-se de que nem toda água sanitária é igual em todo o mundo; verifique a concentração de hipoclorito de sódio disponível.
+* Coloque 5 gotas de tintura de iodo a 2 por cento em um cantil de 1 litro cheio de água límpida. Se o cantil estiver cheio de água turva ou fria, use 10 gotas. (Deixe o cantil com a água em repouso por 30 minutos antes de beber.)
+* Use 8 gotas de iodopovidona (PVP-I) a 10 por cento (a concentração comum do antisséptico) por litro de água límpida. Se a água estiver turva, use 16 gotas. Deixe em repouso por 30 minutos, ou 60 minutos se a água estiver fria.
+* Coloque 2 gotas de alvejante com cloro sem perfume (hipoclorito de sódio a 5 a 6 por cento) em 1 litro de água límpida. Se a água estiver turva, use 4 gotas. Deixe em repouso por 30 minutos. Se a água estiver fria, espere 60 minutos. Nem todo alvejante é igual, então confira o rótulo: a água sanitária comum no Brasil tem de 2 a 2,5 por cento, então use o dobro de gotas (4 gotas por litro de água límpida, 8 se estiver turva). Use apenas água sanitária sem perfume e sem outros aditivos. Depois do repouso, a água deve ter um leve cheiro de cloro; se não tiver, repita a dose e espere mais 15 minutos.
 * Use permanganato de potássio, comercializado comumente como Cristais de Condy (Condy's Crystals), para várias aplicações, incluindo a desinfecção de emergência da água. Os cristais têm tamanho irregular, então você deve avaliar a dosagem real pela cor da água depois de acrescentar os cristais. Acrescente três cristais pequenos a 1 litro (1 quarto de galão) de água. Se a água ficar rosa-vivo depois de esperar 30 minutos, considera-se que a água está purificada. Se a água ficar rosa-escuro, há permanganato de potássio demais para beber com segurança. Acrescente mais água para diluir a mistura ou guarde-a para usar como solução antisséptica. Se a água ficar totalmente vermelha, como a cor do suco de cranberry, a solução pode ser usada como antifúngico.
-* Ferva a água de beber. Este é o método mais seguro de purificar a água de beber. Ao atingir uma fervura vigorosa (borbulhando forte), você pode ter certeza de que está destruindo todos os patógenos vivos transmitidos pela água.
+* Ferva a água de beber. Este é o método mais seguro de purificar a água de beber. Leve a água a uma fervura vigorosa (borbulhando forte) e mantenha a fervura por pelo menos 1 minuto (3 minutos acima de 2.000 metros de altitude). Isso destrói todos os patógenos vivos transmitidos pela água.
 
 Ao beber água não potável, você pode contrair doenças ou engolir organismos que podem prejudicá-lo e facilmente levar a doenças transmitidas pela água potencialmente fatais.
 

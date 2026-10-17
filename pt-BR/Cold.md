@@ -14,7 +14,7 @@ Dentro das regiões de clima frio, você pode enfrentar dois tipos de ambiente f
 
 **AMBIENTES DE CLIMA FRIO E ÚMIDO**
 
-As condições de clima frio e úmido existem quando a temperatura média em um período de 24 horas é de -10 graus C (14 graus F) ou menos. As características dessa condição são o congelamento durante as horas mais frias da noite e o degelo durante o dia. Embora as temperaturas sejam mais quentes nessa condição, o terreno costuma ficar muito lamacento por causa da neve semiderretida e da lama. Você deve se concentrar em se proteger do chão molhado e da chuva congelante ou da neve úmida.
+As condições de clima frio e úmido existem quando a temperatura média em um período de 24 horas é de -10 graus C (14 graus F) ou mais. As características dessa condição são o congelamento durante as horas mais frias da noite e o degelo durante o dia. Embora as temperaturas sejam mais quentes nessa condição, o terreno costuma ficar muito lamacento por causa da neve semiderretida e da lama. Você deve se concentrar em se proteger do chão molhado e da chuva congelante ou da neve úmida.
 
 **AMBIENTES DE CLIMA FRIO E SECO**
 

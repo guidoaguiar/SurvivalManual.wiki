@@ -13,7 +13,7 @@ Almost any environment has water present to some degree. Possible sources of wat
     * **Means of obtaining and/or making potable:** Melt and purify.
     * **Remarks:** Do not eat without melting! Eating snow or ice can reduce body temperature and lead to more dehydration.
 Snow or ice are no purer than the water from which they come.
-Sea ice that is gray in color or opaque is salty. Do not use it without desalting it. Sea ice that is crystalline with a bluish cast has littler salt in it.
+Sea ice that is gray in color or opaque is salty. Do not use it without desalting it. Sea ice that is crystalline with a bluish cast has little salt in it.
 * **At sea**
   * **Sea**
     * **Means of obtaining and/or making potable:** Use desalinator.
@@ -35,7 +35,7 @@ Sea ice that is gray in color or opaque is salty. Do not use it without desaltin
     * At foot of concave banks of dry rivers
     * At foot of cliffs or rock outcrops
     * At first depression behind first sand dune of dry lakes
-    * Wherever you find damp sand surface sand
+    * Wherever you find damp surface sand
     * Wherever you find green vegetation
   * **Means of obtaining and/or making potable:** Dig holes deep enough to allow water to seep in.
   * **Remarks:** In a sand dune belt, any available water will be found beneath the original valley floor at the edge of dunes.
@@ -67,7 +67,7 @@ Fluid | Remarks
 Alcoholic beverages | Dehydrate the body and cloud judgement.
 Urine | Contains harmful body wastes. Is about 2 percent salt.
 Blood | Is salty and considered a food; therefore, requires additional body fluids to digest. May transmit disease.
-Seawater | Is about 4 percent salt. It takes about 2 liters of body fluids to rid the body of waster from 1 liter of seawater. Therefore, by drinking seawater, you deplete your body's water supply, which can cause death.
+Seawater | Is about 3.5 percent salt. It takes about 2 liters of body fluids to rid the body of waste from 1 liter of seawater. Therefore, by drinking seawater, you deplete your body's water supply, which can cause death.
 
 Heavy dew can provide water. Tie rags or tufts of fine grass around your ankles and walk through dew-covered grass before sunrise. As the rags or grass tufts absorb the dew, wring the water into a container. Repeat the process until you have a supply of water or until the dew is gone. Australian natives sometimes mop up as much as 1 liter an hour this way.
 
@@ -215,11 +215,11 @@ Purify water by the following methods:
 
 * If you are lucky you packed a filter like [the LifeStraw](LifeStraw) as part of [your Kit](Kits)
 * Use water purification tablets. (Follow the directions provided.)
-* Place 5 drops of 2 percent tincture of iodine in a canteen full of clear water. If the canteen is full of cloudy or cold water, use 10 drops. (Let the canteen of water stand for 30 minutes before drinking.)
-* Use 2 drops of 10 percent (military strength) povidone-iodine or 1 percent titrated povidone-iodine. The civilian equivalent is usually 2 percent strength, so 10 drops will be needed. Let stand for 30 minutes. If the water is cold and clear, wait 60 minutes. If it's very cold or cloudy, add 4 drops and wait 60 minutes.
-* Place 2 drops of chlorine bleach (5.25 percent sodium hypochlorite) in a canteen of water. Let stand 30 minutes. If the water is cold or cloudy, wait 60 minutes. Remember that not all bleach is the same around the world; check the available level of sodium hypochlorite.
+* Place 5 drops of 2 percent tincture of iodine in a 1-liter (1-quart) canteen full of clear water. If the canteen is full of cloudy or cold water, use 10 drops. (Let the canteen of water stand for 30 minutes before drinking.)
+* Use 8 drops of 10 percent povidone-iodine (the common antiseptic strength) per 1 liter (1 quart) of clear water. If the water is cloudy, use 16 drops. Let stand for 30 minutes, or 60 minutes if the water is cold.
+* Place 2 drops of unscented chlorine bleach (5 to 6 percent sodium hypochlorite) in 1 liter (1 quart) of clear water. If the water is cloudy, use 4 drops. Let stand 30 minutes. If the water is cold, wait 60 minutes. Not all bleach is the same around the world, so check the label: with 2 to 2.5 percent bleach, use twice as many drops. The water should have a slight chlorine smell after standing; if it does not, repeat the dose and wait another 15 minutes.
 * Use potassium permanganate, commonly marketed as Condy's Crystals, for a number of applications, including emergency disinfection of water. The crystals are of a nonuniform size, so you must judge the actual dosage by the color of the water after adding the crystals. Add three small crystals to 1 liter (1 quart) of water. If the water turns a bright pink after waiting 30 minutes, the water is considered purified. If the water turns a dark pink, there is too much potassium permanganate to drink safely. Either add more water to dilute the mixture or save it for use as an antiseptic solution. If the water becomes a full red, like the color of cranberry juice, the solution may be used as an antifungal solution.
-* Boil your drinking water. This is the safest method of purifying your drinking water. By achieving a rolling boil, you can ensure that you are destroying all living waterborne pathogens.
+* Boil your drinking water. This is the safest method of purifying your drinking water. Bring the water to a rolling boil and keep it boiling for at least 1 minute (3 minutes above 2,000 meters [6,500 feet]). This destroys all living waterborne pathogens.
 
 By drinking nonpotable water you may contract diseases or swallow organisms that can harm you and may easily lead to potentially fatal waterborne illnesses.
 

@@ -58,7 +58,7 @@ Ingestion poisoning can be very serious and could lead to death very quickly. Do
 
 Symptoms of ingestion poisoning can include nausea, vomiting, diarrhea, abdominal cramps, depressed heartbeat and respiration, headaches, hallucinations, dry mouth, unconsciousness, coma, and death.
 
-If you suspect plant poisoning, try to remove the poisonous material from the victim's mouth and stomach as soon as possible. If the victim is conscious, induce vomiting by tickling the back of his throat or by giving him warm saltwater. If the victim is conscious, dilute the poison by administering large quantities of water or milk.
+If you suspect plant poisoning, remove any remaining plant material from the victim's mouth and have him rinse it out. **Do not** induce vomiting unless medical personnel tell you to: vomiting can cause further damage, and the victim can choke on the vomit. Saltwater is dangerous and must not be given. If the victim is conscious and able to swallow, give small amounts of water or milk to dilute the poison. If you have activated charcoal, give it to help absorb the poison. Get medical help as soon as possible.
 
 The following plants can cause ingestion poisoning if eaten:
 *  Castor bean
