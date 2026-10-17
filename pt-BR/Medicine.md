@@ -31,7 +31,7 @@ Os sinais e sintomas mais comuns de desidratação são:
 * Fadiga.
 * Instabilidade emocional.
 * Perda da elasticidade da pele.
-* Enchimento capilar lento nos leitos ungueais dos dedos.
+* Tempo de enchimento capilar aumentado nos leitos ungueais dos dedos.
 * Sulco profundo no centro da língua.
 * Sede (por último na lista porque você já está 2 por cento desidratado quando sente vontade de beber).
 
@@ -41,7 +41,7 @@ A maioria das pessoas não consegue beber confortavelmente mais de 1 litro de á
 
 Se você estiver sob estresse físico e mental, ou sujeito a condições severas, aumente a ingestão de água. Beba líquidos suficientes para manter uma produção de urina de pelo menos 0,5 litro a cada 24 horas. A cor da urina é um indicador do nível de hidratação.
 
-Em qualquer situação em que a ingestão de alimentos seja baixa, beba de 6 a 8 litros de água por dia. Num clima extremo, especialmente árido, a pessoa média pode perder de 2,5 a 3,5 litros de água **por hora**. Nesse tipo de clima, você deve beber de 8 a 12 onças de água a cada 30 minutos. É melhor regular a perda de água por meio de ciclos de trabalho e descanso, porque pode ocorrer hiper-hidratação se a ingestão de água ultrapassar 1,5 quarto por hora. A hiper-hidratação pode causar baixos níveis de sódio no soro, resultando em edema cerebral e pulmonar, o que pode levar à morte.
+Em qualquer situação em que a ingestão de alimentos seja baixa, beba de 6 a 8 litros de água por dia. Num clima extremo, especialmente árido, a pessoa média pode perder de 2,5 a 3,5 litros de água **por hora**. Nesse tipo de clima, você deve beber de 8 a 12 onças (cerca de 240 a 350 ml) de água a cada 30 minutos. É melhor regular a perda de água por meio de ciclos de trabalho e descanso, porque pode ocorrer hiper-hidratação se a ingestão de água ultrapassar 1,5 quarto (cerca de 1,4 litro) por hora. A hiper-hidratação pode causar baixos níveis de sódio no soro, resultando em edema cerebral e pulmonar, o que pode levar à morte.
 
 Com a perda de água há também perda de eletrólitos (sais do corpo). A dieta média geralmente consegue acompanhar essas perdas, mas, numa situação extrema ou em caso de doença, são necessárias fontes adicionais. Você deve manter a ingestão de carboidratos e de outros eletrólitos necessários.
 
@@ -99,16 +99,16 @@ Um banho diário com água quente e sabão é o ideal, mas é possível se mante
 
 Se não tiver sabão, use cinzas ou areia, ou faça sabão com gordura animal e cinzas de madeira, se a sua situação permitir. Para fazer sabão:
 
-* Extraia a graxa da gordura animal, cortando a gordura em pedaços pequenos e cozinhando-a numa panela.
+* Extraia a gordura derretida da gordura animal, cortando a gordura em pedaços pequenos e cozinhando-a numa panela.
 * Acrescente água suficiente à panela para que a gordura não grude enquanto cozinha.
 * Cozinhe a gordura lentamente, mexendo com frequência.
-* Depois que a gordura estiver derretida, despeje a graxa num recipiente para endurecer.
+* Depois que a gordura estiver derretida, despeje a gordura derretida num recipiente para endurecer.
 * Coloque cinzas num recipiente com um bico perto do fundo.
-* Despeje água sobre as cinzas e recolha, num recipiente separado, o líquido que escorre do bico. Esse líquido é a potassa ou soda cáustica (lixívia).
+* Despeje água sobre as cinzas e recolha, num recipiente separado, o líquido que escorre do bico. Esse líquido é a potassa ou lixívia (barrela).
 
 Outra maneira de obter a lixívia é despejar a pasta (a mistura de cinzas e água) através de um pano de coar.
 
-* Numa panela de cozinha, misture duas partes de graxa para uma parte de lixívia.
+* Numa panela de cozinha, misture duas partes de gordura derretida para uma parte de lixívia.
 * Leve essa mistura ao fogo e ferva-a até engrossar.
 
 Depois que a mistura (o sabão) esfriar, você pode usá-la no estado semilíquido, direto da panela. Também pode despejá-la numa forma, deixá-la endurecer e cortá-la em barras para uso posterior.
@@ -182,13 +182,13 @@ Você pode abrir uma via aérea e mantê-la aberta seguindo estes passos:
 
 * _Passo 1._ Verifique se a vítima tem obstrução parcial ou completa da via aérea. Se ela consegue tossir ou falar, deixe que elimine a obstrução naturalmente. Fique por perto, tranquilize a vítima e esteja pronto para desobstruir a via aérea dela e fazer respiração boca a boca caso ela fique inconsciente. Se a via aérea dela estiver completamente obstruída, aplique compressões abdominais até a obstrução ser eliminada.
 * _Passo 2._ Com um dedo, varra rapidamente a boca da vítima para retirar quaisquer objetos estranhos, dentes quebrados, dentaduras e areia.
-* _Passo 3._ Usando o método de protrusão da mandíbula, segure os ângulos da mandíbula inferior da vítima e levante com as duas mãos, uma de cada lado, movendo a mandíbula para a frente. Para ter estabilidade, apoie os cotovelos na superfície em que a vítima está deitada. Se os lábios dela estiverem fechados, abra suavemente o lábio inferior com o polegar. 
+* _Passo 3._ Usando o manobra de tração da mandíbula, segure os ângulos da mandíbula inferior da vítima e levante com as duas mãos, uma de cada lado, movendo a mandíbula para a frente. Para ter estabilidade, apoie os cotovelos na superfície em que a vítima está deitada. Se os lábios dela estiverem fechados, abra suavemente o lábio inferior com o polegar. 
 
-<a name="fig4-1"></a>![Figura 4-1\. Método de Protrusão da Mandíbula](https://github.com/ligi/SurvivalManual/assets/1590519/26e212fb-23a1-48cf-b9c1-f4b66a57c01d) <!-- https://raw.githubusercontent.com/inferno986return/SurvivalManual-ebook/main/e-book/OEBPS/images/basic_medicine/fig04-01.png -->
+<a name="fig4-1"></a>![Figura 4-1\. Manobra de Tração da Mandíbula](https://github.com/ligi/SurvivalManual/assets/1590519/26e212fb-23a1-48cf-b9c1-f4b66a57c01d) <!-- https://raw.githubusercontent.com/inferno986return/SurvivalManual-ebook/main/e-book/OEBPS/images/basic_medicine/fig04-01.png -->
 
-**Figura 4-1\. Método de Protrusão da Mandíbula**
+**Figura 4-1\. Manobra de Tração da Mandíbula**
 
-* _Passo 4._ Com a via aérea da vítima aberta, feche o nariz dela com o polegar e o indicador e sopre duas respirações completas nos pulmões dela. Deixe os pulmões esvaziarem após a segunda insuflação e faça o seguinte:
+* _Passo 4._ Com a via aérea da vítima aberta, feche o nariz dela com o polegar e o indicador e faça duas insuflações completas nos pulmões dela. Deixe os pulmões esvaziarem após a segunda insuflação e faça o seguinte:
  *  **Olhe** para ver se o peito sobe e desce.
  *  **Ouça** o ar escapando durante a expiração.
  *  **Sinta** o fluxo de ar na sua bochecha.
@@ -259,7 +259,7 @@ Antecipe o choque em todas as pessoas feridas. Trate todas as pessoas feridas da
 
 * Se a vítima estiver consciente, coloque-a numa superfície plana com os membros inferiores elevados de 15 a 20 centímetros (6 a 8 polegadas).
 * Se a vítima estiver inconsciente, coloque-a de lado ou de bruços, com a cabeça virada para um lado, para evitar que ela se engasgue com vômito, sangue ou outros líquidos.
-* Se você não tiver certeza da melhor posição, coloque a vítima perfeitamente deitada. Depois que a vítima estiver em posição de choque, não a mova.
+* Se você não tiver certeza da melhor posição, coloque a vítima deitada totalmente na horizontal. Depois que a vítima estiver em posição de choque, não a mova.
 * Mantenha o calor do corpo isolando a vítima do ambiente e, em alguns casos, aplicando calor externo.
 * Se ela estiver molhada, retire toda a roupa molhada da vítima o mais rápido possível e substitua por roupa seca.
 * Improvise um abrigo para isolar a vítima do tempo.
@@ -284,7 +284,7 @@ Existem basicamente dois tipos de fraturas: aberta e fechada. Numa fratura abert
 
 A fratura fechada não tem feridas abertas. Siga as orientações de imobilização e entale a fratura.
 
-Os sinais e sintomas de uma fratura são dor, sensibilidade, descoloração, deformidade com inchaço, perda de função e crepitação (um som ou sensação que ocorre quando as extremidades do osso quebrado se esfregam).
+Os sinais e sintomas de uma fratura são dor, dor à palpação, alteração da cor, deformidade com inchaço, perda de função e crepitação (um som ou sensação que ocorre quando as extremidades do osso quebrado se esfregam).
 
 Os perigos de uma fratura são o rompimento ou a compressão de um nervo ou vaso sanguíneo no local da fratura. Por esse motivo, deve-se manipular o mínimo possível, e apenas com muito cuidado. Se você notar que a área abaixo da fratura está ficando dormente, inchada, fria ao toque ou pálida, e a vítima mostrar sinais de choque, um vaso importante pode ter sido rompido. Você deve controlar essa hemorragia interna. Reduza a fratura, trate a vítima para o choque e reponha os líquidos perdidos.
 
@@ -310,7 +310,7 @@ Músculos fortes mantêm o osso da coxa (fêmur) quebrado no lugar, o que dificu
 
 Luxações são separações das articulações dos ossos que fazem os ossos saírem do alinhamento correto. Esses desalinhamentos podem ser extremamente dolorosos e podem causar comprometimento da função nervosa ou circulatória abaixo da área afetada. Você deve recolocar essas articulações em alinhamento o mais rápido possível.
 
-Os sinais e sintomas de luxações são dor na articulação, sensibilidade, inchaço, descoloração, amplitude de movimento limitada e deformidade da articulação. Você trata as luxações por redução, imobilização e reabilitação.
+Os sinais e sintomas de luxações são dor na articulação, dor à palpação, inchaço, alteração da cor, amplitude de movimento limitada e deformidade da articulação. Você trata as luxações por redução, imobilização e reabilitação.
 
 A redução ou "colocação no lugar" é recolocar os ossos em seu alinhamento correto. Você pode usar vários métodos, mas a tração manual ou o uso de pesos para puxar os ossos são os mais seguros e mais fáceis. Uma vez feita, a redução diminui a dor da vítima e permite a função e a circulação normais. Sem uma radiografia, você pode avaliar o alinhamento correto pela aparência e pela sensação da articulação e comparando-a com a articulação do lado oposto.
 
@@ -324,7 +324,7 @@ Para reabilitar a luxação, remova as talas após 7 a 14 dias. Use gradualmente
 
 **ENTORSES**
 
-O estiramento acidental excessivo de um tendão ou ligamento causa entorses. Os sinais e sintomas são dor, inchaço, sensibilidade e descoloração (roxo e preto).
+O estiramento acidental excessivo de um tendão ou ligamento causa entorses. Os sinais e sintomas são dor, inchaço, dor à palpação e alteração da cor (manchas roxas).
 
 Ao tratar entorses, você deve seguir as letras de **RICE**, definidas abaixo:
 
@@ -353,8 +353,8 @@ Se você for picado ou ferroado, não coce a picada ou ferroada, pois ela pode i
 
 É impossível listar o tratamento de todos os diferentes tipos de picadas e ferroadas. No entanto, em geral você pode tratar picadas e ferroadas da seguinte forma:
 
-* Se você dispuser de antibióticos para uso, familiarize-se com eles antes do emprego e use-os.
-* Imunizações antes do emprego podem prevenir a maioria das doenças comuns transmitidas por mosquitos e algumas transmitidas por moscas.
+* Se você dispuser de antibióticos para uso, familiarize-se com eles antes da missão e use-os.
+* Imunizações antes da missão podem prevenir a maioria das doenças comuns transmitidas por mosquitos e algumas transmitidas por moscas.
 * As doenças comuns transmitidas por moscas geralmente são tratáveis com penicilinas ou eritromicina.
 * A maioria das doenças transmitidas por carrapatos, pulgas, piolhos e ácaros é tratável com tetraciclina.
 * A maioria dos antibióticos vem em comprimidos de 250 miligramas (mg) ou 500 mg. Se você não se lembrar da dose exata para tratar uma doença, 2 comprimidos, 4 vezes ao dia, por 10 a 14 dias geralmente matarão qualquer bactéria. (80 a 112 comprimidos no total.)
@@ -409,7 +409,7 @@ Dificuldade para respirar, paralisia, fraqueza, contrações musculares e dormê
 Se você determinar que uma cobra peçonhenta picou um indivíduo, siga estes passos:
 
 * Tranquilize a vítima e mantenha-a imóvel.
-* Prepare-se para o choque e force a ingestão de líquidos ou dê-os por via intravenosa (IV).
+* Coloque a vítima em posição de choque e force a ingestão de líquidos ou dê-os por via intravenosa (IV).
 * Remova relógios, anéis, pulseiras ou outros itens que apertem.
 * Limpe a área da picada.
 * Mantenha a via aérea (especialmente se a picada for perto do rosto ou do pescoço) e esteja preparado para fazer respiração boca a boca ou RCP.
@@ -424,7 +424,7 @@ Você também deve se lembrar de quatro orientações muito importantes durante 
 
 **NOTA:** Se o tratamento médico estiver a mais de 1 hora de distância, faça uma incisão (de no máximo 6 milímetros [1/4 de polegada] de comprimento e no máximo 3 milímetros [1/8 de polegada] de profundidade) sobre cada perfuração, cortando apenas fundo o bastante para alargar a abertura da presa, mas só através da primeira ou da segunda camada de pele. Coloque uma ventosa sobre a picada de modo a obter uma boa vedação a vácuo. Faça sucção no local da picada 3 a 4 vezes. Faça sucção por **NO MÍNIMO 30 MINUTOS**. Use a sucção com a boca **somente** como último recurso e **somente** se você não tiver feridas abertas na boca. Cuspa fora o sangue envenenado e enxágue a boca com água. Esse método retirará de 25 a 30 por cento do veneno.
 
-* Colocar as mãos no rosto ou esfregar os olhos, pois pode haver veneno nas suas mãos. O veneno pode causar cegueira.
+* Não colocar as mãos no rosto nem esfregar os olhos, pois pode haver veneno nas suas mãos. O veneno pode causar cegueira.
 * Estourar as bolhas grandes que se formam ao redor do local da picada.
 
 Depois de cuidar da vítima como descrito acima, tome as seguintes medidas para minimizar os efeitos locais:
@@ -470,7 +470,7 @@ Se a ferida infeccionar, trate-a da seguinte forma:
 * No caso de ferimento por arma de fogo ou outros ferimentos graves, pode ser melhor enxaguar a ferida vigorosamente todos os dias com a água mais limpa disponível. Se a água potável ou os métodos para purificá-la forem limitados, não use a sua água potável. Irrigue a ferida com força diariamente até ela cicatrizar. A cicatriz pode ficar maior, mas as chances de infecção ficam muito reduzidas.
 * Continue esse tratamento diariamente até que todos os sinais de infecção tenham desaparecido.
 
-Se você não tiver antibióticos e a ferida estiver gravemente infectada, não cicatrizar e o desbridamento comum for impossível, considere a terapia com larvas, conforme descrito a seguir, apesar dos seus riscos:
+Se você não tiver antibióticos e a ferida estiver gravemente infectada, não estiver cicatrizando e o desbridamento comum for impossível, considere a terapia com larvas, conforme descrito a seguir, apesar dos seus riscos:
 
 * Exponha a ferida às moscas por um dia e depois cubra-a.
 * Verifique diariamente se há larvas.
@@ -490,7 +490,7 @@ Aplique compressas mornas para fazer o furúnculo "amadurecer" (formar uma cabe�
 
 **Infecções por Fungos**
 
-Mantenha a pele limpa e seca e exponha a área infectada ao máximo de luz solar possível. **Não coce** a área afetada. Durante o conflito no Sudeste Asiático, soldados usaram pós antifúngicos, sabão de soda cáustica (lixívia), água sanitária com cloro, álcool, vinagre, água salgada concentrada e iodo para tratar infecções por fungos, com graus variados de sucesso. Como em qualquer método de tratamento **"pouco ortodoxo"**, use-os com **cautela**.
+Mantenha a pele limpa e seca e exponha a área infectada ao máximo de luz solar possível. **Não coce** a área afetada. Durante o conflito no Sudeste Asiático, soldados usaram pós antifúngicos, sabão de lixívia (barrela), água sanitária com cloro, álcool, vinagre, água salgada concentrada e iodo para tratar infecções por fungos, com graus variados de sucesso. Como em qualquer método de tratamento **"pouco ortodoxo"**, use-os com **cautela**.
 
 **Erupções Cutâneas**
 
@@ -500,7 +500,7 @@ Para tratar eficazmente uma erupção na pele, primeiro determine o que a está 
 * Se estiver seca, mantenha-a úmida.
 * Não a coce.
 
-Use uma compressa de vinagre ou de ácido tânico, obtido do chá ou da fervura de bolotas ou da casca de uma árvore de madeira de lei, para secar erupções que exsudam. Mantenha úmidas as erupções secas esfregando uma pequena quantidade de gordura animal derretida ou graxa na área afetada.
+Use uma compressa de vinagre ou de ácido tânico, obtido do chá ou da fervura de bolotas ou da casca de uma árvore de madeira de lei, para secar erupções que exsudam. Mantenha úmidas as erupções secas esfregando uma pequena quantidade de gordura animal derretida ou banha na área afetada.
 
 Lembre-se: trate as erupções como feridas abertas; limpe-as e faça curativo diariamente. Existem muitas substâncias à disposição de sobreviventes em ambiente selvagem ou em cativeiro para uso como antissépticos no tratamento de feridas. Siga as orientações recomendadas abaixo:
 
@@ -555,9 +555,9 @@ Você pode esperar os seguintes sintomas durante o resfriamento:
 
 **NOTA:** Trate a desidratação com água levemente salgada.
 
-**FRIEIRAS (CHILBLAINS)**
+**PÉRNIO (CHILBLAINS)**
 
-A geladura superficial (frostnip) começa como áreas firmes, frias, brancas ou cinzentas no rosto, nas orelhas e nas extremidades. Elas podem formar bolhas ou descamar, como uma queimadura de sol, até 2 a 3 dias após a lesão. A geladura superficial, ou frieira (chilblains), como às vezes é chamada, é o resultado da exposição do tecido a temperaturas de congelamento e é o início do congelamento (lesão por frio). A água dentro e ao redor das células congela, rompendo as paredes celulares e danificando assim o tecido. Aquecer a área afetada com as mãos ou com um objeto morno trata essa lesão. A sensação térmica influencia essa lesão; as medidas preventivas incluem camadas de roupas secas e proteção contra a umidade e o vento.
+A geladura superficial (frostnip) começa como áreas firmes, frias, brancas ou cinzentas no rosto, nas orelhas e nas extremidades. Elas podem formar bolhas ou descamar, como uma queimadura de sol, até 2 a 3 dias após a lesão. A geladura superficial, ou pérnio (chilblains), como às vezes é chamada, é o resultado da exposição do tecido a temperaturas de congelamento e é o início do congelamento (lesão por frio). A água dentro e ao redor das células congela, rompendo as paredes celulares e danificando assim o tecido. Aquecer a área afetada com as mãos ou com um objeto morno trata essa lesão. A sensação térmica influencia essa lesão; as medidas preventivas incluem camadas de roupas secas e proteção contra a umidade e o vento.
 
 **PÉ DE TRINCHEIRA**
 
@@ -567,7 +567,7 @@ O pé de imersão ou pé de trincheira resulta de muitas horas ou dias de exposi
 
 Esta lesão resulta de tecidos congelados. O congelamento se estende a uma profundidade abaixo da pele. Os tecidos ficam sólidos e imóveis. Os pés, as mãos e as áreas expostas do rosto são particularmente vulneráveis ao congelamento.
 
-Quando estiver com outras pessoas, previna o congelamento usando o sistema de duplas. Verifique com frequência o rosto do seu parceiro e certifique-se de que ele verifique o seu. Se estiver sozinho, cubra periodicamente o nariz e a parte inferior do rosto com suas luvas sem dedos (mitenes).
+Quando estiver com outras pessoas, previna o congelamento usando o sistema de duplas. Verifique com frequência o rosto do seu parceiro e certifique-se de que ele verifique o seu. Se estiver sozinho, cubra periodicamente o nariz e a parte inferior do rosto com suas luvas de dedos unidos (mittens).
 
 Não tente descongelar as áreas afetadas colocando-as perto de uma chama aberta. O tecido congelado pode ser imerso em água a 37 a 42 graus C (99 a 109 graus F) até descongelar. (A temperatura da água pode ser determinada pelo método da parte interna do pulso ou da mamadeira). Seque a parte e coloque-a junto à sua pele para aquecê-la à temperatura do corpo.
 
@@ -590,7 +590,7 @@ Uma doença comum e debilitante causada por mudança de água e de alimentos, co
 Você geralmente pode evitar infestações por vermes e outros parasitas intestinais se tomar medidas preventivas. Por exemplo, nunca ande descalço. A maneira mais eficaz de prevenir parasitas intestinais é evitar carne crua, nunca comer verduras cruas contaminadas por esgoto bruto e procurar não usar dejetos humanos como fertilizante. No entanto, se você ficar infestado e não tiver o medicamento adequado, pode usar remédios caseiros. Lembre-se de que esses remédios caseiros funcionam pelo princípio de mudar o ambiente do trato gastrointestinal. Os seguintes são remédios caseiros que você poderia usar:
 
 * _Água salgada._ Dissolva 4 colheres de sopa de sal em 1 litro de água e beba. Não repita esse tratamento.
-* _Tabaco._ Coma de 1 a 1 1/2 cigarro ou cerca de 1 colher de chá (uma pitada) de tabaco sem fumaça. A nicotina do tabaco matará ou atordoará os vermes por tempo suficiente para o seu organismo expeli-los. Se a infestação for grave, repita o tratamento em 24 a 48 horas, **mas não antes**.
+* _Tabaco._ Coma de 1 a 1 1/2 cigarro ou cerca de 1 colher de chá (uma pitada) de fumo de mascar (tabaco sem fumaça). A nicotina do tabaco matará ou atordoará os vermes por tempo suficiente para o seu organismo expeli-los. Se a infestação for grave, repita o tratamento em 24 a 48 horas, **mas não antes**.
 * _Querosene._ Beba 2 colheres de sopa de querosene, **mas não mais**. Se necessário, você pode repetir esse tratamento em 24 a 48 horas. **Cuidado para não inalar os vapores, pois eles podem causar irritação pulmonar.**
 
 **NOTA:** As técnicas de tratamento com tabaco e querosene são muito perigosas; tenha cuidado.
