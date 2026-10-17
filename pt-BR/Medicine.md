@@ -41,7 +41,7 @@ A maioria das pessoas não consegue beber confortavelmente mais de 1 litro de á
 
 Se você estiver sob estresse físico e mental, ou sujeito a condições severas, aumente a ingestão de água. Beba líquidos suficientes para manter uma produção de urina de pelo menos 0,5 litro a cada 24 horas. A cor da urina é um indicador do nível de hidratação.
 
-Em qualquer situação em que a ingestão de alimentos seja baixa, beba de 6 a 8 litros de água por dia. Num clima extremo, especialmente árido, a pessoa média pode perder de 2,5 a 3,5 litros de água **por hora**. Nesse tipo de clima, você deve beber de 8 a 12 onças (cerca de 240 a 350 ml) de água a cada 30 minutos. É melhor regular a perda de água por meio de ciclos de trabalho e descanso, porque pode ocorrer hiper-hidratação se a ingestão de água ultrapassar 1,5 quarto (cerca de 1,4 litro) por hora. A hiper-hidratação pode causar baixos níveis de sódio no soro, resultando em edema cerebral e pulmonar, o que pode levar à morte.
+Em qualquer situação em que a ingestão de alimentos seja baixa, beba de 6 a 8 litros de água por dia. Num clima extremo, especialmente árido, a pessoa média pode perder de 2,5 a 3,5 litros de água **por hora**. Nesse tipo de clima, você deve beber de 8 a 12 onças (cerca de 250 a 350 mililitros) de água a cada 30 minutos. É melhor regular a perda de água por meio de ciclos de trabalho e descanso, porque pode ocorrer hiper-hidratação se a ingestão de água ultrapassar 1,5 quarto (cerca de 1,4 litro) por hora. A hiper-hidratação pode causar baixos níveis de sódio no soro, resultando em edema cerebral e pulmonar, o que pode levar à morte.
 
 Com a perda de água há também perda de eletrólitos (sais do corpo). A dieta média geralmente consegue acompanhar essas perdas, mas, numa situação extrema ou em caso de doença, são necessárias fontes adicionais. Você deve manter a ingestão de carboidratos e de outros eletrólitos necessários.
 
@@ -53,7 +53,7 @@ Você pode preparar uma bebida de Sais de Reidratação Oral (SRO) para repor os
 
 De todos os problemas físicos encontrados numa situação de sobrevivência, a perda de água é o mais evitável. A seguir estão as orientações básicas para a prevenção da desidratação:
 
-* _Beba sempre água ao comer._ A água é usada como parte do processo de digestão e, sem ela, pode haver desidratação.
+* _Beba sempre água ao comer._ A água é usada como parte do processo de digestão, e comer sem beber pode levar à desidratação.
 * _Aclimate-se._ O corpo funciona com mais eficiência em condições extremas quando está aclimatado.
 * _Conserve o suor, não a água._ Limite as atividades que provocam suor, mas beba água.
 * _Racione a água._ Até encontrar uma fonte adequada, racione o seu suor, não a sua água. Limite a atividade e o ganho ou a perda de calor.
@@ -181,7 +181,7 @@ Controle o pânico, tanto o seu quanto o da vítima. Tranquilize-a e tente mant�
 Você pode abrir uma via aérea e mantê-la aberta seguindo estes passos:
 
 * _Passo 1._ Verifique se a vítima tem obstrução parcial ou completa da via aérea. Se ela consegue tossir ou falar, deixe que elimine a obstrução naturalmente. Fique por perto, tranquilize a vítima e esteja pronto para desobstruir a via aérea dela e fazer respiração boca a boca caso ela fique inconsciente. Se a via aérea dela estiver completamente obstruída, aplique compressões abdominais até a obstrução ser eliminada.
-* _Passo 2._ Com um dedo, varra rapidamente a boca da vítima para retirar quaisquer objetos estranhos, dentes quebrados, dentaduras e areia.
+* _Passo 2._ Olhe dentro da boca da vítima e retire quaisquer objetos estranhos, dentes quebrados, dentaduras ou areia que você consiga ver e alcançar com facilidade. Não faça a varredura às cegas com o dedo, pois isso pode empurrar um objeto mais para dentro da via aérea.
 * _Passo 3._ Usando a manobra de tração da mandíbula, segure os ângulos da mandíbula inferior da vítima e levante com as duas mãos, uma de cada lado, movendo a mandíbula para a frente. Para ter estabilidade, apoie os cotovelos na superfície em que a vítima está deitada. Se os lábios dela estiverem fechados, abra suavemente o lábio inferior com o polegar. 
 
 <a name="fig4-1"></a>![Figura 4-1\. Manobra de Tração da Mandíbula](https://github.com/ligi/SurvivalManual/assets/1590519/26e212fb-23a1-48cf-b9c1-f4b66a57c01d) <!-- https://raw.githubusercontent.com/inferno986return/SurvivalManual-ebook/main/e-book/OEBPS/images/basic_medicine/fig04-01.png -->
@@ -245,19 +245,19 @@ Você pode estancar imediatamente uma hemorragia grave ou reduzi-la aplicando pr
 
 **Torniquete**
 
-Use um torniquete somente quando a pressão direta sobre o ponto de sangramento e todos os outros métodos não tiverem controlado a hemorragia. Se você deixar um torniquete no lugar por tempo demais, o dano aos tecidos pode evoluir para gangrena, com perda posterior do membro. Um torniquete aplicado de forma inadequada também pode causar dano permanente aos nervos e a outros tecidos no local da constrição. Se for necessário usar um torniquete, coloque-o em volta do membro, entre a ferida e o coração, de 5 a 10 centímetros (2 a 4 polegadas) acima do local da ferida. Nunca o coloque diretamente sobre a ferida ou sobre uma fratura. A [Figura 4-4](#fig4-4) explica como aplicar um torniquete.
+Use um torniquete quando o sangramento de um braço ou de uma perna ameaçar a vida (sangue em jato, ou sangue encharcando rapidamente os curativos) e a pressão direta firme não o controlar. Aplique-o sem demora, pois uma pessoa pode morrer de hemorragia em poucos minutos. Um torniquete aplicado de forma inadequada pode lesar nervos e outros tecidos no local da constrição, e um torniquete mantido por muitas horas pode custar o membro, mas esses riscos são muito menores que o risco de morrer por perda de sangue. Coloque-o em volta do membro, entre a ferida e o coração, de 5 a 10 centímetros (2 a 4 polegadas) acima do local da ferida, e aperte-o até o sangramento parar. Nunca o coloque diretamente sobre a ferida ou sobre uma fratura. A [Figura 4-4](#fig4-4) explica como aplicar um torniquete.
 
 <a name="fig4-4"></a>![Figura 4-4\. Aplicação do Torniquete](fig04-04.png)
 
 **Figura 4-4\. Aplicação do Torniquete**
 
-Depois de fixar o torniquete, limpe a ferida e faça o curativo. Um sobrevivente isolado **não** remove nem afrouxa um torniquete aplicado. No entanto, em um sistema de duplas, o parceiro pode soltar a pressão do torniquete a cada 10 a 15 minutos, por 1 ou 2 minutos, para deixar o sangue fluir para o restante do membro e evitar a perda do membro.
+Depois de fixar o torniquete, anote a hora em que o aplicou (escreva no próprio torniquete ou na testa da vítima) e, em seguida, limpe a ferida e faça o curativo. **Não** afrouxe nem solte o torniquete para deixar o sangue fluir para o membro. Soltá-lo a cada poucos minutos, como manuais antigos recomendavam, causa mais perda de sangue e não é mais recomendado. Mantenha-o no lugar até a vítima chegar ao atendimento médico; somente pessoal médico treinado deve removê-lo.
 
 **PREVINA E TRATE O CHOQUE**
 
 Antecipe o choque em todas as pessoas feridas. Trate todas as pessoas feridas da seguinte forma, independentemente dos sintomas que apareçam ([Figura 4-5](#fig4-5)):
 
-* Se a vítima estiver consciente, coloque-a numa superfície plana com os membros inferiores elevados de 15 a 20 centímetros (6 a 8 polegadas).
+* Se a vítima estiver consciente, coloque-a numa superfície plana com os membros inferiores elevados de 15 a 20 centímetros (6 a 8 polegadas), a menos que você suspeite de lesão na cabeça, no pescoço, na coluna ou nas pernas.
 * Se a vítima estiver inconsciente, coloque-a de lado ou de bruços, com a cabeça virada para um lado, para evitar que ela se engasgue com vômito, sangue ou outros líquidos.
 * Se você não tiver certeza da melhor posição, coloque a vítima deitada totalmente na horizontal. Depois que a vítima estiver em posição de choque, não a mova.
 * Mantenha o calor do corpo isolando a vítima do ambiente e, em alguns casos, aplicando calor externo.
@@ -286,7 +286,7 @@ A fratura fechada não tem feridas abertas. Siga as orientações de imobilizaç
 
 Os sinais e sintomas de uma fratura são dor, dor à palpação, alteração da cor, deformidade com inchaço, perda de função e crepitação (um som ou sensação que ocorre quando as extremidades do osso quebrado se esfregam).
 
-Os perigos de uma fratura são o rompimento ou a compressão de um nervo ou vaso sanguíneo no local da fratura. Por esse motivo, deve-se manipular o mínimo possível, e apenas com muito cuidado. Se você notar que a área abaixo da fratura está ficando dormente, inchada, fria ao toque ou pálida, e a vítima mostrar sinais de choque, um vaso importante pode ter sido rompido. Você deve controlar essa hemorragia interna. Reduza a fratura, trate a vítima para o choque e reponha os líquidos perdidos.
+Os perigos de uma fratura são o rompimento ou a compressão de um nervo ou vaso sanguíneo no local da fratura. Por esse motivo, deve-se manipular o mínimo possível, e apenas com muito cuidado. Se você notar que a área abaixo da fratura está ficando dormente, inchada, fria ao toque ou pálida, e a vítima mostrar sinais de choque, um vaso importante pode ter sido rompido. Você deve controlar essa hemorragia interna. Se o socorro médico estiver longe, endireite o membro com cuidado, aplicando tração firme e contínua para restabelecer a circulação; depois, imobilize-o com uma tala, trate a vítima para o choque e reponha os líquidos perdidos. Se o socorro puder ser alcançado em pouco tempo, imobilize o membro na posição em que o encontrou.
 
 Muitas vezes é preciso manter a tração durante o processo de imobilização e cicatrização. Você pode puxar eficazmente, com a mão, ossos menores, como os do braço ou da parte inferior da perna. Você pode criar tração encaixando uma mão ou um pé na bifurcação em V de uma árvore e empurrando a árvore com a outra extremidade. Depois você pode imobilizar a fratura.
 
@@ -308,7 +308,7 @@ Músculos fortes mantêm o osso da coxa (fêmur) quebrado no lugar, o que dificu
 
 **LUXAÇÕES**
 
-Luxações são separações das articulações dos ossos que fazem os ossos saírem do alinhamento correto. Esses desalinhamentos podem ser extremamente dolorosos e podem causar comprometimento da função nervosa ou circulatória abaixo da área afetada. Você deve recolocar essas articulações em alinhamento o mais rápido possível.
+Luxações são separações das articulações dos ossos que fazem os ossos saírem do alinhamento correto. Esses desalinhamentos podem ser extremamente dolorosos e podem causar comprometimento da função nervosa ou circulatória abaixo da área afetada. Se o socorro médico puder ser alcançado, imobilize a articulação na posição em que a encontrou. Só tente recolocá-la no alinhamento se o socorro estiver a dias de distância, ou se o membro abaixo da articulação ficar frio, pálido ou dormente. Nunca force uma articulação.
 
 Os sinais e sintomas de luxações são dor na articulação, dor à palpação, inchaço, alteração da cor, amplitude de movimento limitada e deformidade da articulação. Você trata as luxações por redução, imobilização e reabilitação.
 
@@ -409,23 +409,22 @@ Dificuldade para respirar, paralisia, fraqueza, contrações musculares e dormê
 Se você determinar que uma cobra peçonhenta picou um indivíduo, siga estes passos:
 
 * Tranquilize a vítima e mantenha-a imóvel.
-* Coloque a vítima em posição de choque e force a ingestão de líquidos ou dê-os por via intravenosa (IV).
+* Trate o choque. Dê líquidos pela boca somente se a vítima estiver consciente e conseguir engolir, ou dê-os por via intravenosa (IV).
 * Remova relógios, anéis, pulseiras ou outros itens que apertem.
 * Limpe a área da picada.
 * Mantenha a via aérea (especialmente se a picada for perto do rosto ou do pescoço) e esteja preparado para fazer respiração boca a boca ou RCP.
-* Use uma faixa constritora entre a ferida e o coração.
-* Imobilize o local.
-* Remova o veneno o mais rápido possível usando um dispositivo mecânico de sucção. Não aperte o local da picada.
+* Imobilize o membro picado com uma tala e mantenha-o mais ou menos na altura do coração. Não aperte o local da picada.
+* Em picadas de najas, kraits, mambas, corais, serpentes marinhas e outras cobras de veneno neurotóxico, enrole uma atadura elástica larga com firmeza sobre a picada e ao longo de todo o membro (imobilização por pressão), tão apertada quanto para uma entorse. Não faça isso em picadas de víboras e serpentes da família das jararacas e cascavéis, pois pode agravar a lesão em volta da picada.
+* Leve a vítima ao atendimento médico, onde ela pode receber soro antiofídico, o mais rápido possível. Carregue a vítima se puder; caminhar acelera a propagação do veneno.
 
-Você também deve se lembrar de quatro orientações muito importantes durante o tratamento de picadas de cobra. **Não**:
+Você também deve se lembrar destas orientações muito importantes durante o tratamento de picadas de cobra. **Não**:
 
-* Dar à vítima bebidas alcoólicas ou produtos de tabaco. Nunca dê atropina! - Dar morfina ou outros depressores do sistema nervoso central (SNC).
-* Fazer cortes profundos no local da picada. Cortar abre capilares, que por sua vez abrem uma via direta para o veneno e a infecção chegarem à corrente sanguínea.
-
-**NOTA:** Se o tratamento médico estiver a mais de 1 hora de distância, faça uma incisão (de no máximo 6 milímetros [1/4 de polegada] de comprimento e no máximo 3 milímetros [1/8 de polegada] de profundidade) sobre cada perfuração, cortando apenas fundo o bastante para alargar a abertura da presa, mas só através da primeira ou da segunda camada de pele. Coloque uma ventosa sobre a picada de modo a obter uma boa vedação a vácuo. Faça sucção no local da picada 3 a 4 vezes. Faça sucção por **NO MÍNIMO 30 MINUTOS**. Use a sucção com a boca **somente** como último recurso e **somente** se você não tiver feridas abertas na boca. Cuspa fora o sangue envenenado e enxágue a boca com água. Esse método retirará de 25 a 30 por cento do veneno.
-
-* Não colocar as mãos no rosto nem esfregar os olhos, pois pode haver veneno nas suas mãos. O veneno pode causar cegueira.
-* Estourar as bolhas grandes que se formam ao redor do local da picada.
+* Dar à vítima bebidas alcoólicas, produtos de tabaco, atropina, morfina ou outros depressores do sistema nervoso central (SNC).
+* Fazer qualquer corte no local da picada. Cortar não remove o veneno e abre capilares, que por sua vez abrem uma via direta para o veneno e a infecção chegarem à corrente sanguínea.
+* Tentar sugar o veneno, com a boca ou com um dispositivo de sucção. A sucção remove quase nada de veneno e lesa os tecidos.
+* Aplicar torniquete, faixa constritora, gelo ou calor na picada.
+* Colocar as mãos no rosto ou esfregar os olhos, pois pode haver veneno nas suas mãos. O veneno pode causar cegueira.
+* Estourar as bolhas que se formam ao redor do local da picada.
 
 Depois de cuidar da vítima como descrito acima, tome as seguintes medidas para minimizar os efeitos locais:
 
@@ -447,7 +446,7 @@ Cuidando adequadamente da ferida, você pode reduzir a contaminação adicional 
 * Removendo ou cortando a roupa que está sobre a ferida.
 * Procurando sempre uma ferida de saída, se um objeto cortante, um tiro ou um projétil causou a ferida.
 * Limpando bem a pele ao redor da ferida.
-* Enxaguando (sem esfregar) a ferida com grandes quantidades de água sob pressão. Você pode usar urina fresca se não houver água disponível.
+* Enxaguando (sem esfregar) a ferida com grandes quantidades de água sob pressão. Use a água mais limpa que você tiver, de preferência fervida ou desinfetada. Não use urina.
 
 O método de "tratamento aberto" é a maneira mais segura de tratar feridas em situações de sobrevivência. Não tente fechar nenhuma ferida por sutura ou procedimentos semelhantes. Deixe a ferida aberta para permitir a drenagem de qualquer pus resultante de infecção. Enquanto a ferida puder drenar, em geral ela não se tornará uma ameaça à vida, não importa quão desagradável pareça ou cheire.
 
@@ -476,7 +475,7 @@ Se você não tiver antibióticos e a ferida estiver gravemente infectada, não 
 * Verifique diariamente se há larvas.
 * Quando as larvas surgirem, mantenha a ferida coberta, mas verifique diariamente.
 * Remova todas as larvas quando elas tiverem limpado todo o tecido morto e antes de começarem a atacar o tecido sadio. Dor aumentada e sangue vermelho vivo na ferida indicam que as larvas chegaram ao tecido sadio.
-* Irrigue a ferida repetidamente com água estéril ou urina fresca para remover as larvas.
+* Irrigue a ferida repetidamente com água estéril ou fervida para remover as larvas.
 * Verifique a ferida a cada 4 horas durante vários dias para garantir que todas as larvas foram removidas.
 * Faça a bandagem da ferida e trate-a como qualquer outra ferida. Ela deve cicatrizar normalmente.
 
@@ -518,14 +517,14 @@ Lembre-se: trate as erupções como feridas abertas; limpe-as e faça curativo d
 
 O seguinte tratamento de campo para queimaduras alivia um pouco a dor, parece ajudar a acelerar a cicatrização e oferece alguma proteção contra infecção:
 
-* Primeiro, interrompa o processo de queimadura. Apague o fogo removendo a roupa, jogando água ou areia, ou rolando no chão. Resfrie a pele queimada com gelo ou água. Em queimaduras causadas por fósforo branco, retire o fósforo branco com pinças. Não jogue água.
+* Primeiro, interrompa o processo de queimadura. Apague o fogo removendo a roupa, jogando água ou areia, ou rolando no chão. Resfrie a pele queimada com água fresca (não gelada), corrente ou despejada, por pelo menos 20 minutos. Não use gelo; ele lesa ainda mais a pele e pode causar hipotermia. Em queimaduras causadas por fósforo branco, retire o fósforo branco com pinças. Não jogue água.
 * Mergulhe curativos ou panos limpos por 10 minutos numa solução fervente de ácido tânico (obtida de chá, da casca interna de árvores de madeira de lei ou de bolotas fervidas em água).
 * Esfrie os curativos ou panos limpos e aplique sobre as queimaduras. O açúcar e o mel também funcionam para queimaduras, sendo o mel especialmente eficaz para promover o crescimento de pele nova e impedir infecções. Use ambos como faria numa ferida aberta, acima.
 * Trate como uma ferida aberta.
 * Reponha a perda de líquidos. A reposição de líquidos pode ser feita por via oral (preferível) e por via intravenosa (quando houver recursos disponíveis). Um método alternativo pelo qual a reidratação pode ser feita é a via retal. Os líquidos não precisam ser estéreis, apenas purificados. Uma pessoa pode absorver eficazmente cerca de 1 a 1,5 litro por hora usando um tubo para levar líquidos à ampola retal.
 * Mantenha a via aérea aberta.
 * Trate o choque.
-* Considere usar morfina, a menos que as queimaduras sejam perto do rosto.
+* Dê analgésicos se você os tiver. Morfina e outros analgésicos fortes devem ser dados somente por pessoal treinado.
 
 ### LESÕES AMBIENTAIS
 
@@ -581,7 +580,7 @@ O tratamento imediato é a chave. Leve a vítima para o melhor abrigo possível,
 
 Uma doença comum e debilitante causada por mudança de água e de alimentos, consumo de água contaminada, ingestão de alimentos estragados, cansaço e uso de pratos sujos. Você pode evitar a maioria dessas causas praticando medicina preventiva. No entanto, se tiver diarreia e não tiver medicamento antidiarreico, um dos seguintes tratamentos pode ser eficaz:
 
-* Limite a ingestão de líquidos por 24 horas.
+* Continue bebendo. Tome goles pequenos e frequentes de água tratada, de preferência um soro de reidratação oral: 6 colheres de chá rasas de açúcar e 1/2 colher de chá rasa de sal dissolvidas em 1 litro de água tratada. A diarreia pode causar desidratação perigosa rapidamente.
 * Beba uma xícara de uma solução forte de chá a cada 2 horas até a diarreia diminuir ou parar. O ácido tânico do chá ajuda a controlar a diarreia. Ferva a casca interna de uma árvore de madeira de lei por 2 horas ou mais para liberar o ácido tânico.
 * Faça uma solução com um punhado de giz moído, carvão ou ossos secos e água tratada. Se tiver bagaço (polpa) de maçã ou cascas de frutas cítricas, acrescente uma porção igual à mistura para torná-la mais eficaz. Tome 2 colheres de sopa da solução a cada 2 horas até a diarreia diminuir ou parar.
 
@@ -589,11 +588,7 @@ Uma doença comum e debilitante causada por mudança de água e de alimentos, co
 
 Você geralmente pode evitar infestações por vermes e outros parasitas intestinais se tomar medidas preventivas. Por exemplo, nunca ande descalço. A maneira mais eficaz de prevenir parasitas intestinais é evitar carne crua, nunca comer verduras cruas contaminadas por esgoto bruto e procurar não usar dejetos humanos como fertilizante. No entanto, se você ficar infestado e não tiver o medicamento adequado, pode usar remédios caseiros. Lembre-se de que esses remédios caseiros funcionam pelo princípio de mudar o ambiente do trato gastrointestinal. Os seguintes são remédios caseiros que você poderia usar:
 
-* _Água salgada._ Dissolva 4 colheres de sopa de sal em 1 litro de água e beba. Não repita esse tratamento.
-* _Tabaco._ Coma de 1 a 1 1/2 cigarro ou cerca de 1 colher de chá (uma pitada) de fumo de mascar (tabaco sem fumaça). A nicotina do tabaco matará ou atordoará os vermes por tempo suficiente para o seu organismo expeli-los. Se a infestação for grave, repita o tratamento em 24 a 48 horas, **mas não antes**.
-* _Querosene._ Beba 2 colheres de sopa de querosene, **mas não mais**. Se necessário, você pode repetir esse tratamento em 24 a 48 horas. **Cuidado para não inalar os vapores, pois eles podem causar irritação pulmonar.**
-
-**NOTA:** As técnicas de tratamento com tabaco e querosene são muito perigosas; tenha cuidado.
+**ATENÇÃO:** Não beba querosene nem água muito salgada, e não coma tabaco, para tratar vermes. Esses remédios antigos podem causar envenenamento, lesão pulmonar ou níveis perigosamente altos de sal no sangue.
 
 * _Pimentas._ As pimentas só são eficazes se fizerem parte constante da sua dieta. Você pode comê-las cruas ou colocá-las em sopas ou em pratos de arroz e de carne. Elas criam um ambiente que impede a fixação dos parasitas.
 * _Alho._ Pique ou amasse 4 dentes, misture com 1 copo de líquido e beba diariamente por 3 semanas.

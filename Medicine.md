@@ -39,7 +39,7 @@ Most people cannot comfortably drink more than 1 liter of water at a time. So, e
 
 If you are under physical and mental stress, or subject to severe conditions, increase your water intake. Drink enough liquids to maintain a urine output of at least 0.5 liters every 24 hours. Urine color is one indicator of hydration levels.
 
-In any situation where food intake is low, drink 6 to 8 liters of water per day. In an extreme climate, especially an arid one, the average person can lose 2.5 to 3.5 liters of water **per hour**. In this type of climate, you should drink 8 to 12 ounces of water every 30 minutes. It is better to regulate water loss through work or rest cycles because overhydration can occur if water intake exceeds 1.5 quarts per hour. Overhydration can cause low serum sodium levels resulting in cerebral and pulmonary edema, which can lead to death.
+In any situation where food intake is low, drink 6 to 8 liters of water per day. In an extreme climate, especially an arid one, the average person can lose 2.5 to 3.5 liters of water **per hour**. In this type of climate, you should drink 8 to 12 ounces (about 250 to 350 milliliters) of water every 30 minutes. It is better to regulate water loss through work or rest cycles because overhydration can occur if water intake exceeds 1.5 quarts (about 1.4 liters) per hour. Overhydration can cause low serum sodium levels resulting in cerebral and pulmonary edema, which can lead to death.
 
 With the loss of water there is also a loss of electrolytes (body salts). The average diet can usually keep up with these losses, but in an extreme situation or illness, additional sources are necessary. You should maintain an intake of carbohydrates and other necessary electrolytes.
 
@@ -51,7 +51,7 @@ You can make an Oral Rehydration Salts (ORS) drink to replace lost salts after s
 
 Of all the physical problems encountered in a survival situation, the loss of water is the most preventable. The following are basic guidelines for the prevention of dehydration:
 
-* _Always drink water when eating._ Water is used as a part of the digestion process and can lead to dehydration.
+* _Always drink water when eating._ Water is used as a part of the digestion process, and eating without drinking can lead to dehydration.
 * _Acclimatize._ The body performs more efficiently in extreme conditions when acclimatized.
 * _Conserve sweat, not water._ Limit sweat-producing activities but drink water.
 * _Ration water._ Until you find a suitable source, ration your sweat, not your water. Limit activity and heat gain or loss.
@@ -179,7 +179,7 @@ Control panic, both your own and the victim's. Reassure him and try to keep him 
 You can open an airway and maintain it by using the following steps:
 
 * _Step 1._ You should check to see if the victim has a partial or complete airway obstruction. If he can cough or speak, allow him to clear the obstruction naturally. Stand by, reassure the victim, and be ready to clear his airway and perform mouth-to-mouth resuscitation should he become unconscious. If his airway is completely obstructed, administer abdominal thrusts until the obstruction is cleared.
-* _Step 2._ Using a finger, quickly sweep the victim's mouth clear of any foreign objects, broken teeth, dentures, and sand.
+* _Step 2._ Look inside the victim's mouth and remove any foreign objects, broken teeth, dentures, or sand that you can see and reach easily. Do not sweep blindly with your finger, as it can push an object deeper into the airway.
 * _Step 3._ Using the jaw thrust method, grasp the angles of the victim's lower jaw and lift with both hands, one on each side, moving the jaw forward. For stability, rest your elbows on the surface on which the victim is lying. If his lips are closed, gently open the lower lip with your thumb. 
 
 <a name="fig4-1"></a>![Figure 4-1\. Jaw Thrust Method](https://github.com/ligi/SurvivalManual/assets/1590519/26e212fb-23a1-48cf-b9c1-f4b66a57c01d) <!-- https://raw.githubusercontent.com/inferno986return/SurvivalManual-ebook/main/e-book/OEBPS/images/basic_medicine/fig04-01.png -->
@@ -243,19 +243,19 @@ You can stop major bleeding immediately or slow it down by applying pressure wit
 
 **Tourniquet**
 
-Use a tourniquet only when direct pressure over the bleeding point and all other methods did not control the bleeding. If you leave a tourniquet in place too long, the damage to the tissues can progress to gangrene, with a loss of the limb later. An improperly applied tourniquet can also cause permanent damage to nerves and other tissues at the site of the constriction. If you must use a tourniquet, place it around the extremity, between the wound and the heart, 5 to 10 centimeters (2 to 4 inches) above the wound site. Never place it directly over the wound or a fracture. [Figure 4-4](#fig4-4) explains how to apply a tourniquet.
+Use a tourniquet when bleeding from an arm or leg is life-threatening (spurting blood, or blood quickly soaking through dressings) and firm direct pressure does not control it. Apply it without delay, as a person can bleed to death within minutes. An improperly applied tourniquet can damage nerves and other tissues at the site of the constriction, and a tourniquet left on for many hours can cost the limb, but these risks are far smaller than the risk of dying from blood loss. Place it around the extremity, between the wound and the heart, 5 to 10 centimeters (2 to 4 inches) above the wound site, and tighten it until the bleeding stops. Never place it directly over the wound or a fracture. [Figure 4-4](#fig4-4) explains how to apply a tourniquet.
 
 <a name="fig4-4"></a>![Figure 4-4\. Application of Tourniquet](fig04-04.png)
 
 **Figure 4-4\. Application of Tourniquet**
 
-After you secure the tourniquet, clean and bandage the wound. A lone survivor **does not** remove or release an applied tourniquet. However, in a buddy system, the buddy can release the tourniquet pressure every 10 to 15 minutes for 1 or 2 minutes to let blood flow to the rest of the extremity to prevent limb loss.
+After you secure the tourniquet, note the time you applied it (write it on the tourniquet or on the victim's forehead), then clean and bandage the wound. **Do not** loosen or release a tourniquet to let blood flow to the limb. Releasing it every few minutes, as older manuals advised, causes more blood loss and is no longer recommended. Leave it in place until the victim reaches medical care; only trained medical personnel should remove it.
 
 **PREVENT AND TREAT SHOCK**
 
 Anticipate shock in all injured personnel. Treat all injured persons as follows, regardless of what symptoms appear ([Figure 4-5](#fig4-5)):
 
-* If the victim is conscious, place him on a level surface with the lower extremities elevated 15 to 20 centimeters (6 to 8 inches).
+* If the victim is conscious, place him on a level surface with the lower extremities elevated 15 to 20 centimeters (6 to 8 inches), unless you suspect a head, neck, spine, or leg injury.
 * If the victim is unconscious, place him on his side or abdomen with his head turned to one side to prevent choking on vomit, blood, or other fluids.
 * If you are unsure of the best position, place the victim perfectly flat. Once the victim is in a shock position, do not move him.
 * Maintain body heat by insulating the victim from the surroundings and, in some instances, applying external heat.
@@ -284,7 +284,7 @@ The closed fracture has no open wounds. Follow the guidelines for immobilization
 
 The signs and symptoms of a fracture are pain, tenderness, discoloration, swelling deformity, loss of function, and grating (a sound or feeling that occurs when broken bone ends rub together).
 
-The dangers with a fracture are the severing or the compression of a nerve or blood vessel at the site of fracture. For this reason minimum manipulation should be done, and only very cautiously. If you notice the area below the break becoming numb, swollen, cool to the touch, or turning pale, and the victim showing signs of shock, a major vessel may have been severed. You must control this internal bleeding. Reset the fracture, treat the victim for shock, and replace lost fluids.
+The dangers with a fracture are the severing or the compression of a nerve or blood vessel at the site of fracture. For this reason minimum manipulation should be done, and only very cautiously. If you notice the area below the break becoming numb, swollen, cool to the touch, or turning pale, and the victim showing signs of shock, a major vessel may have been severed. You must control this internal bleeding. If medical help is far away, gently straighten the limb with steady traction to restore circulation, then splint it, treat the victim for shock, and replace lost fluids. If help can be reached soon, splint the limb in the position you found it.
 
 Often you must maintain traction during the splinting and healing process. You can effectively pull smaller bones such as the arm or lower leg by hand. You can create traction by wedging a hand or foot in the V-notch of a tree and pushing against the tree with the other extremity. You can then splint the break.
 
@@ -306,7 +306,7 @@ Strong muscles hold a broken thighbone (femur) in place making it difficult to m
 
 **DISLOCATIONS**
 
-Dislocations are the separations of bone joints causing the bones to go out of proper alignment. These misalignments can be extremely painful and can cause an impairment of nerve or circulatory function below the area affected. You must place these joints back into alignment as quickly as possible.
+Dislocations are the separations of bone joints causing the bones to go out of proper alignment. These misalignments can be extremely painful and can cause an impairment of nerve or circulatory function below the area affected. If medical help can be reached, splint the joint in the position you found it. Attempt to put the joint back into alignment only if help is days away, or if the limb below the joint becomes cold, pale, or numb. Never force a joint.
 
 Signs and symptoms of dislocations are joint pain, tenderness, swelling, discoloration, limited range of motion, and deformity of the joint. You treat dislocations by reduction, immobilization, and rehabilitation.
 
@@ -407,23 +407,22 @@ Breathing difficulty, paralysis, weakness, twitching, and numbness are also sign
 If you determine that a poisonous snake bit an individual, take the following steps:
 
 * Reassure the victim and keep him still.
-* Set up for shock and force fluids or give by intravenous (IV) means.
+* Treat for shock. Give fluids by mouth only if the victim is conscious and able to swallow, or give them by intravenous (IV) means.
 * Remove watches, rings, bracelets, or other constricting items.
 * Clean the bite area.
 * Maintain an airway (especially if bitten near the face or neck) and be prepared to administer mouth-to-mouth resuscitation or CPR.
-* Use a constricting band between the wound and the heart.
-* Immobilize the site.
-* Remove the poison as soon as possible by using a mechanical suction device. Do not squeeze the site of the bite.
+* Immobilize the bitten limb with a splint and keep it at about the level of the heart. Do not squeeze the site of the bite.
+* For bites from cobras, kraits, mambas, coral snakes, sea snakes, and other snakes with neurotoxic venom, wrap a broad elastic bandage firmly over the bite and up the whole limb (pressure immobilization), as tight as for a sprain. Do not do this for vipers and pit vipers, where it can worsen the damage around the bite.
+* Get the victim to medical care, where antivenom can be given, as soon as possible. Carry the victim if you can; walking speeds the spread of venom.
 
-You should also remember four very important guidelines during the treatment of snakebites. **Do not**:
+You should also remember these very important guidelines during the treatment of snakebites. **Do not**:
 
-* Give the victim alcoholic beverages or tobacco products. Never give atropine! - Give morphine or other central nervous system (CNS) depressors.
-* Make any deep cuts at the bite site. Cutting opens capillaries that in turn open a direct route into the blood stream for venom and infection.
-
-**NOTE:** If medical treatment is over 1 hour away, make an incision (no longer than 6 millimeters [1/4 inch] and no deeper than 3 millimeters [1/8 inch]) over each puncture, cutting just deep enough to enlarge the fang opening, but only through the first or second layer of skin. Place a suction cup over the bite so that you have a good vacuum seal. Suction the bite site 3 to 4 times. Suction for a **MINIMUM of 30 MINUTES**. Use mouth suction **only** as a last resort and **only** if you do not have open sores in your mouth. Spit the envenomed blood out and rinse your mouth with water. This method will draw out 25 to 30 percent of the venom.
-
-* Don't put your hands on your face or rub your eyes, as venom may be on your hands. Venom may cause blindness.
-* Break open the large blisters that form around the bite site.
+* Give the victim alcoholic beverages, tobacco products, atropine, morphine, or other central nervous system (CNS) depressants.
+* Make any cuts at the bite site. Cutting does not remove venom, and it opens capillaries that in turn open a direct route into the blood stream for venom and infection.
+* Try to suck out the venom, by mouth or with a suction device. Suction removes almost no venom and damages the tissue.
+* Apply a tourniquet, a constricting band, ice, or heat to the bite.
+* Put your hands on your face or rub your eyes, as venom may be on your hands. Venom may cause blindness.
+* Break open the blisters that form around the bite site.
 
 After caring for the victim as described above, take the following actions to minimize local effects:
 
@@ -445,7 +444,7 @@ By taking proper care of the wound you can reduce further contamination and prom
 * Removing or cutting clothing away from the wound.
 * Always looking for an exit wound if a sharp object, gunshot, or projectile caused a wound.
 * Thoroughly cleaning the skin around the wound.
-* Rinsing (not scrubbing) the wound with large amounts of water under pressure. You can use fresh urine if water is not available.
+* Rinsing (not scrubbing) the wound with large amounts of water under pressure. Use the cleanest water you have, ideally boiled or disinfected. Do not use urine.
 
 The "open treatment" method is the safest way to manage wounds in survival situations. Do not try to close any wound by suturing or similar procedures. Leave the wound open to allow the drainage of any pus resulting from infection. As long as the wound can drain, it generally will not become life-threatening, regardless of how unpleasant it looks or smells.
 
@@ -474,7 +473,7 @@ If you do not have antibiotics and the wound has become severely infected, does 
 * Check daily for maggots.
 * Once maggots develop, keep wound covered but check daily.
 * Remove all maggots when they have cleaned out all dead tissue and before they start on healthy tissue. Increased pain and bright red blood in the wound indicate that the maggots have reached healthy tissue.
-* Flush the wound repeatedly with sterile water or fresh urine to remove the maggots.
+* Flush the wound repeatedly with sterile or boiled water to remove the maggots.
 * Check the wound every 4 hours for several days to ensure all maggots have been removed.
 * Bandage the wound and treat it as any other wound. It should heal normally.
 
@@ -516,14 +515,14 @@ Remember, treat rashes as open wounds; clean and dress them daily. There are man
 
 The following field treatment for burns relieves the pain somewhat, seems to help speed healing, and offers some protection against infection:
 
-* First, stop the burning process. Put out the fire by removing clothing, dousing with water or sand, or by rolling on the ground. Cool the burning skin with ice or water. For burns caused by white phosphorous, pick out the white phosphorous with tweezers. Do not douse with water.
+* First, stop the burning process. Put out the fire by removing clothing, dousing with water or sand, or by rolling on the ground. Cool the burned skin with cool (not ice-cold) running or poured water for at least 20 minutes. Do not use ice; it damages the skin further and can cause hypothermia. For burns caused by white phosphorous, pick out the white phosphorous with tweezers. Do not douse with water.
 * Soak dressings or clean rags for 10 minutes in a boiling tannic acid solution (obtained from tea, inner bark of hardwood trees, or acorns boiled in water).
 * Cool the dressings or clean rags and apply over burns. Sugar and honey also work for burns with honey being especially effective at promoting new skin growth and stopping infections. Use both as you would in an open wound above.
 * Treat as an open wound.
 * Replace fluid loss. Fluid replacement can be achieved through oral (preferred) and intravenous routes (when resources are available). One alternate method through which rehydration can be achieved is through the rectal route. Fluids do not need to be sterile, only purified. A person can effectively absorb approximately 1 to 1.5 liters per hour by using a tube to deliver fluids into the rectal vault.
 * Maintain open airway.
 * Treat for shock.
-* Consider using morphine, unless the burns are near the face.
+* Give pain medication if you have it. Morphine and other strong painkillers should be given only by trained personnel.
 
 ### ENVIRONMENTAL INJURIES
 
@@ -579,7 +578,7 @@ Immediate treatment is the key. Move the victim to the best shelter possible awa
 
 A common, debilitating ailment caused by changing water and food, drinking contaminated water, eating spoiled food, becoming fatigued, and using dirty dishes. You can avoid most of these causes by practicing preventive medicine. However, if you get diarrhea and do not have antidiarrheal medicine, one of the following treatments may be effective:
 
-* Limit your intake of fluids for 24 hours.
+* Keep drinking. Take small, frequent sips of treated water, ideally an oral rehydration solution: 6 level teaspoons of sugar and 1/2 level teaspoon of salt dissolved in 1 liter of treated water. Diarrhea can quickly cause dangerous dehydration.
 * Drink one cup of a strong tea solution every 2 hours until the diarrhea slows or stops. The tannic acid in the tea helps to control the diarrhea. Boil the inner bark of a hardwood tree for 2 hours or more to release the tannic acid.
 * Make a solution of one handful of ground chalk, charcoal, or dried bones and treated water. If you have apple pomace (pulp) or the rinds of citrus fruit, add an equal portion to the mixture to make it more effective. Take 2 tablespoons of the solution every 2 hours until the diarrhea slows or stops.
 
@@ -587,11 +586,7 @@ A common, debilitating ailment caused by changing water and food, drinking conta
 
 You can usually avoid worm infestations and other intestinal parasites if you take preventive measures. For example, never go barefoot. The most effective way to prevent intestinal parasites is to avoid uncooked meat, never eat raw vegetables contaminated by raw sewage, and try not to use human waste as a fertilizer. However, should you become infested and lack proper medicine, you can use home remedies. Keep in mind that these home remedies work on the principle of changing the environment of the gastrointestinal tract. The following are home remedies you could use:
 
-* _Salt water._ Dissolve 4 tablespoons of salt in 1 liter of water and drink. Do not repeat this treatment.
-* _Tobacco._ Eat 1 to 1 1/2 cigarettes or approximately 1 teaspoon (pinch) of smokeless tobacco. The nicotine in the tobacco will kill or stun the worms long enough for your system to pass them. If the infestation is severe, repeat the treatment in 24 to 48 hours, **but no sooner**.
-* _Kerosene._ Drink 2 tablespoons of kerosene, **but no more**. If necessary, you can repeat this treatment in 24 to 48 hours. **Be careful not to inhale the fumes, they may cause lung irritation.**
-
-**NOTE:** Tobacco and kerosene treatment techniques are very dangerous, be careful.
+**WARNING:** Do not drink kerosene or strong salt water, or eat tobacco, to treat worms. These old remedies can cause poisoning, lung damage, or dangerously high salt levels in the blood.
 
 * _Hot peppers._ Peppers are effective only if they are a steady part of your diet. You can eat them raw or put them in soups or rice and meat dishes. They create an environment that is prohibitive to parasitic attachment.
 * _Garlic._ Chop or crush 4 cloves, mix with 1 glass of liquid, and drink daily for 3 weeks.
