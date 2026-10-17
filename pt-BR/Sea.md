@@ -150,7 +150,7 @@ A maioria das balsas dos inventários do Exército e da Força Aérea dos EUA po
 
 <a name="para16-22"></a>16-22\. Para todas as balsas, lembre-se dos cinco As. Estas são as primeiras coisas que você deve fazer se for a primeira pessoa a entrar na balsa:
 
-* Ar (Air) - Verifique se todas as câmaras estão infladas, se todas as válvulas de inflação estão fechadas e se as presilhas do tubo de equalização (encontradas nas balsas para 25, 35 e 46 pessoas) estão fechadas quando totalmente infladas.
+* Ar (Air) - Verifique se todas as câmaras estão infladas, se todas as válvulas de enchimento estão fechadas e se as presilhas do tubo de equalização (encontradas nas balsas para 25, 35 e 46 pessoas) estão fechadas quando totalmente infladas.
 * Assistência (Assistance) - Ajude os outros a entrar na balsa. Retire dos bolsos todos os itens que possam furar e mova os dispositivos de flutuação para a parte de trás do corpo. Use técnicas de embarque adequadas; por exemplo, a alça de embarque na balsa para sete pessoas e as rampas de embarque nas balsas para 25, 35 e 46 pessoas.
 * Âncora (Anchor) - Certifique-se de que a âncora flutuante esteja corretamente lançada. Ela pode ser encontrada a 180 graus do tubo de equalização nas balsas para 25, 35 e 46 pessoas.
 * Acessórios (Accessory bag) - Localize a bolsa de acessórios. Ela estará presa à balsa entre o lado liso do cilindro de CO<sub>2</sub> e a rampa de embarque mais próxima.
@@ -158,7 +158,7 @@ A maioria das balsas dos inventários do Exército e da Força Aérea dos EUA po
 
 **Balsa para uma pessoa**
 
-A balsa para uma pessoa tem inflação da célula principal. Se o cilindro de CO<sub>2</sub> falhar ou se a balsa desenvolver um vazamento, você pode inflá-la com a boca.
+A balsa para uma pessoa tem enchimento da célula principal. Se o cilindro de CO<sub>2</sub> falhar ou se a balsa desenvolver um vazamento, você pode inflá-la com a boca.
 
 O para-respingos funciona como abrigo contra o frio, o vento e a água. Em alguns casos, esse para-respingos serve de isolamento. O fundo isolado da balsa limita a condução do frio, protegendo você da hipotermia ([Figura 16-8](#fig16-8)).
 
@@ -168,7 +168,7 @@ O para-respingos funciona como abrigo contra o frio, o vento e a água. Em algun
 
 Você pode se deslocar com mais eficácia inflando ou esvaziando a balsa para aproveitar o vento ou a corrente. Você pode usar o para-respingos como vela, enquanto os baldes de lastro servem para aumentar o arrasto na água. Você pode usar a âncora flutuante para controlar a velocidade e a direção da balsa.
 
-Há balsas desenvolvidas para uso em áreas táticas que são pretas. Essas balsas se confundem com o fundo do mar. Você pode modificá-las ainda mais para evasão esvaziando-as parcialmente para obter um perfil mais baixo.
+Há balsas desenvolvidas para uso em áreas táticas que são pretas. Essas balsas se confundem com a superfície do mar. Você pode modificá-las ainda mais para evasão esvaziando-as parcialmente para obter um perfil mais baixo.
 
 Um cabo de ligação conecta a balsa para uma pessoa a um paraquedista (sobrevivente) que pousa na água. Você (o sobrevivente) a infla ao pousar. Você não nada até a balsa, mas a puxa até você pelo cabo. A balsa pode cair na água de cabeça para baixo, mas você pode desvirá-la aproximando-se do lado em que o cilindro está preso e virando a balsa. O para-respingos deve estar dentro da balsa para expor as alças de embarque. Siga os cinco As descritos acima, em procedimentos na balsa, ao embarcar na balsa ([Figura 16-9](#fig16-9)).
 
@@ -182,7 +182,7 @@ Se você tem um ferimento no braço, a melhor maneira de embarcar é virar as co
 
 **Figura 16-10\. Outros métodos de embarcar na balsa para uma pessoa**
 
-Em mar agitado, pode ser mais fácil agarrar a extremidade pequena da balsa e, em posição de bruços, chutar e se puxar para dentro dela. Quando estiver deitado de bruços na balsa, lance e ajuste a âncora flutuante. Para sentar-se ereto, talvez seja preciso desconectar um lado do kit de assento e rolar para esse lado. Depois, ajuste o para-respingos. Existem duas variações da balsa para uma pessoa; o modelo melhorado incorpora um para-respingos e um piso infláveis, que proporcionam isolamento adicional. O para-respingos ajuda a mantê-lo seco e aquecido em oceanos frios e protege você do sol em climas quentes ([Figura 16-11](#fig16-11)).
+Em mar agitado, pode ser mais fácil agarrar a extremidade pequena da balsa e, em posição de bruços, bater as pernas e se puxar para dentro dela. Quando estiver deitado de bruços na balsa, lance e ajuste a âncora flutuante. Para sentar-se ereto, talvez seja preciso desconectar um lado do kit de assento e rolar para esse lado. Depois, ajuste o para-respingos. Existem duas variações da balsa para uma pessoa; o modelo melhorado incorpora um para-respingos e um piso infláveis, que proporcionam isolamento adicional. O para-respingos ajuda a mantê-lo seco e aquecido em oceanos frios e protege você do sol em climas quentes ([Figura 16-11](#fig16-11)).
 
 <a name="fig16-11"></a>![Figura 16-11\. Balsa para uma pessoa com o para-respingos inflado](fig16-11.png)
 
@@ -210,7 +210,7 @@ Use a bomba manual para manter firmes as câmaras de flutuação e o banco trans
 
 **Balsas para 25, 35 e 46 pessoas**
 
-Você pode encontrar balsas para 25, 35 ou 46 pessoas em aeronaves de vários lugares ([Figura 16-15](#fig16-15)). A balsa para 20 pessoas foi descontinuada. As balsas ficam guardadas em compartimentos na parte externa da fuselagem, geralmente nas asas, ao lado da metade superior do lado de bombordo (esquerdo) da aeronave. Sempre haverá espaço suficiente nas balsas para acomodar todas as pessoas em cada tipo de aeronave. Se o número de pessoas exceder o máximo de lugares nas balsas, balsas adicionais serão carregadas ao longo da linha central e presas com cintas de catraca ao piso do compartimento de carga. Algumas podem ser lançadas automaticamente da cabine de comando ou de estações dentro da área de carga, geralmente perto do posto do mestre de carga, enquanto outras podem precisar de lançamento manual. Não importa como a balsa caia na água, ela está pronta para o embarque. Um cabo de ligação conecta o kit de acessórios à balsa, e você recupera o kit à mão. Você deve inflar manualmente a câmara central com a bomba manual. Embarque na balsa para 25, 35 ou 46 pessoas a partir da aeronave, se possível. Se não for possível, embarque da seguinte maneira:
+Você pode encontrar balsas para 25, 35 ou 46 pessoas em aeronaves de vários lugares ([Figura 16-15](#fig16-15)). A balsa para 20 pessoas foi descontinuada. As balsas ficam guardadas em compartimentos na parte externa da fuselagem, geralmente nas asas, ao lado da metade superior do lado de bombordo (esquerdo) da aeronave. Sempre haverá espaço suficiente nas balsas para acomodar todas as pessoas em cada tipo de aeronave. Se o número de pessoas exceder o máximo de lugares nas balsas, balsas adicionais serão carregadas ao longo da linha central e presas com cintas de catraca ao piso do compartimento de carga. Algumas podem ser lançadas automaticamente da cabine de comando ou de estações dentro da área de carga, geralmente perto do posto do chefe de equipe (crew chief), enquanto outras podem precisar de lançamento manual. Não importa como a balsa caia na água, ela está pronta para o embarque. Um cabo de ligação conecta o kit de acessórios à balsa, e você recupera o kit à mão. Você deve inflar manualmente a câmara central com a bomba manual. Embarque na balsa para 25, 35 ou 46 pessoas a partir da aeronave, se possível. Se não for possível, embarque da seguinte maneira:
 
 * Aproxime-se da rampa de embarque inferior, seguindo as setas impressas na parte externa da balsa.
 * Tire o colete salva-vidas e prenda-o a você de modo que ele fique arrastando atrás de você.
@@ -312,12 +312,12 @@ A carne de tubarão é uma boa fonte de alimento, crua, seca ou cozida. A carne 
 
 O kit de acessórios contém um kit de pesca muito bom, que deve atender às suas necessidades praticamente em qualquer lugar do mundo. Você também pode usar diferentes materiais para fazer auxílios de pesca, conforme descrito nos parágrafos a seguir:
 
-* _Linha de pesca._ Use pedaços de lona. Desfie os fios e amarre-os uns aos outros em pequenos comprimentos, em grupos de três ou mais fios. Cadarços de sapato e linhas de suspensão de paraquedas também funcionam bem.
+* _Linha de pesca._ Use pedaços de lona ou de tecido de lona grossa. Desfie os fios e amarre-os uns aos outros em pequenos comprimentos, em grupos de três ou mais fios. Cadarços de sapato e linhas de suspensão de paraquedas também funcionam bem.
 * _Anzóis._ Ninguém no mar deveria ficar sem equipamento de pesca, mas, se você estiver sem, improvise anzóis como mostrado no [Capítulo Alimentos](Food).
 * _Iscas artificiais._ Você pode fazer iscas artificiais prendendo um anzol duplo a qualquer pedaço brilhante de metal.
-* _Garatéia (grapple)._ Use garatéias para fisgar algas. Você pode sacudir caranguejos, camarões ou peixes pequenos para fora das algas.
+* _Garateia (grapple)._ Use garateias para fisgar algas. Você pode sacudir caranguejos, camarões ou peixes pequenos para fora das algas.
 
-Estes você pode comer ou usar como isca. Você pode comer as próprias algas, mas somente quando tiver bastante água potável. Improvise garatéias com madeira. Use um pedaço pesado de madeira como haste principal e amarre três pedaços menores à haste como garras.
+Estes você pode comer ou usar como isca. Você pode comer as próprias algas, mas somente quando tiver bastante água potável. Improvise garateias com madeira. Use um pedaço pesado de madeira como haste principal e amarre três pedaços menores à haste como garras.
 
 * _Isca._ Você pode usar peixes pequenos como isca para os maiores. Recolha os peixes pequenos com uma rede. Se não tem rede, faça uma com algum tipo de pano. Segure a rede debaixo d'água e recolha de baixo para cima. Use todas as vísceras de aves e peixes como isca. Ao usar isca, procure mantê-la em movimento na água, para dar a aparência de que está viva.
 
@@ -394,7 +394,7 @@ A queimadura solar é um problema grave na sobrevivência no mar. Tente evitá-l
 
 Esteja você na água ou em um bote ou balsa, você pode ver muitos tipos de vida marinha ao seu redor. Alguns podem ser mais perigosos que outros. Em geral, os tubarões são o maior perigo para você. Outros animais, como baleias, toninhas (porpoises) e arraias, podem parecer perigosos, mas na verdade representam pouca ameaça em mar aberto.
 
-Das muitas centenas de espécies de tubarão, apenas cerca de 20 espécies são conhecidas por atacar o ser humano. Os mais perigosos são o tubarão-branco, o tubarão-martelo, o mako (anequim) e o tubarão-tigre. Outros tubarões conhecidos por atacar o ser humano incluem os tubarões gray (cinzento), azul, limão, de areia (sand), lixa (nurse), cabeça-chata (bull) e galha-branca-oceânico (oceanic white-tip). Considere perigoso qualquer tubarão com mais de 1 metro (3 pés) de comprimento.
+Das muitas centenas de espécies de tubarão, apenas cerca de 20 espécies são conhecidas por atacar o ser humano. Os mais perigosos são o tubarão-branco, o tubarão-martelo, o mako (anequim) e o tubarão-tigre. Outros tubarões conhecidos por atacar o ser humano incluem o tubarão-cinzento (gray), o tubarão-azul, o tubarão-limão, o tubarão-de-areia (sand), o tubarão-lixa (nurse), o tubarão-cabeça-chata (bull) e o tubarão-galha-branca-oceânico (oceanic white-tip). Considere perigoso qualquer tubarão com mais de 1 metro (3 pés) de comprimento.
 
 Há tubarões em todos os oceanos e mares do mundo. Enquanto muitos vivem e se alimentam nas profundezas do mar, outros caçam perto da superfície. Os tubarões que vivem perto da superfície são os que você provavelmente verá. Suas nadadeiras dorsais frequentemente ficam para fora da água. Os tubarões dos mares tropicais e subtropicais são muito mais agressivos que os de águas temperadas.
 
@@ -420,7 +420,7 @@ Quando você está em uma balsa e vê tubarões:
 * Não jogue lixo ao mar.
 * Não deixe os braços, as pernas nem o equipamento pendurados na água.
 * Fique em silêncio e não se movimente.
-* Sepulte todos os mortos o mais rápido possível. Se houver muitos tubarões na área, faça o sepultamento à noite.
+* Sepulte no mar todos os mortos o mais rápido possível. Se houver muitos tubarões na área, faça o sepultamento no mar à noite.
 
 Quando você está em uma balsa e um ataque de tubarão é iminente, golpeie o tubarão com qualquer coisa que tiver, exceto as mãos. Você causará mais dano às suas mãos do que ao tubarão. Se golpear com um remo, tome cuidado para não perdê-lo nem quebrá-lo.
 
@@ -452,11 +452,11 @@ Você pode conseguir detectar terra pelo padrão das ondas (refratadas) ao se ap
 
 Depois de encontrar terra, você precisa chegar à costa em segurança. Para chegar à costa de balsa, em geral você pode usar a balsa para uma pessoa sem perigo. No entanto, chegar à costa com forte arrebentação é perigoso. Não tenha pressa. Escolha cuidadosamente o seu ponto de desembarque. Procure não desembarcar quando o sol estiver baixo e bem à sua frente. Procure desembarcar no lado de sotavento de uma ilha ou em uma ponta de terra que avança para dentro da água. Fique de olho em aberturas na linha de arrebentação e dirija-se a elas. Evite recifes de coral e penhascos rochosos. Não há recifes de coral perto da foz de rios de água doce. Evite correntes de retorno (rip currents) ou fortes correntes de maré que possam levá-lo para longe, mar adentro. Sinalize para a costa pedindo ajuda ou navegue em volta e procure uma praia inclinada onde a arrebentação seja suave.
 
-Se tiver de atravessar a arrebentação para chegar à costa, baixe o mastro. Mantenha a roupa e os sapatos vestidos para evitar cortes graves. Ajuste e infle o colete salva-vidas. Deixe a âncora flutuante a reboque sobre a proa (stem), usando todo o cabo que tiver. Use os remos ou pás e ajuste constantemente a âncora flutuante para manter o cabo da âncora tensionado. Essas ações manterão a balsa apontada para a costa e impedirão que o mar jogue a popa de lado e o faça virar. Use os remos ou pás para ajudar a avançar pelo lado do mar de uma onda grande.
+Se tiver de atravessar a arrebentação para chegar à costa, baixe o mastro. Mantenha a roupa e os sapatos vestidos para evitar cortes graves. Ajuste e infle o colete salva-vidas. Deixe a âncora flutuante a reboque pela popa, usando todo o cabo que tiver. Use os remos ou pás e ajuste constantemente a âncora flutuante para manter o cabo da âncora tensionado. Essas ações manterão a balsa apontada para a costa e impedirão que o mar jogue a popa de lado e o faça virar. Use os remos ou pás para ajudar a avançar pelo lado do mar de uma onda grande.
 
 A arrebentação pode ser irregular e a velocidade pode variar; por isso, modifique seu procedimento conforme as condições exigirem. Um bom método de atravessar a arrebentação é fazer metade dos homens se sentar de um lado da balsa e a outra metade do outro, de costas uns para os outros. Quando uma onda forte vier, metade deve remar (puxar) em direção ao mar até a crista passar; depois, a outra metade deve remar (puxar) em direção à costa até vir a próxima onda forte.
 
-Contra vento forte e arrebentação pesada, a balsa deve ter toda a velocidade possível para atravessar rapidamente a crista que se aproxima, a fim de evitar ser virada de través ou arremessada de ponta a ponta. Se possível, evite encontrar uma onda grande no momento em que ela quebra.
+Contra vento forte e arrebentação pesada, a balsa deve ter toda a velocidade possível para atravessar rapidamente a crista que se aproxima, a fim de evitar ser virada de través ou capotada de proa a popa. Se possível, evite encontrar uma onda grande no momento em que ela quebra.
 
 Se estiver em arrebentação média, sem vento ou com vento vindo da terra, não deixe a balsa passar sobre uma onda tão depressa que ela caia de repente depois de passar da crista. Se a balsa virar na arrebentação, tente agarrá-la e ir com ela até a costa.
 
@@ -478,7 +478,7 @@ Se tiver de desembarcar em uma costa rochosa, procure um lugar onde as ondas ava
 
 Depois de escolher o ponto de desembarque, avance atrás de uma onda grande, para dentro da arrebentação. Fique de frente para a costa e adote uma posição sentada, com os pés à frente, 60 a 90 centímetros (2 ou 3 pés) mais baixos que a cabeça. Essa posição permitirá que seus pés absorvam o impacto quando você chegar à costa ou bater em pedras grandes ou recifes submersos. Se você não chegar à costa atrás da onda que escolheu, nade usando apenas as mãos. Quando a próxima onda se aproximar, adote uma posição sentada com os pés à frente. Repita o procedimento até desembarcar.
 
-A água é mais calma a sotavento de uma densa vegetação de algas. Aproveite essa vegetação. Não nade por entre as algas; passe por cima, rastejando, agarrando a vegetação com movimentos alternados de braço por cima da cabeça.
+A água é mais calma a sotavento de uma densa vegetação de algas. Aproveite essa vegetação. Não nade por entre as algas; passe por cima, rastejando, puxando-se mão sobre mão pela vegetação.
 
 Atravesse um recife rochoso ou de coral como se estivesse desembarcando em uma costa rochosa. Mantenha os pés juntos e os joelhos ligeiramente dobrados, em uma posição sentada relaxada, para amortecer os golpes contra o coral.
 
@@ -496,7 +496,7 @@ Se o resgate por helicóptero for sem assistência, faça o seguinte antes do re
 * Deixe o dispositivo de resgate ou o cabo fazer o aterramento na superfície da água.
 * Mantenha a alça de apoio até ter o dispositivo de resgate na outra mão.
 * Monte no dispositivo de resgate, evitando se enroscar na balsa.
-* Sinalize ao operador do guincho para o içamento colocando um braço esticado para o lado com o polegar para cima, enquanto se segura com o outro. Bata a água com vigor e depois levante o braço no sinal de "joinha". Depois de recolhido, **NÃO** tente alcançar o helicóptero ou o tripulante para ajudá-lo. Deixe que o pessoal da tripulação o puxe sozinho para dentro da aeronave.
+* Sinalize ao operador do guincho para o içamento colocando um braço esticado para o lado com o polegar para cima, enquanto se segura com o outro. Bata a água com vigor e depois levante o braço no sinal de polegar para cima. Depois de recolhido, **NÃO** tente alcançar o helicóptero ou o tripulante para ajudá-lo. Deixe que o pessoal da tripulação o puxe sozinho para dentro da aeronave.
 
 ### LITORAIS
 
@@ -522,7 +522,7 @@ As toxinas dos peixes são solúveis em água; nenhuma quantidade de cozimento a
 
 As toxinas produzirão dormência nos lábios, na língua, nos dedos dos pés e nas pontas dos dedos das mãos, coceira intensa e uma clara inversão das sensações de temperatura. Itens frios parecem quentes e itens quentes parecem frios. Provavelmente haverá também náusea, vômito, perda da fala, tontura e uma paralisia que acaba levando à morte.
 
-Além dos peixes de carne venenosa, há aqueles que são perigosos ao toque. Muitas arraias têm um ferrão peçonhento na cauda. Há também espécies que podem dar um choque elétrico. Alguns peixes de recife, como o peixe-pedra e o peixe-sapo / toadfish (niquim), têm espinhos peçonhentos que podem causar ferimentos muito dolorosos, embora raramente fatais. O veneno desses espinhos causa sensação de queimação ou até uma dor agonizante, desproporcional à gravidade aparente do ferimento. Uma água-viva, embora normalmente não seja fatal, pode causar uma picada muito dolorosa se tocar em você com seus tentáculos. Veja o [Capítulo Animais](Animals) e o Apêndice [Peixes e Moluscos](FishAndMollusks) para detalhes sobre peixes particularmente perigosos do mar e do litoral.
+Além dos peixes de carne venenosa, há aqueles que são perigosos ao toque. Muitas arraias têm um ferrão peçonhento na cauda. Há também espécies que podem dar um choque elétrico. Alguns peixes de recife, como o peixe-pedra e o niquim (toadfish), têm espinhos peçonhentos que podem causar ferimentos muito dolorosos, embora raramente fatais. O veneno desses espinhos causa sensação de queimação ou até uma dor agonizante, desproporcional à gravidade aparente do ferimento. Uma água-viva, embora normalmente não seja fatal, pode causar uma picada muito dolorosa se tocar em você com seus tentáculos. Veja o [Capítulo Animais](Animals) e o Apêndice [Peixes e Moluscos](FishAndMollusks) para detalhes sobre peixes particularmente perigosos do mar e do litoral.
 
 **Peixes agressivos**
 
@@ -550,7 +550,7 @@ Obter alimento ao longo do litoral não deve ser um problema. Há muitos tipos d
 
 **Moluscos**
 
-Mexilhões, lapas, amêijoas, caracóis-marinhos, polvos, lulas e lesmas-do-mar são todos comestíveis. Os mariscos geralmente fornecerão a maior parte da proteína consumida pelos sobreviventes do litoral. Evite o polvo-de-anéis-azuis e as conchas-cone (descritos no [Capítulo Animais](Animals) e no Apêndice [Peixes e Moluscos](FishAndMollusks)). Além disso, cuidado com as "marés vermelhas", que tornam os moluscos venenosos. Aplique o teste de comestibilidade em cada espécie antes de comer.
+Mexilhões, lapas, vôngoles (clams), caracóis-marinhos, polvos, lulas e lesmas-do-mar são todos comestíveis. Os mariscos geralmente fornecerão a maior parte da proteína consumida pelos sobreviventes do litoral. Evite o polvo-de-anéis-azuis e as conchas-cone (descritos no [Capítulo Animais](Animals) e no Apêndice [Peixes e Moluscos](FishAndMollusks)). Além disso, cuidado com as "marés vermelhas", que tornam os moluscos venenosos. Aplique o teste de comestibilidade em cada espécie antes de comer.
 
 **Vermes**
 
