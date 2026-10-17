@@ -118,7 +118,7 @@ Se você tem um paraquedas e três postes e a situação tática permite, faça 
 É fácil e leva muito pouco tempo para fazer este tepee.
 Ele oferece proteção contra os elementos e pode servir como dispositivo de sinalização, ao realçar uma pequena quantidade de luz de uma fogueira ou vela. É grande o bastante para abrigar várias pessoas e seus equipamentos e para permitir dormir, cozinhar e guardar lenha.
 
-Você pode fazer este tepee ([Figura 5-4](#fig5-4)) usando partes do velame de um paraquedas individual (principal ou reserva), ou ele inteiro. Se usar um paraquedas padrão de pessoal, você precisa de três postes de 3,5 a 4,5 metros (12 a 15 pés) de comprimento e cerca de 5 centímetros (2 polegadas) de diâmetro.
+Você pode fazer este tepee ([Figura 5-4](#fig5-4)) usando partes do velame de um paraquedas individual (principal ou reserva), ou ele inteiro. Se usar um paraquedas individual padrão, você precisa de três postes de 3,5 a 4,5 metros (12 a 15 pés) de comprimento e cerca de 5 centímetros (2 polegadas) de diâmetro.
 
 <a name="fig5-4"></a>![Figura 5-4\. Tepee de paraquedas com três postes](fig05-04.png)
 

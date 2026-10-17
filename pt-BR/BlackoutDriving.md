@@ -2,9 +2,9 @@
 
 # Direção com faróis apagados
 
-A **condução em blackout** é a prática de operar um veículo com iluminação visível mínima ou nenhuma para evitar ser detectado. Essa habilidade é crucial em cenários em que a furtividade é necessária, como evitar a observação inimiga ou se mover sem ser notado em um ambiente hostil. Dominar a condução em blackout exige uma combinação de preparação, atenção e técnica.
+A **direção com faróis apagados** é a prática de operar um veículo com iluminação visível mínima ou nenhuma para evitar ser detectado. Essa habilidade é crucial em cenários em que a furtividade é necessária, como evitar a observação inimiga ou se mover sem ser notado em um ambiente hostil. Dominar a direção com faróis apagados exige uma combinação de preparação, atenção e técnica.
 
-## 1. Preparação para a condução em blackout
+## 1. Preparação para a direção com faróis apagados
 
 ### a. Modificações no veículo
 - **Interruptor geral de luzes**: Instale um interruptor que desative todas as luzes externas, incluindo faróis, luzes de freio e setas. Esse interruptor também deve desligar toda a iluminação do painel, para evitar qualquer brilho interno que possa revelar sua posição. Certifique-se de que o interruptor seja facilmente acessível ao motorista.
@@ -12,10 +12,10 @@ A **condução em blackout** é a prática de operar um veículo com iluminaçã
 
 ### b. Planejamento da rota
 - **Familiarize-se com o terreno**: Conheça a rota com antecedência. Estude mapas e, se possível, percorra a rota durante o dia para identificar pontos de referência, curvas e obstáculos.
-- **Horário**: Realize a condução em blackout nas horas mais escuras da noite para reduzir o risco de detecção.
-- **Considerações sobre o clima**: Evite dirigir com neblina ou chuva forte, que podem obscurecer sua visão e tornar a condução em blackout mais perigosa.
+- **Horário**: Realize a direção com faróis apagados nas horas mais escuras da noite para reduzir o risco de detecção.
+- **Considerações sobre o clima**: Evite dirigir com neblina ou chuva forte, que podem obscurecer sua visão e tornar a direção com faróis apagados mais perigosa.
 
-## 2. Técnicas para a condução em blackout
+## 2. Técnicas para a direção com faróis apagados
 
 ### a. Controle de velocidade
 - **Devagar e constante**: Dirija em velocidade reduzida para manter o controle do veículo e evitar acidentes. Altas velocidades reduzem o tempo de reação e aumentam o risco de colisão.
@@ -38,7 +38,7 @@ A **condução em blackout** é a prática de operar um veículo com iluminaçã
 - **Detecção pelo inimigo**: Minimize o ruído e evite recortar a silhueta do seu veículo contra o céu. Mantenha-se baixo na paisagem e use abrigo sempre que possível.
 
 ### b. Manutenção do veículo
-- **Confiabilidade mecânica**: Certifique-se de que seu veículo esteja em excelente estado mecânico. Uma pane durante a condução em blackout pode ser particularmente perigosa.
+- **Confiabilidade mecânica**: Certifique-se de que seu veículo esteja em excelente estado mecânico. Uma pane durante a direção com faróis apagados pode ser particularmente perigosa.
 - **Pressão dos pneus**: Verifique a pressão dos pneus para garantir aderência e controle ideais, especialmente em estradas acidentadas ou sem pavimento.
 
 ### c. Procedimentos de emergência
@@ -48,10 +48,10 @@ A **condução em blackout** é a prática de operar um veículo com iluminaçã
 ## 4. Prática e treinamento
 
 - **Prática de direção noturna**: Pratique regularmente dirigir à noite sem usar luzes para ganhar confiança e habilidade.
-- **Condições simuladas**: Treine em várias condições, incluindo diferentes terrenos e climas, para se preparar para cenários reais de condução em blackout.
-- **Coordenação da equipe**: Se estiver operando em grupo, pratique a condução em blackout em comboio para garantir que todos os motoristas estejam sincronizados e entendam os procedimentos.
+- **Condições simuladas**: Treine em várias condições, incluindo diferentes terrenos e climas, para se preparar para cenários reais de direção com faróis apagados.
+- **Coordenação da equipe**: Se estiver operando em grupo, pratique a direção com faróis apagados em comboio para garantir que todos os motoristas estejam sincronizados e entendam os procedimentos.
 
 ## 5. Considerações de segurança
 
-- **Risco versus recompensa**: Avalie se a condução em blackout é necessária. Os riscos são significativos, portanto ela só deve ser empregada quando os benefícios superarem os perigos potenciais.
+- **Risco versus recompensa**: Avalie se a direção com faróis apagados é necessária. Os riscos são significativos, portanto ela só deve ser empregada quando os benefícios superarem os perigos potenciais.
 - **Luzes de emergência**: Em caso de ameaça imediata à vida, esteja preparado para usar luzes ou sinais de emergência para evitar acidentes.
