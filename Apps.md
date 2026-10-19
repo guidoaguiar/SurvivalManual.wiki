@@ -96,7 +96,7 @@ This exchange could be achieved using a Morse signal generator app, like the lib
 
 ### Music
 
-Have a Music app that is not a streaming solution, as well as some uplifting music. I suggest DUB or reggae – like [PANDA DUB / LION'S DEN](PandaDubLionsDen), but download whatever works best for you.
+Have a Music app that is not a streaming solution, as well as some uplifting music. I suggest DUB or reggae – like PANDA DUB / LION'S DEN, but download whatever works best for you.
 
 [VLC](https://www.videolan.org/vlc/download-android.html) is a libre media player supporting a wide variety of music and video formats (.MP3, .FLAC, .OGG, .MKV, .MP4…).
 

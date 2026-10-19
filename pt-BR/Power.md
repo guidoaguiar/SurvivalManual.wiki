@@ -6,7 +6,7 @@
  
 ### Solar
 
-Existem [carregadores USB solares](SolarUSBCharger). Aproveitar a energia do sol é uma forma excelente e muito limpa de gerar energia. Esse tipo de energia tem apenas 2 desvantagens reais:
+Existem carregadores USB solares. Aproveitar a energia do sol é uma forma excelente e muito limpa de gerar energia. Esse tipo de energia tem apenas 2 desvantagens reais:
 
 * Não está disponível à noite
 * A produção depende do clima
@@ -39,17 +39,17 @@ Você também pode usar a água para gerar energia. Uma opção é usar a corren
 
 ### Diferença de calor
 
-Você também pode gerar energia aproveitando diferenças de temperatura, por exemplo com uma fogueira. Hoje existem soluções prontas, como o [fogareiro a lenha BioLite com USB](CampStoveUSB), e também alguns braseiros com saída USB de energia. Avanços da ciência e da engenharia introduziram recentemente novas opções portáteis e interessantes. Você também pode aproveitar a energia de uma fogueira por meio do vapor, como se faz hoje em larga escala. Mas em pequena escala, isso dá muito trabalho de usar e é difícil de implementar na prática.
+Você também pode gerar energia aproveitando diferenças de temperatura, por exemplo com uma fogueira. Hoje existem soluções prontas, como o fogareiro a lenha BioLite com USB, e também alguns braseiros com saída USB de energia. Avanços da ciência e da engenharia introduziram recentemente novas opções portáteis e interessantes. Você também pode aproveitar a energia de uma fogueira por meio do vapor, como se faz hoje em larga escala. Mas em pequena escala, isso dá muito trabalho de usar e é difícil de implementar na prática.
 
 ### Manivela
 
-Usar os músculos do braço é outra opção. Existem pequenas manivelas USB para operar à mão, algumas até [com luz](HandCrankUSB) ou que também recarregam pilhas AA/LR06 comuns. Mas esteja ciente de que isso o prende de fato à tarefa, pois você não consegue fazer muito mais enquanto gira a manivela. Além disso, eu pessoalmente acho a tarefa cansativa e entediante - prefiro usar a bicicleta (que usa músculos maiores). Mesmo assim, é sempre bom ter um leque de opções, e eu tenho uma pequena manivela para emergências.
+Usar os músculos do braço é outra opção. Existem pequenas manivelas USB para operar à mão, algumas até com luz ou que também recarregam pilhas AA/LR06 comuns. Mas esteja ciente de que isso o prende de fato à tarefa, pois você não consegue fazer muito mais enquanto gira a manivela. Além disso, eu pessoalmente acho a tarefa cansativa e entediante - prefiro usar a bicicleta (que usa músculos maiores). Mesmo assim, é sempre bom ter um leque de opções, e eu tenho uma pequena manivela para emergências.
 
 ### Carro
 
 Você também pode usar um carro ou caminhão com motor de combustão para gerar energia. Carros e caminhões (daqui em diante chamados de "carro") sempre vêm com um gerador na forma de um alternador, que recarrega a bateria do carro e alimenta os sistemas do veículo enquanto o motor está funcionando. Com o motor ligado, há produção de energia. A maioria das baterias de carro é de 12V. Você só precisa converter os 12V em 5V para o celular. 
 
-Você mesmo pode construir isso com facilidade e baixo custo, por exemplo com um regulador de tensão LM7805, ou comprar um [carregador USB veicular](CarUSBCharger). Mas saiba que esse é um meio extremamente ineficiente de produzir energia, pois a maior parte da produção é usada para alimentar o próprio carro. Além disso, você agride o meio ambiente ao fazer isso, pois o veículo normalmente funciona com gasolina ou diesel.
+Você mesmo pode construir isso com facilidade e baixo custo, por exemplo com um regulador de tensão LM7805, ou comprar um carregador USB veicular. Mas saiba que esse é um meio extremamente ineficiente de produzir energia, pois a maior parte da produção é usada para alimentar o próprio carro. Além disso, você agride o meio ambiente ao fazer isso, pois o veículo normalmente funciona com gasolina ou diesel.
 
 Esta deve ser a última opção, pois um carro transforma 80% da energia em calor (geralmente de combustível fóssil) e usa apenas 20% para realmente levar você de um lugar a outro, e um acessório converte uma pequena parte desse movimento em eletricidade por meio de conversores de eficiência média. **É muito melhor aproveitar isso enquanto você dirige até o seu destino, já que a energia está disponível de qualquer maneira.**
 

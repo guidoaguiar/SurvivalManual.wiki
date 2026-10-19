@@ -96,7 +96,7 @@ O [Trailsense](https://f-droid.org/en/packages/com.kylecorry.trail_sense/) tem u
 
 ### Música
 
-Tenha um aplicativo de música que não seja de streaming, além de algumas músicas animadoras. Sugiro DUB ou reggae – como [PANDA DUB / LION'S DEN](PandaDubLionsDen), mas baixe o que funcionar melhor para você.
+Tenha um aplicativo de música que não seja de streaming, além de algumas músicas animadoras. Sugiro DUB ou reggae – como PANDA DUB / LION'S DEN, mas baixe o que funcionar melhor para você.
 
 O [VLC](https://www.videolan.org/vlc/download-android.html) é um reprodutor de mídia livre que suporta uma grande variedade de formatos de música e vídeo (.MP3, .FLAC, .OGG, .MKV, .MP4…).
 

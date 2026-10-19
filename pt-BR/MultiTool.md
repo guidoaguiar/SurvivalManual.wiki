@@ -23,10 +23,10 @@ Se você usa uma ferramenta multiuso no dia a dia, saberá usá-la em uma situa�
 
 ### Leatherman
 
-Há muitas opções por aí. Eu gosto muito do meu [Leatherman OHT](OHTMultiTool).
+Há muitas opções por aí. Eu gosto muito do meu Leatherman OHT.
 Levo-o comigo na maior parte das vezes em que saio.
 
-Deixo meu Leatherman OHT em casa quando quero ir dançar e pular ou quando tenho de ir a um lugar com segurança que possa ter problema com a ferramenta, já que ela contém uma faca afiada. Em algum momento, talvez eu compre uma [ferramenta multiuso Tread Bracelet](TreadMultiTool) para esses casos.
+Deixo meu Leatherman OHT em casa quando quero ir dançar e pular ou quando tenho de ir a um lugar com segurança que possa ter problema com a ferramenta, já que ela contém uma faca afiada. Em algum momento, talvez eu compre uma ferramenta multiuso Tread Bracelet para esses casos.
 
 Também gosto da história por trás da empresa. Há um vídeo bacana com o [inventor no YouTube](https://www.youtube.com/watch?v=QJwyIF4VBTk). Ele queria essa ferramenta e persistiu de forma muito humilde. Ele também mostra com orgulho a durabilidade dela nesse vídeo – vale muito a pena assistir, se você ainda tiver internet ;-)
 
